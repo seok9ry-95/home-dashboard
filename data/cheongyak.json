@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-11-29T19:13:38+09:00",
- "base_date": "2026-11-29",
- "window_from": "2026-09-30",
+ "collected_at": "2026-11-30T07:07:05+09:00",
+ "base_date": "2026-11-30",
+ "window_from": "2026-10-01",
  "sido": [
   "서울",
   "경기"
@@ -11,12 +11,12 @@
  "counts": {
   "apt": 41,
   "remndr": 37,
-  "opt": 41,
-  "total": 119
+  "opt": 40,
+  "total": 118
  },
  "coverage": {
-  "with_types": 119,
-  "with_price": 119
+  "with_types": 118,
+  "with_price": 118
  },
  "items": [
   {
@@ -956,80 +956,6 @@
       "기타": 0
      },
      "price_top_manwon": 39358
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940215-2026940215",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "힐스테이트 안양펠루스",
-   "sido": "경기",
-   "sigungu": "안양시",
-   "address": "경기도 안양시 만안구 안양동 395-1번지",
-   "total_households": 6,
-   "announce_date": "2026-09-30",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-02",
-     "end": "2026-10-02"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-08",
-    "contract": {
-     "start": "2026-10-09",
-     "end": "2026-10-09"
-    }
-   },
-   "move_in": "2026-10",
-   "flags": null,
-   "builder": "(주)무궁화신탁",
-   "phone": "18993690",
-   "homepage": "https://www.힐스테이트안양펠루스.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940215&pblancNo=2026940215",
-   "price_max_manwon": 84650,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "043.6000",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 56990
-    },
-    {
-     "model_no": "02",
-     "type": "050.0400",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 62550
-    },
-    {
-     "model_no": "03",
-     "type": "061.1400",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 82370
-    },
-    {
-     "model_no": "04",
-     "type": "068.3900",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 84650
     }
    ]
   },
