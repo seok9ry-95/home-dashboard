@@ -1,22 +1,22 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-11-30T19:43:01+09:00",
- "base_date": "2026-11-30",
- "window_from": "2026-10-01",
+ "collected_at": "2026-12-01T07:24:26+09:00",
+ "base_date": "2026-12-01",
+ "window_from": "2026-10-02",
  "sido": [
   "서울",
   "경기"
  ],
  "counts": {
   "apt": 41,
-  "remndr": 37,
+  "remndr": 35,
   "opt": 40,
-  "total": 118
+  "total": 116
  },
  "coverage": {
-  "with_types": 118,
-  "with_price": 118
+  "with_types": 116,
+  "with_price": 116
  },
  "items": [
   {
@@ -960,118 +960,6 @@
    ]
   },
   {
-   "id": "remndr-2026910250-2026910250",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "신림스카이아파트(20차)",
-   "sido": "서울",
-   "sigungu": "관악구",
-   "address": "서울특별시 관악구 신림로 185(신림동, 신림 스카이 아파트)",
-   "total_households": 4,
-   "announce_date": "2026-10-01",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-06",
-     "end": "2026-10-06"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-12",
-    "contract": {
-     "start": "2026-10-22",
-     "end": "2026-10-23"
-    }
-   },
-   "move_in": "2026-11",
-   "flags": null,
-   "builder": "신림 스카이 아파트",
-   "phone": "028779273",
-   "homepage": null,
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910250&pblancNo=2026910250",
-   "price_max_manwon": 59900,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "035.7100",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 45000
-    },
-    {
-     "model_no": "02",
-     "type": "038.3400",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 45000
-    },
-    {
-     "model_no": "03",
-     "type": "056.4500",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 59900
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910253-2026910253",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "오남역 서희스타힐스 여의재 1단지",
-   "sido": "경기",
-   "sigungu": "남양주시",
-   "address": "경기도 남양주시 오남읍 양지리 101번지 일원",
-   "total_households": 12,
-   "announce_date": "2026-10-01",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-06",
-     "end": "2026-10-06"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-13",
-    "contract": {
-     "start": "2026-10-15",
-     "end": "2026-10-15"
-    }
-   },
-   "move_in": "2030-08",
-   "flags": null,
-   "builder": "양지7지구1단지지역주택조합",
-   "phone": "15550074",
-   "homepage": "https://www.오남역서희스타힐스1단지.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910253&pblancNo=2026910253",
-   "price_max_manwon": 71900,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9596",
-     "area_m2": null,
-     "general_households": 12,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 71900
-    }
-   ]
-  },
-  {
    "id": "remndr-2026930038-2026930038",
    "kind": "remndr",
    "kind_label": "무순위·잔여세대",
@@ -1130,62 +1018,6 @@
      "special_households": 1,
      "special_by_kind": null,
      "price_top_manwon": 66034
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940211-2026940211",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "더샵 분당센트로(6차)",
-   "sido": "경기",
-   "sigungu": "성남시",
-   "address": "경기도 성남시 분당구 미금로 66",
-   "total_households": 3,
-   "announce_date": "2026-10-01",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-07",
-     "end": "2026-10-13"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-16",
-    "contract": {
-     "start": "2026-10-17",
-     "end": "2026-10-17"
-    }
-   },
-   "move_in": "2027-04",
-   "flags": null,
-   "builder": "무지개마을4단지리모델링주택조합",
-   "phone": "18335255",
-   "homepage": "https://더샵분당센트로.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940211&pblancNo=2026940211",
-   "price_max_manwon": 205900,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "078.4400N",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 193800
-    },
-    {
-     "model_no": "02",
-     "type": "084.0800N",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 205900
     }
    ]
   },
@@ -11369,6 +11201,62 @@
      "special_households": 0,
      "special_by_kind": null,
      "price_top_manwon": 44940
+    }
+   ]
+  },
+  {
+   "id": "opt-2026940266-2026940266",
+   "kind": "opt",
+   "kind_label": "임의공급",
+   "house_type": "임의공급",
+   "house_detail": null,
+   "sale_type": null,
+   "name": "금정역 개성로니엘(5차)",
+   "sido": "경기",
+   "sigungu": "군포시",
+   "address": "경기도 군포시 금정동 77-4번지 일원",
+   "total_households": 52,
+   "announce_date": "2026-11-30",
+   "schedule": {
+    "receipt": {
+     "start": "2026-12-02",
+     "end": "2026-12-04"
+    },
+    "special": null,
+    "rank1": null,
+    "rank2": null,
+    "general": null,
+    "winner_date": "2026-12-09",
+    "contract": {
+     "start": "2026-12-16",
+     "end": "2026-12-16"
+    }
+   },
+   "move_in": "2026-12",
+   "flags": null,
+   "builder": "한국자산신탁(주)",
+   "phone": "15440337",
+   "homepage": "http://개성로니엘.kr",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940266&pblancNo=2026940266",
+   "price_max_manwon": 71185,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "072.2757",
+     "area_m2": null,
+     "general_households": 25,
+     "special_households": null,
+     "special_by_kind": null,
+     "price_top_manwon": 71185
+    },
+    {
+     "model_no": "02",
+     "type": "081.0413",
+     "area_m2": null,
+     "general_households": 27,
+     "special_households": null,
+     "special_by_kind": null,
+     "price_top_manwon": 71185
     }
    ]
   },
