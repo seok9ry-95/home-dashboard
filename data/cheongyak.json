@@ -1,22 +1,22 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-12-04T19:41:41+09:00",
- "base_date": "2026-12-04",
- "window_from": "2026-10-05",
+ "collected_at": "2026-12-05T03:08:16+09:00",
+ "base_date": "2026-12-05",
+ "window_from": "2026-10-06",
  "sido": [
   "서울",
   "경기"
  ],
  "counts": {
-  "apt": 39,
+  "apt": 42,
   "remndr": 38,
   "opt": 39,
-  "total": 116
+  "total": 119
  },
  "coverage": {
-  "with_types": 116,
-  "with_price": 116
+  "with_types": 119,
+  "with_price": 119
  },
  "items": [
   {
@@ -11225,6 +11225,136 @@
    ]
   },
   {
+   "id": "apt-2026000595-2026000595",
+   "kind": "apt",
+   "kind_label": "APT",
+   "house_type": "APT",
+   "house_detail": "민영",
+   "sale_type": "분양주택",
+   "name": "용인반도체클러스터 라온프라이빗 파크원",
+   "sido": "경기",
+   "sigungu": "용인시",
+   "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+   "total_households": 564,
+   "announce_date": "2026-12-04",
+   "schedule": {
+    "receipt": {
+     "start": "2026-12-14",
+     "end": "2026-12-17"
+    },
+    "special": {
+     "start": "2026-12-14",
+     "end": "2026-12-15"
+    },
+    "rank1": {
+     "start": "2026-12-16",
+     "end": "2026-12-16"
+    },
+    "rank2": {
+     "start": "2026-12-17",
+     "end": "2026-12-17"
+    },
+    "general": null,
+    "winner_date": "2026-12-23",
+    "contract": {
+     "start": "2027-01-04",
+     "end": "2027-01-06"
+    },
+    "rank1_by_area": {
+     "해당지역": {
+      "start": "2026-12-16",
+      "end": "2026-12-16"
+     },
+     "기타지역": {
+      "start": "2026-12-16",
+      "end": "2026-12-16"
+     }
+    },
+    "rank2_by_area": {
+     "해당지역": {
+      "start": "2026-12-17",
+      "end": "2026-12-17"
+     },
+     "기타지역": {
+      "start": "2026-12-17",
+      "end": "2026-12-17"
+     }
+    }
+   },
+   "move_in": "2029-08",
+   "flags": {
+    "투기과열": false,
+    "조정대상": false,
+    "분양가상한제": true,
+    "공공주택지구": false,
+    "대규모택지": false
+   },
+   "builder": "라온건설(주)",
+   "phone": "15333262",
+   "homepage": "http://yongin-raon.com",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+   "price_max_manwon": 56130,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "059.9800A",
+     "area_m2": 80.5753,
+     "general_households": 9,
+     "special_households": 201,
+     "special_by_kind": {
+      "다자녀": 21,
+      "신혼부부": 32,
+      "생애최초": 36,
+      "청년": 0,
+      "신생아": 21,
+      "노부모부양": 7,
+      "기관추천": 21,
+      "이전기관": 63,
+      "기타": 0
+     },
+     "price_top_manwon": 43950
+    },
+    {
+     "model_no": "02",
+     "type": "059.9800B",
+     "area_m2": 80.7653,
+     "general_households": 3,
+     "special_households": 133,
+     "special_by_kind": {
+      "다자녀": 14,
+      "신혼부부": 21,
+      "생애최초": 24,
+      "청년": 0,
+      "신생아": 14,
+      "노부모부양": 5,
+      "기관추천": 14,
+      "이전기관": 41,
+      "기타": 0
+     },
+     "price_top_manwon": 43000
+    },
+    {
+     "model_no": "03",
+     "type": "084.9800",
+     "area_m2": 112.6637,
+     "general_households": 8,
+     "special_households": 210,
+     "special_by_kind": {
+      "다자녀": 22,
+      "신혼부부": 33,
+      "생애최초": 38,
+      "청년": 0,
+      "신생아": 22,
+      "노부모부양": 7,
+      "기관추천": 22,
+      "이전기관": 66,
+      "기타": 0
+     },
+     "price_top_manwon": 56130
+    }
+   ]
+  },
+  {
    "id": "apt-2026000618-2026000618",
    "kind": "apt",
    "kind_label": "APT",
@@ -11370,6 +11500,298 @@
       "기타": 0
      },
      "price_top_manwon": 96200
+    }
+   ]
+  },
+  {
+   "id": "apt-2026000621-2026000621",
+   "kind": "apt",
+   "kind_label": "APT",
+   "house_type": "APT",
+   "house_detail": "국민",
+   "sale_type": "분양주택",
+   "name": "의정부법조타운지구 S1블록 공공분양주택",
+   "sido": "경기",
+   "sigungu": "의정부시",
+   "address": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
+   "total_households": 354,
+   "announce_date": "2026-12-04",
+   "schedule": {
+    "receipt": {
+     "start": "2026-12-15",
+     "end": "2026-12-18"
+    },
+    "special": null,
+    "rank1": {
+     "start": "2026-12-15",
+     "end": "2026-12-16"
+    },
+    "rank2": {
+     "start": "2026-12-17",
+     "end": "2026-12-18"
+    },
+    "general": null,
+    "winner_date": "2027-01-06",
+    "contract": {
+     "start": "2027-03-25",
+     "end": "2027-03-31"
+    },
+    "rank1_by_area": {
+     "해당지역": {
+      "start": "2026-12-15",
+      "end": "2026-12-16"
+     },
+     "기타지역": {
+      "start": "2026-12-15",
+      "end": "2026-12-16"
+     }
+    },
+    "rank2_by_area": {
+     "해당지역": {
+      "start": "2026-12-17",
+      "end": "2026-12-18"
+     },
+     "기타지역": {
+      "start": "2026-12-17",
+      "end": "2026-12-18"
+     }
+    }
+   },
+   "move_in": "2030-08",
+   "flags": {
+    "투기과열": false,
+    "조정대상": false,
+    "분양가상한제": true,
+    "공공주택지구": true,
+    "대규모택지": false
+   },
+   "builder": "남광토건(주), 경안종합건설(주), (주)창조종합건설",
+   "phone": "0315282224",
+   "homepage": "https://apply.lh.or.kr",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621",
+   "price_max_manwon": 61581,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "059.0000A",
+     "area_m2": 83.3736,
+     "general_households": 49,
+     "special_households": 144,
+     "special_by_kind": {
+      "다자녀": 19,
+      "신혼부부": 19,
+      "생애최초": 29,
+      "청년": 0,
+      "신생아": 38,
+      "노부모부양": 6,
+      "기관추천": 29,
+      "이전기관": 0,
+      "기타": 4
+     },
+     "price_top_manwon": 44807
+    },
+    {
+     "model_no": "02",
+     "type": "059.0000B",
+     "area_m2": 83.3041,
+     "general_households": 20,
+     "special_households": 53,
+     "special_by_kind": {
+      "다자녀": 7,
+      "신혼부부": 7,
+      "생애최초": 11,
+      "청년": 0,
+      "신생아": 14,
+      "노부모부양": 2,
+      "기관추천": 11,
+      "이전기관": 0,
+      "기타": 1
+     },
+     "price_top_manwon": 44770
+    },
+    {
+     "model_no": "03",
+     "type": "074.0000A",
+     "area_m2": 104.1301,
+     "general_households": 8,
+     "special_households": 30,
+     "special_by_kind": {
+      "다자녀": 4,
+      "신혼부부": 4,
+      "생애최초": 6,
+      "청년": 0,
+      "신생아": 8,
+      "노부모부양": 1,
+      "기관추천": 6,
+      "이전기관": 0,
+      "기타": 1
+     },
+     "price_top_manwon": 54283
+    },
+    {
+     "model_no": "04",
+     "type": "084.0000A",
+     "area_m2": 118.13,
+     "general_households": 11,
+     "special_households": 39,
+     "special_by_kind": {
+      "다자녀": 5,
+      "신혼부부": 5,
+      "생애최초": 8,
+      "청년": 0,
+      "신생아": 10,
+      "노부모부양": 2,
+      "기관추천": 8,
+      "이전기관": 0,
+      "기타": 1
+     },
+     "price_top_manwon": 61581
+    }
+   ]
+  },
+  {
+   "id": "apt-2026000617-2026000617",
+   "kind": "apt",
+   "kind_label": "APT",
+   "house_type": "APT",
+   "house_detail": "국민",
+   "sale_type": "분양주택",
+   "name": "의정부법조타운지구 S3블록 공공분양주택",
+   "sido": "경기",
+   "sigungu": "의정부시",
+   "address": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
+   "total_households": 544,
+   "announce_date": "2026-12-04",
+   "schedule": {
+    "receipt": {
+     "start": "2026-12-15",
+     "end": "2026-12-18"
+    },
+    "special": null,
+    "rank1": {
+     "start": "2026-12-15",
+     "end": "2026-12-16"
+    },
+    "rank2": {
+     "start": "2026-12-17",
+     "end": "2026-12-18"
+    },
+    "general": null,
+    "winner_date": "2027-01-05",
+    "contract": {
+     "start": "2027-03-25",
+     "end": "2027-03-31"
+    },
+    "rank1_by_area": {
+     "해당지역": {
+      "start": "2026-12-15",
+      "end": "2026-12-16"
+     },
+     "기타지역": {
+      "start": "2026-12-15",
+      "end": "2026-12-16"
+     }
+    },
+    "rank2_by_area": {
+     "해당지역": {
+      "start": "2026-12-17",
+      "end": "2026-12-18"
+     },
+     "기타지역": {
+      "start": "2026-12-17",
+      "end": "2026-12-18"
+     }
+    }
+   },
+   "move_in": "2030-01",
+   "flags": {
+    "투기과열": false,
+    "조정대상": false,
+    "분양가상한제": true,
+    "공공주택지구": true,
+    "대규모택지": false
+   },
+   "builder": "디엘건설 주식회사, (주) 대림",
+   "phone": "0315282224",
+   "homepage": "https://apply.lh.or.kr/",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
+   "price_max_manwon": 59374,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "059.0000A",
+     "area_m2": 81.4736,
+     "general_households": 70,
+     "special_households": 199,
+     "special_by_kind": {
+      "다자녀": 26,
+      "신혼부부": 26,
+      "생애최초": 40,
+      "청년": 0,
+      "신생아": 54,
+      "노부모부양": 8,
+      "기관추천": 40,
+      "이전기관": 0,
+      "기타": 5
+     },
+     "price_top_manwon": 44831
+    },
+    {
+     "model_no": "02",
+     "type": "059.0000B",
+     "area_m2": 81.4057,
+     "general_households": 38,
+     "special_households": 105,
+     "special_by_kind": {
+      "다자녀": 14,
+      "신혼부부": 14,
+      "생애최초": 21,
+      "청년": 0,
+      "신생아": 28,
+      "노부모부양": 4,
+      "기관추천": 21,
+      "이전기관": 0,
+      "기타": 3
+     },
+     "price_top_manwon": 44794
+    },
+    {
+     "model_no": "03",
+     "type": "081.0000A",
+     "area_m2": 111.1992,
+     "general_households": 20,
+     "special_households": 66,
+     "special_by_kind": {
+      "다자녀": 9,
+      "신혼부부": 9,
+      "생애최초": 13,
+      "청년": 0,
+      "신생아": 17,
+      "노부모부양": 3,
+      "기관추천": 12,
+      "이전기관": 0,
+      "기타": 3
+     },
+     "price_top_manwon": 59352
+    },
+    {
+     "model_no": "04",
+     "type": "081.0000B",
+     "area_m2": 111.2399,
+     "general_households": 11,
+     "special_households": 35,
+     "special_by_kind": {
+      "다자녀": 5,
+      "신혼부부": 5,
+      "생애최초": 7,
+      "청년": 0,
+      "신생아": 9,
+      "노부모부양": 1,
+      "기관추천": 7,
+      "이전기관": 0,
+      "기타": 1
+     },
+     "price_top_manwon": 59374
     }
    ]
   }
