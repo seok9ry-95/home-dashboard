@@ -1,22 +1,22 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-12-05T11:56:32+09:00",
- "base_date": "2026-12-05",
- "window_from": "2026-10-06",
+ "collected_at": "2026-12-06T03:10:22+09:00",
+ "base_date": "2026-12-06",
+ "window_from": "2026-10-07",
  "sido": [
   "서울",
   "경기"
  ],
  "counts": {
   "apt": 42,
-  "remndr": 38,
-  "opt": 39,
-  "total": 119
+  "remndr": 37,
+  "opt": 37,
+  "total": 116
  },
  "coverage": {
-  "with_types": 119,
-  "with_price": 119
+  "with_types": 116,
+  "with_price": 116
  },
  "items": [
   {
@@ -648,255 +648,6 @@
       "기타": 0
      },
      "price_top_manwon": 39358
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940214-2026940214",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "브라운스톤 목동(2차)",
-   "sido": "서울",
-   "sigungu": "양천구",
-   "address": "서울특별시 양천구 목동 557번지 일원(서울목동엘에이치참여형가로주택정비사업)",
-   "total_households": 4,
-   "announce_date": "2026-10-06",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-08",
-     "end": "2026-10-08"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-14",
-    "contract": {
-     "start": "2026-10-17",
-     "end": "2026-10-17"
-    }
-   },
-   "move_in": "2027-01",
-   "flags": null,
-   "builder": "서울목동엘에이치참여형가로주택정비사업조합",
-   "phone": "0226443339",
-   "homepage": "https://www.브라운스톤목동.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940214&pblancNo=2026940214",
-   "price_max_manwon": 127720,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "039.4007",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 56040
-    },
-    {
-     "model_no": "02",
-     "type": "059.1925",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 99610
-    },
-    {
-     "model_no": "03",
-     "type": "081.0566",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 126920
-    },
-    {
-     "model_no": "04",
-     "type": "084.9830B",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 127720
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940220-2026940220",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "이천 중리지구 B3블록 금성백조 예미지(2차)",
-   "sido": "경기",
-   "sigungu": "이천시",
-   "address": "경기도 이천시 중리지구 B3블록(중리동 518번지)",
-   "total_households": 20,
-   "announce_date": "2026-10-06",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-08",
-     "end": "2026-10-08"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-14",
-    "contract": {
-     "start": "2026-10-15",
-     "end": "2026-10-15"
-    }
-   },
-   "move_in": "2026-11",
-   "flags": null,
-   "builder": "(주)금성백조주택",
-   "phone": "0316380518",
-   "homepage": "https://ic-yemizi.com/",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940220&pblancNo=2026940220",
-   "price_max_manwon": 55600,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "059.9870A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 37400
-    },
-    {
-     "model_no": "02",
-     "type": "084.7884A",
-     "area_m2": null,
-     "general_households": 15,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 54700
-    },
-    {
-     "model_no": "03",
-     "type": "084.9970B",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 51600
-    },
-    {
-     "model_no": "04",
-     "type": "084.9665C",
-     "area_m2": null,
-     "general_households": 3,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 55600
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910256-2026910256",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "상동역 롯데캐슬 시그니처",
-   "sido": "경기",
-   "sigungu": "부천시",
-   "address": "경기도 부천시 원미구 상동 540-1번지",
-   "total_households": 785,
-   "announce_date": "2026-10-06",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-12",
-     "end": "2026-10-12"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-15",
-    "contract": {
-     "start": "2026-10-17",
-     "end": "2026-10-17"
-    }
-   },
-   "move_in": "2032-03",
-   "flags": null,
-   "builder": "한국자산신탁(주)",
-   "phone": "15513555",
-   "homepage": "https://www.lottecastle.co.kr/APT/AT00430/main/index.do",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910256&pblancNo=2026910256",
-   "price_max_manwon": 572700,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9199A",
-     "area_m2": null,
-     "general_households": 112,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 162200
-    },
-    {
-     "model_no": "02",
-     "type": "084.7123B",
-     "area_m2": null,
-     "general_households": 45,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 149900
-    },
-    {
-     "model_no": "03",
-     "type": "084.9874C",
-     "area_m2": null,
-     "general_households": 267,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 159800
-    },
-    {
-     "model_no": "04",
-     "type": "084.9074D",
-     "area_m2": null,
-     "general_households": 62,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 159900
-    },
-    {
-     "model_no": "05",
-     "type": "084.9872E",
-     "area_m2": null,
-     "general_households": 36,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 161300
-    },
-    {
-     "model_no": "06",
-     "type": "084.9928F",
-     "area_m2": null,
-     "general_households": 262,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 159900
-    },
-    {
-     "model_no": "07",
-     "type": "187.5097P",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 572700
     }
    ]
   },
