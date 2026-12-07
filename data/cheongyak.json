@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-12-07T11:39:59+09:00",
- "base_date": "2026-12-07",
- "window_from": "2026-10-08",
+ "collected_at": "2026-12-08T08:02:06+09:00",
+ "base_date": "2026-12-08",
+ "window_from": "2026-10-09",
  "sido": [
   "서울",
   "경기"
@@ -11,12 +11,12 @@
  "counts": {
   "apt": 42,
   "remndr": 37,
-  "opt": 37,
-  "total": 116
+  "opt": 35,
+  "total": 114
  },
  "coverage": {
-  "with_types": 116,
-  "with_price": 116
+  "with_types": 114,
+  "with_price": 114
  },
  "items": [
   {
@@ -648,127 +648,6 @@
       "기타": 0
      },
      "price_top_manwon": 39358
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940223-2026940223",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "서수원 에피트 센트럴마크(M1BL)(3차)",
-   "sido": "경기",
-   "sigungu": "수원시",
-   "address": "경기도 수원시 권선구 당수동 3001번지 일원 (수원당수 공공주택지구 M1BL)",
-   "total_households": 8,
-   "announce_date": "2026-10-08",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-13",
-     "end": "2026-10-13"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-16",
-    "contract": {
-     "start": "2026-10-17",
-     "end": "2026-10-17"
-    }
-   },
-   "move_in": "2028-09",
-   "flags": null,
-   "builder": "코리아신탁(주)",
-   "phone": "18992888",
-   "homepage": "https://brand.hldni.com/suwon-efete/",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940223&pblancNo=2026940223",
-   "price_max_manwon": 91200,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "074.9800",
-     "area_m2": null,
-     "general_households": 3,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 73300
-    },
-    {
-     "model_no": "02",
-     "type": "084.9100A",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 81100
-    },
-    {
-     "model_no": "03",
-     "type": "103.9500A",
-     "area_m2": null,
-     "general_households": 3,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 91200
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940219-2026940219",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "수원역 아너스빌 타임원(2차)",
-   "sido": "경기",
-   "sigungu": "수원시",
-   "address": "경기도 수원시 권선구 평동 135-1번지 일원",
-   "total_households": 4,
-   "announce_date": "2026-10-08",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-13",
-     "end": "2026-10-13"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-16",
-    "contract": {
-     "start": "2026-10-17",
-     "end": "2026-10-17"
-    }
-   },
-   "move_in": "2028-11",
-   "flags": null,
-   "builder": "에스엠하이플러스(주),(주)아주엠앤씨",
-   "phone": "15446236",
-   "homepage": "https://www.수원역아너스빌.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940219&pblancNo=2026940219",
-   "price_max_manwon": 76040,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.6388A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 74790
-    },
-    {
-     "model_no": "02",
-     "type": "084.8874B",
-     "area_m2": null,
-     "general_households": 3,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 76040
     }
    ]
   },
@@ -10079,9 +9958,9 @@
       "청년": 0,
       "신생아": 7,
       "노부모부양": 1,
-      "기관추천": 6,
+      "기관추천": 5,
       "이전기관": 0,
-      "기타": 0
+      "기타": 1
      },
      "price_top_manwon": 50089
     },
@@ -10098,9 +9977,9 @@
       "청년": 0,
       "신생아": 11,
       "노부모부양": 2,
-      "기관추천": 9,
+      "기관추천": 8,
       "이전기관": 0,
-      "기타": 0
+      "기타": 1
      },
      "price_top_manwon": 51584
     },
@@ -10117,9 +9996,9 @@
       "청년": 0,
       "신생아": 15,
       "노부모부양": 2,
-      "기관추천": 14,
+      "기관추천": 12,
       "이전기관": 0,
-      "기타": 0
+      "기타": 2
      },
      "price_top_manwon": 53858
     },
@@ -10136,9 +10015,9 @@
       "청년": 0,
       "신생아": 7,
       "노부모부양": 1,
-      "기관추천": 7,
+      "기관추천": 6,
       "이전기관": 0,
-      "기타": 0
+      "기타": 1
      },
      "price_top_manwon": 54657
     },
@@ -10155,9 +10034,9 @@
       "청년": 0,
       "신생아": 24,
       "노부모부양": 3,
-      "기관추천": 20,
+      "기관추천": 18,
       "이전기관": 0,
-      "기타": 0
+      "기타": 2
      },
      "price_top_manwon": 58665
     },
@@ -10174,9 +10053,9 @@
       "청년": 0,
       "신생아": 24,
       "노부모부양": 4,
-      "기관추천": 20,
+      "기관추천": 18,
       "이전기관": 0,
-      "기타": 0
+      "기타": 2
      },
      "price_top_manwon": 59562
     },
@@ -10193,9 +10072,9 @@
       "청년": 0,
       "신생아": 24,
       "노부모부양": 4,
-      "기관추천": 20,
+      "기관추천": 18,
       "이전기관": 0,
-      "기타": 0
+      "기타": 2
      },
      "price_top_manwon": 59562
     },
@@ -10212,9 +10091,9 @@
       "청년": 0,
       "신생아": 24,
       "노부모부양": 3,
-      "기관추천": 20,
+      "기관추천": 18,
       "이전기관": 0,
-      "기타": 0
+      "기타": 2
      },
      "price_top_manwon": 60388
     },
@@ -10231,9 +10110,9 @@
       "청년": 0,
       "신생아": 9,
       "노부모부양": 2,
-      "기관추천": 7,
+      "기관추천": 6,
       "이전기관": 0,
-      "기타": 0
+      "기타": 1
      },
      "price_top_manwon": 69218
     }
