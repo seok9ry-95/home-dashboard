@@ -1,22 +1,22 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-12-08T16:10:05+09:00",
- "base_date": "2026-12-08",
- "window_from": "2026-10-09",
+ "collected_at": "2026-12-09T06:28:07+09:00",
+ "base_date": "2026-12-09",
+ "window_from": "2026-10-10",
  "sido": [
   "서울",
   "경기"
  ],
  "counts": {
   "apt": 42,
-  "remndr": 37,
+  "remndr": 38,
   "opt": 35,
-  "total": 114
+  "total": 115
  },
  "coverage": {
-  "with_types": 114,
-  "with_price": 114
+  "with_types": 115,
+  "with_price": 115
  },
  "items": [
   {
@@ -11130,6 +11130,53 @@
       "기타": 0
      },
      "price_top_manwon": 96200
+    }
+   ]
+  },
+  {
+   "id": "remndr-2026910320-2026910320",
+   "kind": "remndr",
+   "kind_label": "무순위·잔여세대",
+   "house_type": "무순위",
+   "house_detail": null,
+   "sale_type": null,
+   "name": "평택 고덕 우미 린 더 프리미어",
+   "sido": "경기",
+   "sigungu": "평택시",
+   "address": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
+   "total_households": 5,
+   "announce_date": "2026-12-08",
+   "schedule": {
+    "receipt": {
+     "start": "2026-12-14",
+     "end": "2026-12-14"
+    },
+    "special": null,
+    "rank1": null,
+    "rank2": null,
+    "general": null,
+    "winner_date": "2026-12-17",
+    "contract": {
+     "start": "2026-12-22",
+     "end": "2026-12-22"
+    }
+   },
+   "move_in": "2029-05",
+   "flags": null,
+   "builder": "우미건설(주),지에스건설(주),이에스아이주식회사",
+   "phone": "0316661003",
+   "homepage": "https://pg2.lynn.co.kr/",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
+   "price_max_manwon": 66760,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "111.5911A",
+     "area_m2": null,
+     "general_households": 5,
+     "special_households": 0,
+     "special_by_kind": null,
+     "price_top_manwon": 66760
     }
    ]
   },
