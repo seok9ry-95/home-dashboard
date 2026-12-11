@@ -1,170 +1,24 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-12-10T18:46:08+09:00",
- "base_date": "2026-12-10",
- "window_from": "2026-10-11",
+ "collected_at": "2026-12-11T11:44:38+09:00",
+ "base_date": "2026-12-11",
+ "window_from": "2026-10-12",
  "sido": [
   "서울",
   "경기"
  ],
  "counts": {
-  "apt": 42,
-  "remndr": 39,
-  "opt": 36,
-  "total": 117
+  "apt": 41,
+  "remndr": 40,
+  "opt": 37,
+  "total": 118
  },
  "coverage": {
-  "with_types": 117,
-  "with_price": 117
+  "with_types": 118,
+  "with_price": 118
  },
  "items": [
-  {
-   "id": "apt-2026820008-2026820008",
-   "kind": "apt",
-   "kind_label": "APT",
-   "house_type": "신혼희망타운",
-   "house_detail": "국민",
-   "sale_type": "분양주택",
-   "name": "성남복정2 A1블록 신혼희망타운(공공분양)(본청약)",
-   "sido": "경기",
-   "sigungu": "성남시",
-   "address": "경기도 성남시 수정구 신흥동 81-8",
-   "total_households": 594,
-   "announce_date": "2026-08-10",
-   "schedule": {
-    "receipt": {
-     "start": "2026-08-31",
-     "end": "2026-09-08"
-    },
-    "special": null,
-    "rank1": {
-     "start": "2026-08-31",
-     "end": "2026-09-04"
-    },
-    "rank2": {
-     "start": "2026-09-07",
-     "end": "2026-09-08"
-    },
-    "general": null,
-    "winner_date": "2026-09-17",
-    "contract": {
-     "start": "2026-12-07",
-     "end": "2026-12-10"
-    },
-    "rank1_by_area": {
-     "해당지역": {
-      "start": "2026-08-31",
-      "end": "2026-09-04"
-     },
-     "기타지역": {
-      "start": "2026-08-31",
-      "end": "2026-09-04"
-     }
-    },
-    "rank2_by_area": {
-     "해당지역": {
-      "start": "2026-09-07",
-      "end": "2026-09-08"
-     },
-     "기타지역": {
-      "start": "2026-09-07",
-      "end": "2026-09-08"
-     }
-    }
-   },
-   "move_in": "2030-05",
-   "flags": {
-    "투기과열": true,
-    "조정대상": true,
-    "분양가상한제": true,
-    "공공주택지구": true,
-    "대규모택지": false
-   },
-   "builder": "(주)케이알산업, 동성건설(주)",
-   "phone": "0316992006",
-   "homepage": "https://apply.lh.or.kr/",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820008&pblancNo=2026820008",
-   "price_max_manwon": 81214,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "055.9700A",
-     "area_m2": 83.6488,
-     "general_households": 0,
-     "special_households": 145,
-     "special_by_kind": {
-      "다자녀": 0,
-      "신혼부부": 0,
-      "생애최초": 0,
-      "청년": 0,
-      "신생아": 0,
-      "노부모부양": 0,
-      "기관추천": 0,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 79831
-    },
-    {
-     "model_no": "02",
-     "type": "055.9700B",
-     "area_m2": 83.6488,
-     "general_households": 0,
-     "special_households": 12,
-     "special_by_kind": {
-      "다자녀": 0,
-      "신혼부부": 0,
-      "생애최초": 0,
-      "청년": 0,
-      "신생아": 0,
-      "노부모부양": 0,
-      "기관추천": 0,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 79831
-    },
-    {
-     "model_no": "03",
-     "type": "055.9800C",
-     "area_m2": 83.6638,
-     "general_households": 0,
-     "special_households": 6,
-     "special_by_kind": {
-      "다자녀": 0,
-      "신혼부부": 0,
-      "생애최초": 0,
-      "청년": 0,
-      "신생아": 0,
-      "노부모부양": 0,
-      "기관추천": 0,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 79845
-    },
-    {
-     "model_no": "04",
-     "type": "056.9400T",
-     "area_m2": 85.0985,
-     "general_households": 0,
-     "special_households": 3,
-     "special_by_kind": {
-      "다자녀": 0,
-      "신혼부부": 0,
-      "생애최초": 0,
-      "청년": 0,
-      "신생아": 0,
-      "노부모부양": 0,
-      "기관추천": 0,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 81214
-    }
-   ]
-  },
   {
    "id": "apt-2026000409-2026000409",
    "kind": "apt",
@@ -10569,6 +10423,53 @@
    ]
   },
   {
+   "id": "opt-2026940273-2026940273",
+   "kind": "opt",
+   "kind_label": "임의공급",
+   "house_type": "임의공급",
+   "house_detail": null,
+   "sale_type": null,
+   "name": "서울대벤처타운역 푸르지오",
+   "sido": "서울",
+   "sigungu": "관악구",
+   "address": "서울특별시 관악구 신림동 316-62번지 일대",
+   "total_households": 1,
+   "announce_date": "2026-12-10",
+   "schedule": {
+    "receipt": {
+     "start": "2026-12-14",
+     "end": "2026-12-14"
+    },
+    "special": null,
+    "rank1": null,
+    "rank2": null,
+    "general": null,
+    "winner_date": "2026-12-17",
+    "contract": {
+     "start": "2027-01-28",
+     "end": "2027-01-28"
+    }
+   },
+   "move_in": "2027-02",
+   "flags": null,
+   "builder": "신림3재정비촉진구역주택재개발정비사업조합",
+   "phone": "028738242",
+   "homepage": null,
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940273&pblancNo=2026940273",
+   "price_max_manwon": 93796,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "084.9843A",
+     "area_m2": null,
+     "general_households": 1,
+     "special_households": null,
+     "special_by_kind": null,
+     "price_top_manwon": 93796
+    }
+   ]
+  },
+  {
    "id": "apt-2026000547-2026000547",
    "kind": "apt",
    "kind_label": "APT",
@@ -11590,6 +11491,62 @@
       "기타": 1
      },
      "price_top_manwon": 59374
+    }
+   ]
+  },
+  {
+   "id": "remndr-2026910314-2026910314",
+   "kind": "remndr",
+   "kind_label": "무순위·잔여세대",
+   "house_type": "무순위",
+   "house_detail": null,
+   "sale_type": null,
+   "name": "천왕역 모아엘가 트레뷰(12차)",
+   "sido": "서울",
+   "sigungu": "구로구",
+   "address": "서울특별시 구로구 오리로 1165",
+   "total_households": 18,
+   "announce_date": "2026-12-10",
+   "schedule": {
+    "receipt": {
+     "start": "2026-12-15",
+     "end": "2026-12-15"
+    },
+    "special": null,
+    "rank1": null,
+    "rank2": null,
+    "general": null,
+    "winner_date": "2026-12-18",
+    "contract": {
+     "start": "2026-12-21",
+     "end": "2026-12-21"
+    }
+   },
+   "move_in": "2027-03",
+   "flags": null,
+   "builder": "주식회사 이레에이치앤씨",
+   "phone": "0269511232",
+   "homepage": "https://천왕역모아엘가트레뷰.net",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
+   "price_max_manwon": 108600,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "084.5396A",
+     "area_m2": null,
+     "general_households": 12,
+     "special_households": 0,
+     "special_by_kind": null,
+     "price_top_manwon": 107600
+    },
+    {
+     "model_no": "02",
+     "type": "084.8949B",
+     "area_m2": null,
+     "general_households": 6,
+     "special_households": 0,
+     "special_by_kind": null,
+     "price_top_manwon": 108600
     }
    ]
   }
