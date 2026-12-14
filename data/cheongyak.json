@@ -1,22 +1,22 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-12-13T18:09:32+09:00",
- "base_date": "2026-12-13",
- "window_from": "2026-10-14",
+ "collected_at": "2026-12-14T10:06:56+09:00",
+ "base_date": "2026-12-14",
+ "window_from": "2026-10-15",
  "sido": [
   "서울",
   "경기"
  ],
  "counts": {
   "apt": 43,
-  "remndr": 38,
-  "opt": 35,
-  "total": 116
+  "remndr": 37,
+  "opt": 33,
+  "total": 113
  },
  "coverage": {
-  "with_types": 116,
-  "with_price": 116
+  "with_types": 113,
+  "with_price": 113
  },
  "items": [
   {
@@ -409,100 +409,6 @@
    ]
   },
   {
-   "id": "opt-2026940226-2026940226",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "고덕 자연앤 하우스디(A4BL)(민영)(5차)",
-   "sido": "경기",
-   "sigungu": "평택시",
-   "address": "경기도 평택시 고덕동 1858-2번지(고덕국제화계획지구 A4BL)",
-   "total_households": 35,
-   "announce_date": "2026-10-14",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-16",
-     "end": "2026-10-16"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-21",
-    "contract": {
-     "start": "2026-10-23",
-     "end": "2026-10-24"
-    }
-   },
-   "move_in": "2028-02",
-   "flags": null,
-   "builder": "경기주택도시공사",
-   "phone": "15880466",
-   "homepage": "http://gd-hausd.com/",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940226&pblancNo=2026940226",
-   "price_max_manwon": 62900,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "098.7952",
-     "area_m2": null,
-     "general_households": 35,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 62900
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940229-2026940229",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "드파인 아르티아",
-   "sido": "서울",
-   "sigungu": "동작구",
-   "address": "서울특별시 동작구 노량진동 312-75번지 일대",
-   "total_households": 1,
-   "announce_date": "2026-10-14",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-16",
-     "end": "2026-10-16"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-21",
-    "contract": {
-     "start": "2026-10-22",
-     "end": "2026-10-22"
-    }
-   },
-   "move_in": "2029-11",
-   "flags": null,
-   "builder": "노량진2재정비촉진구역재개발정비사업조합",
-   "phone": "16444041",
-   "homepage": "https://altia.skdefine.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940229&pblancNo=2026940229",
-   "price_max_manwon": 295000,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "109.8652A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 295000
-    }
-   ]
-  },
-  {
    "id": "opt-2026940224-2026940224",
    "kind": "opt",
    "kind_label": "임의공급",
@@ -593,80 +499,6 @@
      "special_households": null,
      "special_by_kind": null,
      "price_top_manwon": 86500
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910262-2026910262",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "화성 송산 동원로얄듀크 포레(2차)",
-   "sido": "경기",
-   "sigungu": "화성시",
-   "address": "경기도 화성시 병점구 화산로 9",
-   "total_households": 5,
-   "announce_date": "2026-10-14",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-19",
-     "end": "2026-10-19"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-22",
-    "contract": {
-     "start": "2026-10-26",
-     "end": "2026-10-26"
-    }
-   },
-   "move_in": "2026-11",
-   "flags": null,
-   "builder": "코리아신탁(주)",
-   "phone": "0516304110",
-   "homepage": null,
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910262&pblancNo=2026910262",
-   "price_max_manwon": 76810,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9631A",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 48220
-    },
-    {
-     "model_no": "02",
-     "type": "084.5993C",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 46700
-    },
-    {
-     "model_no": "03",
-     "type": "090.9392",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 54030
-    },
-    {
-     "model_no": "04",
-     "type": "123.0091",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 76810
     }
    ]
   },
