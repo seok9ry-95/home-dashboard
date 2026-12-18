@@ -1,22 +1,22 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-12-18T09:45:33+09:00",
- "base_date": "2026-12-18",
- "window_from": "2026-10-19",
+ "collected_at": "2026-12-19T00:51:20+09:00",
+ "base_date": "2026-12-19",
+ "window_from": "2026-10-20",
  "sido": [
   "서울",
   "경기"
  ],
  "counts": {
-  "apt": 42,
-  "remndr": 36,
-  "opt": 30,
-  "total": 108
+  "apt": 44,
+  "remndr": 0,
+  "opt": 29,
+  "total": 73
  },
  "coverage": {
-  "with_types": 108,
-  "with_price": 108
+  "with_types": 73,
+  "with_price": 73
  },
  "items": [
   {
@@ -124,71 +124,6 @@
       "기타": 0
      },
      "price_top_manwon": 39358
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940156-2026940156",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "방배 더 유엘 포레(2차)",
-   "sido": "서울",
-   "sigungu": "서초구",
-   "address": "서울특별시 서초구 효령로29길 16 (방배동, 방배 더 유엘포레)",
-   "total_households": 6,
-   "announce_date": "2026-10-19",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-22",
-     "end": "2026-10-23"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-28",
-    "contract": {
-     "start": "2026-10-29",
-     "end": "2026-10-30"
-    }
-   },
-   "move_in": "2026-11",
-   "flags": null,
-   "builder": "대진빌라가로주택정비사업조합",
-   "phone": "0264085300",
-   "homepage": "http://www.foreapt.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940156&pblancNo=2026940156",
-   "price_max_manwon": 166145,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "039.0400A",
-     "area_m2": null,
-     "general_households": 4,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 84653
-    },
-    {
-     "model_no": "02",
-     "type": "062.2400A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 149990
-    },
-    {
-     "model_no": "03",
-     "type": "078.8900A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 166145
     }
    ]
   },
@@ -829,186 +764,6 @@
    ]
   },
   {
-   "id": "remndr-2026910268-2026910268",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "신천역 에피트(3차)",
-   "sido": "경기",
-   "sigungu": "시흥시",
-   "address": "경기도 시흥시 시흥대로 1110",
-   "total_households": 8,
-   "announce_date": "2026-10-21",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-26",
-     "end": "2026-10-26"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-29",
-    "contract": {
-     "start": "2026-11-03",
-     "end": "2026-11-03"
-    }
-   },
-   "move_in": "2026-11",
-   "flags": null,
-   "builder": "(주)다우개발",
-   "phone": "0313110230",
-   "homepage": "http://halla-shincheon.co.kr/",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910268&pblancNo=2026910268",
-   "price_max_manwon": 84430,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.7324C",
-     "area_m2": null,
-     "general_households": 3,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 68060
-    },
-    {
-     "model_no": "02",
-     "type": "084.0616D",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 67190
-    },
-    {
-     "model_no": "03",
-     "type": "084.5859E",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 64630
-    },
-    {
-     "model_no": "04",
-     "type": "111.6914A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 84430
-    },
-    {
-     "model_no": "05",
-     "type": "111.9114B",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 81000
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026930044-2026930044",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "불법행위 재공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "한화포레나 영흥숲",
-   "sido": "경기",
-   "sigungu": "수원시",
-   "address": "경기도 수원시 영통구 원천동 333-1번지 일원",
-   "total_households": 1,
-   "announce_date": "2026-10-21",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-26",
-     "end": "2026-10-26"
-    },
-    "special": {
-     "start": "2026-10-26",
-     "end": "2026-10-26"
-    },
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-29",
-    "contract": {
-     "start": "2026-11-05",
-     "end": "2026-11-05"
-    }
-   },
-   "move_in": "2026-11",
-   "flags": null,
-   "builder": "(주)한화",
-   "phone": "0318989447",
-   "homepage": null,
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930044&pblancNo=2026930044",
-   "price_max_manwon": 51220,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "066.8113",
-     "area_m2": 94.9824,
-     "general_households": 0,
-     "special_households": 1,
-     "special_by_kind": null,
-     "price_top_manwon": 51220
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910265-2026910265",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "한화포레나 영흥숲(3차)",
-   "sido": "경기",
-   "sigungu": "수원시",
-   "address": "경기도 수원시 영통구 원천동 333-1번지 일원",
-   "total_households": 1,
-   "announce_date": "2026-10-21",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-26",
-     "end": "2026-10-26"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-29",
-    "contract": {
-     "start": "2026-11-05",
-     "end": "2026-11-05"
-    }
-   },
-   "move_in": "2026-11",
-   "flags": null,
-   "builder": "(주)한화",
-   "phone": "0318989447",
-   "homepage": null,
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910265&pblancNo=2026910265",
-   "price_max_manwon": 57600,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "068.9883",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 57600
-    }
-   ]
-  },
-  {
    "id": "opt-2026940227-2026940227",
    "kind": "opt",
    "kind_label": "임의공급",
@@ -1117,53 +872,6 @@
      "special_households": null,
      "special_by_kind": null,
      "price_top_manwon": 71185
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910270-2026910270",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "충정로역자이르네(2차)",
-   "sido": "서울",
-   "sigungu": "중구",
-   "address": "서울특별시 중구 중림동 157-2번지 일원",
-   "total_households": 9,
-   "announce_date": "2026-10-22",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-27",
-     "end": "2026-10-27"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-02",
-    "contract": {
-     "start": "2026-11-07",
-     "end": "2026-11-07"
-    }
-   },
-   "move_in": "2030-05",
-   "flags": null,
-   "builder": "(주)이노디앤씨",
-   "phone": "16601245",
-   "homepage": "https://충정로역자이르네.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910270&pblancNo=2026910270",
-   "price_max_manwon": 243300,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9972A",
-     "area_m2": null,
-     "general_households": 9,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 243300
     }
    ]
   },
@@ -1370,184 +1078,6 @@
      "special_households": null,
      "special_by_kind": null,
      "price_top_manwon": 82530
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026930043-2026930043",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "불법행위 재공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "과천 디에트르 퍼스티지(S2BL)",
-   "sido": "경기",
-   "sigungu": "과천시",
-   "address": "경기도 과천시 지식정보타운 공공주택지구 S2BL",
-   "total_households": 2,
-   "announce_date": "2026-10-28",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-02",
-     "end": "2026-11-02"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": {
-     "start": "2026-11-02",
-     "end": "2026-11-02"
-    },
-    "winner_date": "2026-11-05",
-    "contract": {
-     "start": "2026-11-12",
-     "end": "2026-11-12"
-    }
-   },
-   "move_in": "2027-05",
-   "flags": null,
-   "builder": "대방건설 주식회사",
-   "phone": "15777347",
-   "homepage": "http://www.detre-gc.co.kr/",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930043&pblancNo=2026930043",
-   "price_max_manwon": 85715,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "059.9955",
-     "area_m2": 83.967,
-     "general_households": 2,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 85715
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910275-2026910275",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "더샵 분당하이스트",
-   "sido": "경기",
-   "sigungu": "성남시",
-   "address": "경기도 성남시 분당구 정자동 90번지",
-   "total_households": 58,
-   "announce_date": "2026-10-27",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-02",
-     "end": "2026-11-02"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-05",
-    "contract": {
-     "start": "2026-11-07",
-     "end": "2026-11-07"
-    }
-   },
-   "move_in": "2027-12",
-   "flags": null,
-   "builder": "느티마을4단지 리모델링주택조합",
-   "phone": "18001430",
-   "homepage": "https://더샵분당하이스트.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910275&pblancNo=2026910275",
-   "price_max_manwon": 298100,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "074.0000A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 234200
-    },
-    {
-     "model_no": "02",
-     "type": "074.0000C",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 238200
-    },
-    {
-     "model_no": "03",
-     "type": "074.4400D",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 230200
-    },
-    {
-     "model_no": "04",
-     "type": "084.0000A",
-     "area_m2": null,
-     "general_households": 18,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 298100
-    },
-    {
-     "model_no": "05",
-     "type": "084.0000B",
-     "area_m2": null,
-     "general_households": 6,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 273900
-    },
-    {
-     "model_no": "06",
-     "type": "084.0000C",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 273900
-    },
-    {
-     "model_no": "07",
-     "type": "084.0900D",
-     "area_m2": null,
-     "general_households": 4,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 276200
-    },
-    {
-     "model_no": "08",
-     "type": "084.0000E",
-     "area_m2": null,
-     "general_households": 8,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 291100
-    },
-    {
-     "model_no": "09",
-     "type": "084.7200F",
-     "area_m2": null,
-     "general_households": 5,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 290100
-    },
-    {
-     "model_no": "10",
-     "type": "084.6400G",
-     "area_m2": null,
-     "general_households": 12,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 292000
     }
    ]
   },
@@ -1884,177 +1414,6 @@
      "special_households": null,
      "special_by_kind": null,
      "price_top_manwon": 79500
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026930042-2026930042",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "불법행위 재공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "파주 운정신도시 우미 린 더 센텀",
-   "sido": "경기",
-   "sigungu": "파주시",
-   "address": "경기도 파주시 물향기1로 45(동패동) 운정중앙역 우미 린 더 센텀",
-   "total_households": 1,
-   "announce_date": "2026-10-26",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-02",
-     "end": "2026-11-02"
-    },
-    "special": {
-     "start": "2026-11-02",
-     "end": "2026-11-02"
-    },
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-05",
-    "contract": {
-     "start": "2026-11-13",
-     "end": "2026-11-13"
-    }
-   },
-   "move_in": "2027-01",
-   "flags": null,
-   "builder": "(주)명일건설",
-   "phone": "0319434400",
-   "homepage": "https://www.lynn.co.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930042&pblancNo=2026930042",
-   "price_max_manwon": 54250,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9891A",
-     "area_m2": 113.6235,
-     "general_households": 0,
-     "special_households": 1,
-     "special_by_kind": null,
-     "price_top_manwon": 54250
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910257-2026910257",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "파주 운정신도시 우미 린 더 센텀",
-   "sido": "경기",
-   "sigungu": "파주시",
-   "address": "경기도 파주시 물향기1로 45(동패동) 운정중앙역 우미 린 더 센텀",
-   "total_households": 2,
-   "announce_date": "2026-10-26",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-02",
-     "end": "2026-11-02"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-05",
-    "contract": {
-     "start": "2026-11-13",
-     "end": "2026-11-13"
-    }
-   },
-   "move_in": "2027-01",
-   "flags": null,
-   "builder": "(주)명일건설",
-   "phone": "0319434400",
-   "homepage": "https://www.lynn.co.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910257&pblancNo=2026910257",
-   "price_max_manwon": 54250,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9891A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 54250
-    },
-    {
-     "model_no": "02",
-     "type": "084.9867B",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 53450
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910269-2026910269",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "화서역 호수공원 아너스빌",
-   "sido": "경기",
-   "sigungu": "수원시",
-   "address": "경기도 수원시 권선구 서둔동 212-1번지 일원",
-   "total_households": 169,
-   "announce_date": "2026-10-26",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-02",
-     "end": "2026-11-02"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-06",
-    "contract": {
-     "start": "2026-11-13",
-     "end": "2026-11-13"
-    }
-   },
-   "move_in": "2029-10",
-   "flags": null,
-   "builder": "삼환기업(주)",
-   "phone": "15511480",
-   "homepage": "https://www.화서역아너스빌.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910269&pblancNo=2026910269",
-   "price_max_manwon": 89800,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.7459A",
-     "area_m2": null,
-     "general_households": 26,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 89800
-    },
-    {
-     "model_no": "02",
-     "type": "084.8508B",
-     "area_m2": null,
-     "general_households": 76,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 89300
-    },
-    {
-     "model_no": "03",
-     "type": "084.9663D",
-     "area_m2": null,
-     "general_households": 67,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 89300
     }
    ]
   },
@@ -3170,62 +2529,6 @@
    ]
   },
   {
-   "id": "remndr-2026910281-2026910281",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "빌리브센트하이(2차)",
-   "sido": "경기",
-   "sigungu": "남양주시",
-   "address": "경기도 남양주시 화도읍 마석우리 295-32번지 일원",
-   "total_households": 5,
-   "announce_date": "2026-11-02",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-09",
-     "end": "2026-11-09"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-12",
-    "contract": {
-     "start": "2026-11-14",
-     "end": "2026-11-14"
-    }
-   },
-   "move_in": "2026-12",
-   "flags": null,
-   "builder": "(주)에코월드이엔씨",
-   "phone": "15884940",
-   "homepage": "https://cent.villiv.co.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910281&pblancNo=2026910281",
-   "price_max_manwon": 78200,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9760B",
-     "area_m2": null,
-     "general_households": 4,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 67700
-    },
-    {
-     "model_no": "02",
-     "type": "098.9850B",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 78200
-    }
-   ]
-  },
-  {
    "id": "apt-2026000533-2026000533",
    "kind": "apt",
    "kind_label": "APT",
@@ -4201,118 +3504,6 @@
    ]
   },
   {
-   "id": "remndr-2026910282-2026910282",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "광명 시티프라디움 에듀하임",
-   "sido": "경기",
-   "sigungu": "광명시",
-   "address": "경기도 광명시 소하동 광명 구름산지구 도시개발사업지구 A6BL",
-   "total_households": 21,
-   "announce_date": "2026-11-05",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-10",
-     "end": "2026-11-10"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-13",
-    "contract": {
-     "start": "2026-11-20",
-     "end": "2026-11-20"
-    }
-   },
-   "move_in": "2029-03",
-   "flags": null,
-   "builder": "(주)시티글로벌",
-   "phone": "18996851",
-   "homepage": "https://광명시티프라디움.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910282&pblancNo=2026910282",
-   "price_max_manwon": 119800,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "059.7421B",
-     "area_m2": null,
-     "general_households": 4,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 82700
-    },
-    {
-     "model_no": "02",
-     "type": "084.9796D",
-     "area_m2": null,
-     "general_households": 17,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 119800
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910279-2026910279",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "봉담자이 프라이드시티",
-   "sido": "경기",
-   "sigungu": "화성특례시",
-   "address": "경기도 화성특례시 효행구 봉담읍 삼봉안길 30 (봉담내리지구 A1블록 봉담자이 프라이드시티)",
-   "total_households": 2,
-   "announce_date": "2026-11-05",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-10",
-     "end": "2026-11-10"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-13",
-    "contract": {
-     "start": "2026-11-20",
-     "end": "2026-11-20"
-    }
-   },
-   "move_in": "2026-12",
-   "flags": null,
-   "builder": "디에스디삼호(주)",
-   "phone": "0312784145",
-   "homepage": "https://www.idsd.co.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910279&pblancNo=2026910279",
-   "price_max_manwon": 46220,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.7822A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 46220
-    },
-    {
-     "model_no": "02",
-     "type": "084.3879B",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 45770
-    }
-   ]
-  },
-  {
    "id": "apt-2026820014-2026820014",
    "kind": "apt",
    "kind_label": "APT",
@@ -4490,62 +3681,6 @@
      "special_households": null,
      "special_by_kind": null,
      "price_top_manwon": 51800
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910280-2026910280",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "오남역 서희스타힐스 여의재 3단지 (조합원 취소분)",
-   "sido": "경기",
-   "sigungu": "남양주시",
-   "address": "경기도 남양주시 오남읍 양지리 186-10번지 일원",
-   "total_households": 6,
-   "announce_date": "2026-11-06",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-11",
-     "end": "2026-11-11"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-16",
-    "contract": {
-     "start": "2026-11-18",
-     "end": "2026-11-18"
-    }
-   },
-   "move_in": "2029-01",
-   "flags": null,
-   "builder": "양지7지구 3단지 지역주택조합",
-   "phone": "15550074",
-   "homepage": "https://www.오남역서희스타힐스여의재.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910280&pblancNo=2026910280",
-   "price_max_manwon": 70900,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "075.4603",
-     "area_m2": null,
-     "general_households": 4,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 64900
-    },
-    {
-     "model_no": "02",
-     "type": "084.9596",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 70900
     }
    ]
   },
@@ -5035,53 +4170,6 @@
    ]
   },
   {
-   "id": "remndr-2026910288-2026910288",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "안양자이 더 포레스트",
-   "sido": "경기",
-   "sigungu": "안양시",
-   "address": "경기도 안양시 만안구 석수2동 38번지 일대",
-   "total_households": 1,
-   "announce_date": "2026-11-11",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-16",
-     "end": "2026-11-16"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-19",
-    "contract": {
-     "start": "2026-11-26",
-     "end": "2026-11-26"
-    }
-   },
-   "move_in": "2026-11",
-   "flags": null,
-   "builder": "화창지구재개발정비사업조합",
-   "phone": "0220520180",
-   "homepage": "https://xi.co.kr/YYH",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910288&pblancNo=2026910288",
-   "price_max_manwon": 68270,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "059.9871A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 68270
-    }
-   ]
-  },
-  {
    "id": "apt-2026000553-2026000553",
    "kind": "apt",
    "kind_label": "APT",
@@ -5231,71 +4319,6 @@
    ]
   },
   {
-   "id": "remndr-2026910293-2026910293",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "이천자이 더 리체",
-   "sido": "경기",
-   "sigungu": "이천시",
-   "address": "경기도 이천시 증포동 502번지",
-   "total_households": 3,
-   "announce_date": "2026-11-11",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-16",
-     "end": "2026-11-16"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-19",
-    "contract": {
-     "start": "2026-11-26",
-     "end": "2026-11-26"
-    }
-   },
-   "move_in": "2026-11",
-   "flags": null,
-   "builder": "교보자산신탁(주)",
-   "phone": "0220520180",
-   "homepage": "https://xi.co.kr/irc",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910293&pblancNo=2026910293",
-   "price_max_manwon": 69700,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9400B",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 49290
-    },
-    {
-     "model_no": "02",
-     "type": "084.9400C",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 51390
-    },
-    {
-     "model_no": "03",
-     "type": "120.5800",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 69700
-    }
-   ]
-  },
-  {
    "id": "apt-2026000557-2026000557",
    "kind": "apt",
    "kind_label": "APT",
@@ -5403,89 +4426,6 @@
       "기타": 0
      },
      "price_top_manwon": 69100
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910284-2026910284",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "중동역 다채로움 더원",
-   "sido": "경기",
-   "sigungu": "부천시",
-   "address": "경기도 부천시 소사구 송내동 365-1번지 일원",
-   "total_households": 23,
-   "announce_date": "2026-11-10",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-16",
-     "end": "2026-11-16"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-19",
-    "contract": {
-     "start": "2026-11-24",
-     "end": "2026-11-24"
-    }
-   },
-   "move_in": "2028-08",
-   "flags": null,
-   "builder": "송내동 성우아파트 소규모재건축정비사업조합",
-   "phone": "0326132355",
-   "homepage": "http://중동역다채로움더원.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910284&pblancNo=2026910284",
-   "price_max_manwon": 79300,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "054.8244",
-     "area_m2": null,
-     "general_households": 7,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 54900
-    },
-    {
-     "model_no": "02",
-     "type": "059.9935B",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 59200
-    },
-    {
-     "model_no": "03",
-     "type": "060.7403",
-     "area_m2": null,
-     "general_households": 5,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 61200
-    },
-    {
-     "model_no": "04",
-     "type": "084.9888A",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 75300
-    },
-    {
-     "model_no": "05",
-     "type": "084.9933B",
-     "area_m2": null,
-     "general_households": 7,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 79300
     }
    ]
   },
@@ -5753,109 +4693,6 @@
    ]
   },
   {
-   "id": "remndr-2026910290-2026910290",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "청계 노르웨이숲(14차)",
-   "sido": "서울",
-   "sigungu": "중구",
-   "address": "서울특별시 중구 황학동 1756번지 일원",
-   "total_households": 6,
-   "announce_date": "2026-11-09",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-16",
-     "end": "2026-11-17"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-20",
-    "contract": {
-     "start": "2026-11-23",
-     "end": "2026-11-25"
-    }
-   },
-   "move_in": "2028-07",
-   "flags": null,
-   "builder": "황학동청계지역주택조합",
-   "phone": "15550807",
-   "homepage": "https://청계노르웨이숲.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910290&pblancNo=2026910290",
-   "price_max_manwon": 73826,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "039.6950",
-     "area_m2": null,
-     "general_households": 6,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 73826
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910297-2026910297",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "평택 고덕 국제신도시 A-55 대광로제비앙 모아엘가(4차)",
-   "sido": "경기",
-   "sigungu": "평택시",
-   "address": "경기도 평택시 고덕국제8로 10(고덕동 2705-1)",
-   "total_households": 3,
-   "announce_date": "2026-11-11",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-16",
-     "end": "2026-11-16"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-19",
-    "contract": {
-     "start": "2026-11-26",
-     "end": "2026-11-26"
-    }
-   },
-   "move_in": "2027-02",
-   "flags": null,
-   "builder": "(주)덕원이앤씨",
-   "phone": "18118500",
-   "homepage": "http://평택고덕대광로제비앙모아엘가.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910297&pblancNo=2026910297",
-   "price_max_manwon": 50600,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9452A",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 50600
-    },
-    {
-     "model_no": "02",
-     "type": "084.9704B",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 50600
-    }
-   ]
-  },
-  {
    "id": "opt-2026940249-2026940249",
    "kind": "opt",
    "kind_label": "임의공급",
@@ -5955,80 +4792,6 @@
      "special_households": null,
      "special_by_kind": null,
      "price_top_manwon": 439800
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910299-2026910299",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "용인 양지 서희스타힐스 하이뷰 (조합원 취소분)",
-   "sido": "경기",
-   "sigungu": "용인시",
-   "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
-   "total_households": 19,
-   "announce_date": "2026-11-13",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-18",
-     "end": "2026-11-18"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-23",
-    "contract": {
-     "start": "2026-11-26",
-     "end": "2026-11-26"
-    }
-   },
-   "move_in": "2030-09",
-   "flags": null,
-   "builder": "양지지구 2블럭 지역주택조합",
-   "phone": "15447885",
-   "homepage": "https://www.starhills-yg.co.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910299&pblancNo=2026910299",
-   "price_max_manwon": 57900,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "059.9671A",
-     "area_m2": null,
-     "general_households": 12,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 44500
-    },
-    {
-     "model_no": "02",
-     "type": "074.9936A",
-     "area_m2": null,
-     "general_households": 3,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 53200
-    },
-    {
-     "model_no": "03",
-     "type": "084.9999A",
-     "area_m2": null,
-     "general_households": 3,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 57900
-    },
-    {
-     "model_no": "04",
-     "type": "084.9989B",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 55300
     }
    ]
   },
@@ -6197,65 +4960,6 @@
      "special_households": null,
      "special_by_kind": null,
      "price_top_manwon": 118000
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026930046-2026930046",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "불법행위 재공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "광주 송정 중흥S-클래스 파크뷰",
-   "sido": "경기",
-   "sigungu": "광주시",
-   "address": "경기도 광주시 광주대로 142",
-   "total_households": 2,
-   "announce_date": "2026-11-18",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-23",
-     "end": "2026-11-23"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": {
-     "start": "2026-11-23",
-     "end": "2026-11-23"
-    },
-    "winner_date": "2026-11-26",
-    "contract": {
-     "start": "2026-12-03",
-     "end": "2026-12-03"
-    }
-   },
-   "move_in": "2026-12",
-   "flags": null,
-   "builder": "송정파크 주식회사",
-   "phone": "0312163840",
-   "homepage": "https://www.s-class.co.kr/",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930046&pblancNo=2026930046",
-   "price_max_manwon": 41668,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "059.8670A",
-     "area_m2": 79.4728,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 41668
-    },
-    {
-     "model_no": "02",
-     "type": "059.7670C",
-     "area_m2": 79.8797,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 40968
     }
    ]
   },
@@ -6619,77 +5323,6 @@
       "기타": 0
      },
      "price_top_manwon": 140840
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026930045-2026930045",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "불법행위 재공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "잠실 래미안아이파크",
-   "sido": "서울",
-   "sigungu": "송파구",
-   "address": "서울특별시 송파구 신천동 20-4번지 일대(잠실진주주택재건축정비사업)",
-   "total_households": 3,
-   "announce_date": "2026-11-17",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-23",
-     "end": "2026-11-24"
-    },
-    "special": {
-     "start": "2026-11-23",
-     "end": "2026-11-23"
-    },
-    "rank1": null,
-    "rank2": null,
-    "general": {
-     "start": "2026-11-24",
-     "end": "2026-11-24"
-    },
-    "winner_date": "2026-11-27",
-    "contract": {
-     "start": "2026-12-04",
-     "end": "2026-12-04"
-    }
-   },
-   "move_in": "2027-01",
-   "flags": null,
-   "builder": "잠실진주아파트주택재건축정비사업조합",
-   "phone": "0264167795",
-   "homepage": "https://www.raemian.co.kr/sales/s/jamsiljinju",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930045&pblancNo=2026930045",
-   "price_max_manwon": 185607,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "043.7300",
-     "area_m2": 68.98,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 110548
-    },
-    {
-     "model_no": "02",
-     "type": "059.4700A",
-     "area_m2": 88.17,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 157939
-    },
-    {
-     "model_no": "03",
-     "type": "084.9600D",
-     "area_m2": 113.37,
-     "general_households": 0,
-     "special_households": 1,
-     "special_by_kind": null,
-     "price_top_manwon": 185607
     }
    ]
   },
@@ -7363,195 +5996,6 @@
    ]
   },
   {
-   "id": "remndr-2026910304-2026910304",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "더샵 분당하이스트(2차)",
-   "sido": "경기",
-   "sigungu": "성남시",
-   "address": "경기도 성남시 분당구 정자동 90번지",
-   "total_households": 34,
-   "announce_date": "2026-11-23",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-30",
-     "end": "2026-11-30"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-12-03",
-    "contract": {
-     "start": "2026-12-05",
-     "end": "2026-12-05"
-    }
-   },
-   "move_in": "2027-12",
-   "flags": null,
-   "builder": "느티마을4단지 리모델링주택조합",
-   "phone": "18001430",
-   "homepage": "https://더샵분당하이스트.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910304&pblancNo=2026910304",
-   "price_max_manwon": 298100,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "074.0000A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 234200
-    },
-    {
-     "model_no": "02",
-     "type": "074.4400D",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 230200
-    },
-    {
-     "model_no": "03",
-     "type": "084.0000A",
-     "area_m2": null,
-     "general_households": 18,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 298100
-    },
-    {
-     "model_no": "04",
-     "type": "084.0000C",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 273900
-    },
-    {
-     "model_no": "05",
-     "type": "084.6400G",
-     "area_m2": null,
-     "general_households": 12,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 292000
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026930048-2026930048",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "불법행위 재공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급",
-   "sido": "경기",
-   "sigungu": "화성시",
-   "address": "경기도 화성시 신동 동탄2택지개발지구(A57-2블럭)",
-   "total_households": 1,
-   "announce_date": "2026-11-23",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-30",
-     "end": "2026-11-30"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": {
-     "start": "2026-11-30",
-     "end": "2026-11-30"
-    },
-    "winner_date": "2026-12-03",
-    "contract": {
-     "start": "2026-12-10",
-     "end": "2026-12-10"
-    }
-   },
-   "move_in": "2027-01",
-   "flags": null,
-   "builder": "주식회사 하이아트이앤씨",
-   "phone": "0234687746",
-   "homepage": "https://blog.naver.com/kkvista",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930048&pblancNo=2026930048",
-   "price_max_manwon": 55320,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9676A",
-     "area_m2": 111.6975,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 55320
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910303-2026910303",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "동탄신도시 금강펜테리움 7차 센트럴파크(2차)",
-   "sido": "경기",
-   "sigungu": "화성시",
-   "address": "경기도 화성시 동탄구 동탄신리천로8길 17, 동탄신도시 금강펜테리움 7차 센트럴파크",
-   "total_households": 4,
-   "announce_date": "2026-11-23",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-30",
-     "end": "2026-11-30"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-12-03",
-    "contract": {
-     "start": "2026-12-10",
-     "end": "2026-12-10"
-    }
-   },
-   "move_in": "2027-01",
-   "flags": null,
-   "builder": "주식회사 하이아트이앤씨",
-   "phone": "0234687746",
-   "homepage": "https://blog.naver.com/kkvista",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910303&pblancNo=2026910303",
-   "price_max_manwon": 55810,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9676A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 55320
-    },
-    {
-     "model_no": "02",
-     "type": "084.9264B",
-     "area_m2": null,
-     "general_households": 3,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 55810
-    }
-   ]
-  },
-  {
    "id": "apt-2026000591-2026000591",
    "kind": "apt",
    "kind_label": "APT",
@@ -7896,212 +6340,6 @@
    ]
   },
   {
-   "id": "remndr-2026910305-2026910305",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "판교TH212(2차)",
-   "sido": "경기",
-   "sigungu": "성남시",
-   "address": "경기도 성남시 분당구 판교대장지구 B2, B3BL",
-   "total_households": 1,
-   "announce_date": "2026-11-23",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-30",
-     "end": "2026-11-30"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-12-03",
-    "contract": {
-     "start": "2026-12-10",
-     "end": "2026-12-10"
-    }
-   },
-   "move_in": "2027-01",
-   "flags": null,
-   "builder": "(주)하이아트",
-   "phone": "0234687746",
-   "homepage": "https://blog.naver.com/kkvista",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910305&pblancNo=2026910305",
-   "price_max_manwon": 159300,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "128.8329C",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 159300
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910301-2026910301",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "이천 서희스타힐스 SKY (조합원 취소분)",
-   "sido": "경기",
-   "sigungu": "이천시",
-   "address": "경기도 이천시 안흥동 279-1번지 일원",
-   "total_households": 3,
-   "announce_date": "2026-11-23",
-   "schedule": {
-    "receipt": {
-     "start": "2026-12-01",
-     "end": "2026-12-01"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-12-04",
-    "contract": {
-     "start": "2026-12-08",
-     "end": "2026-12-08"
-    }
-   },
-   "move_in": "2029-01",
-   "flags": null,
-   "builder": "안흥동 지역주택조합",
-   "phone": "15776803",
-   "homepage": "http://www.이천서희스타힐스스카이.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910301&pblancNo=2026910301",
-   "price_max_manwon": 65460,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9800A",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 65460
-    },
-    {
-     "model_no": "02",
-     "type": "084.9900C",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 63050
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910302-2026910302",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "한화포레나 영흥숲(4차)",
-   "sido": "경기",
-   "sigungu": "수원시",
-   "address": "경기도 수원시 영통구 원천동 333-1번지 일원",
-   "total_households": 2,
-   "announce_date": "2026-11-23",
-   "schedule": {
-    "receipt": {
-     "start": "2026-12-01",
-     "end": "2026-12-01"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-12-04",
-    "contract": {
-     "start": "2026-12-11",
-     "end": "2026-12-11"
-    }
-   },
-   "move_in": "2026-12",
-   "flags": null,
-   "builder": "(주)한화",
-   "phone": "0318989447",
-   "homepage": null,
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910302&pblancNo=2026910302",
-   "price_max_manwon": 57600,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "066.8113",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 51220
-    },
-    {
-     "model_no": "02",
-     "type": "068.9883",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 57600
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910311-2026910311",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "향남역 그로브 스위첸",
-   "sido": "경기",
-   "sigungu": "화성특례시",
-   "address": "경기도 화성특례시 만세구 향남읍 하길리 404-2번지 일원",
-   "total_households": 2,
-   "announce_date": "2026-11-26",
-   "schedule": {
-    "receipt": {
-     "start": "2026-12-01",
-     "end": "2026-12-01"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-12-04",
-    "contract": {
-     "start": "2026-12-11",
-     "end": "2026-12-11"
-    }
-   },
-   "move_in": "2029-06",
-   "flags": null,
-   "builder": "대신자산신탁 주식회사",
-   "phone": "18441050",
-   "homepage": "https://향남역스위첸.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910311&pblancNo=2026910311",
-   "price_max_manwon": 44940,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "071.8178",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 44940
-    }
-   ]
-  },
-  {
    "id": "opt-2026940266-2026940266",
    "kind": "opt",
    "kind_label": "임의공급",
@@ -8154,56 +6392,6 @@
      "special_households": null,
      "special_by_kind": null,
      "price_top_manwon": 71185
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026930047-2026930047",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "불법행위 재공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "청량리 롯데캐슬 하이루체",
-   "sido": "서울",
-   "sigungu": "동대문구",
-   "address": "서울특별시 동대문구 청량리동 199번지 일원",
-   "total_households": 1,
-   "announce_date": "2026-11-26",
-   "schedule": {
-    "receipt": {
-     "start": "2026-12-02",
-     "end": "2026-12-02"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": {
-     "start": "2026-12-02",
-     "end": "2026-12-02"
-    },
-    "winner_date": "2026-12-07",
-    "contract": {
-     "start": "2026-12-10",
-     "end": "2026-12-10"
-    }
-   },
-   "move_in": "2026-12",
-   "flags": null,
-   "builder": "청량리제7구역주택재개발정비사업조합",
-   "phone": "0232955769",
-   "homepage": "https://www.lottecastle.co.kr/APT/AT00395/main/index.do",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
-   "price_max_manwon": 82383,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "059.9314B",
-     "area_m2": 81.5514,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 82383
     }
    ]
   },
@@ -8449,163 +6637,6 @@
    ]
   },
   {
-   "id": "remndr-2026910312-2026910312",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "아크메르 동탄 95",
-   "sido": "경기",
-   "sigungu": "화성특례시",
-   "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
-   "total_households": 182,
-   "announce_date": "2026-12-02",
-   "schedule": {
-    "receipt": {
-     "start": "2026-12-07",
-     "end": "2026-12-07"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-12-10",
-    "contract": {
-     "start": "2026-12-12",
-     "end": "2026-12-12"
-    }
-   },
-   "move_in": "2032-01",
-   "flags": null,
-   "builder": "케이비부동산신탁(주)",
-   "phone": "15228111",
-   "homepage": "https://아크메르동탄.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
-   "price_max_manwon": 401320,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9970C",
-     "area_m2": null,
-     "general_households": 110,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 171210
-    },
-    {
-     "model_no": "02",
-     "type": "084.9998F",
-     "area_m2": null,
-     "general_households": 68,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 171530
-    },
-    {
-     "model_no": "03",
-     "type": "184.9968B",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 391150
-    },
-    {
-     "model_no": "04",
-     "type": "188.9949A",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 401320
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910313-2026910313",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "아크메르 동탄 99",
-   "sido": "경기",
-   "sigungu": "화성특례시",
-   "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
-   "total_households": 371,
-   "announce_date": "2026-12-02",
-   "schedule": {
-    "receipt": {
-     "start": "2026-12-07",
-     "end": "2026-12-07"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-12-10",
-    "contract": {
-     "start": "2026-12-12",
-     "end": "2026-12-12"
-    }
-   },
-   "move_in": "2032-01",
-   "flags": null,
-   "builder": "케이비부동산신탁(주)",
-   "phone": "15228111",
-   "homepage": "https://아크메르동탄.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
-   "price_max_manwon": 347450,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9916A",
-     "area_m2": null,
-     "general_households": 289,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 171420
-    },
-    {
-     "model_no": "02",
-     "type": "099.9965A",
-     "area_m2": null,
-     "general_households": 76,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 191440
-    },
-    {
-     "model_no": "03",
-     "type": "148.9945E",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 316460
-    },
-    {
-     "model_no": "04",
-     "type": "158.9937D",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 337600
-    },
-    {
-     "model_no": "05",
-     "type": "162.9999C",
-     "area_m2": null,
-     "general_households": 4,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 347450
-    }
-   ]
-  },
-  {
    "id": "apt-2026000612-2026000612",
    "kind": "apt",
    "kind_label": "APT",
@@ -8751,103 +6782,6 @@
       "기타": 0
      },
      "price_top_manwon": 56800
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026930049-2026930049",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "불법행위 재공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "e편한세상 시흥장현 퍼스트베뉴",
-   "sido": "경기",
-   "sigungu": "시흥시",
-   "address": "경기도 시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
-   "total_households": 1,
-   "announce_date": "2026-12-02",
-   "schedule": {
-    "receipt": {
-     "start": "2026-12-07",
-     "end": "2026-12-07"
-    },
-    "special": {
-     "start": "2026-12-07",
-     "end": "2026-12-07"
-    },
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-12-10",
-    "contract": {
-     "start": "2027-01-19",
-     "end": "2027-01-19"
-    }
-   },
-   "move_in": "2027-03",
-   "flags": null,
-   "builder": "시흥도시공사",
-   "phone": "0313415336",
-   "homepage": null,
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
-   "price_max_manwon": 45700,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9903C",
-     "area_m2": 109.4487,
-     "general_households": 0,
-     "special_households": 1,
-     "special_by_kind": null,
-     "price_top_manwon": 45700
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910308-2026910308",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "화성 향남 롯데캐슬 시그니처",
-   "sido": "경기",
-   "sigungu": "화성시",
-   "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
-   "total_households": 37,
-   "announce_date": "2026-12-02",
-   "schedule": {
-    "receipt": {
-     "start": "2026-12-08",
-     "end": "2026-12-08"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-12-11",
-    "contract": {
-     "start": "2026-12-12",
-     "end": "2026-12-12"
-    }
-   },
-   "move_in": "2029-12",
-   "flags": null,
-   "builder": "신영부동산신탁 주식회사",
-   "phone": "15511542",
-   "homepage": "https://www.hwaseong-lottecastlesignature.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308",
-   "price_max_manwon": 53900,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.4447D",
-     "area_m2": null,
-     "general_households": 37,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 53900
     }
    ]
   },
@@ -9558,127 +7492,6 @@
    ]
   },
   {
-   "id": "remndr-2026910315-2026910315",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "중앙하이츠 구성 플랫폼시티",
-   "sido": "경기",
-   "sigungu": "용인시",
-   "address": "경기도 용인시 기흥구 마북동 298-1번지 일원",
-   "total_households": 21,
-   "announce_date": "2026-12-09",
-   "schedule": {
-    "receipt": {
-     "start": "2026-12-14",
-     "end": "2026-12-14"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-12-17",
-    "contract": {
-     "start": "2026-12-22",
-     "end": "2026-12-22"
-    }
-   },
-   "move_in": "2028-06",
-   "flags": null,
-   "builder": "마북동298의1번지일원가로주택정비사업조합",
-   "phone": "18991008",
-   "homepage": "https://www.중앙하이츠구성플랫폼시티.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315",
-   "price_max_manwon": 85210,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "059.9670A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 57730
-    },
-    {
-     "model_no": "02",
-     "type": "074.9857",
-     "area_m2": null,
-     "general_households": 6,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 75080
-    },
-    {
-     "model_no": "03",
-     "type": "079.9780",
-     "area_m2": null,
-     "general_households": 9,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 82270
-    },
-    {
-     "model_no": "04",
-     "type": "084.9932",
-     "area_m2": null,
-     "general_households": 5,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 85210
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910320-2026910320",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "평택 고덕 우미 린 더 프리미어",
-   "sido": "경기",
-   "sigungu": "평택시",
-   "address": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
-   "total_households": 5,
-   "announce_date": "2026-12-08",
-   "schedule": {
-    "receipt": {
-     "start": "2026-12-14",
-     "end": "2026-12-14"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-12-17",
-    "contract": {
-     "start": "2026-12-22",
-     "end": "2026-12-22"
-    }
-   },
-   "move_in": "2029-05",
-   "flags": null,
-   "builder": "우미건설(주),지에스건설(주),이에스아이주식회사",
-   "phone": "0316661003",
-   "homepage": "https://pg2.lynn.co.kr/",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
-   "price_max_manwon": 66760,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "111.5911A",
-     "area_m2": null,
-     "general_households": 5,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 66760
-    }
-   ]
-  },
-  {
    "id": "apt-2026000621-2026000621",
    "kind": "apt",
    "kind_label": "APT",
@@ -9967,62 +7780,6 @@
       "기타": 1
      },
      "price_top_manwon": 59374
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910314-2026910314",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "천왕역 모아엘가 트레뷰(12차)",
-   "sido": "서울",
-   "sigungu": "구로구",
-   "address": "서울특별시 구로구 오리로 1165",
-   "total_households": 18,
-   "announce_date": "2026-12-10",
-   "schedule": {
-    "receipt": {
-     "start": "2026-12-15",
-     "end": "2026-12-15"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-12-18",
-    "contract": {
-     "start": "2026-12-21",
-     "end": "2026-12-21"
-    }
-   },
-   "move_in": "2027-03",
-   "flags": null,
-   "builder": "주식회사 이레에이치앤씨",
-   "phone": "0269511232",
-   "homepage": "https://천왕역모아엘가트레뷰.net",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
-   "price_max_manwon": 108600,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.5396A",
-     "area_m2": null,
-     "general_households": 12,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 107600
-    },
-    {
-     "model_no": "02",
-     "type": "084.8949B",
-     "area_m2": null,
-     "general_households": 6,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 108600
     }
    ]
   },
@@ -10905,6 +8662,233 @@
       "기타": 2
      },
      "price_top_manwon": 57267
+    }
+   ]
+  },
+  {
+   "id": "apt-2026000648-2026000648",
+   "kind": "apt",
+   "kind_label": "APT",
+   "house_type": "APT",
+   "house_detail": "국민",
+   "sale_type": "분양주택",
+   "name": "수원당수지구 B-3블록 공공분양주택",
+   "sido": "경기",
+   "sigungu": "수원시",
+   "address": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구 내 B-3블록",
+   "total_households": 394,
+   "announce_date": "2026-12-18",
+   "schedule": {
+    "receipt": {
+     "start": "2026-12-28",
+     "end": "2026-12-30"
+    },
+    "special": null,
+    "rank1": {
+     "start": "2026-12-28",
+     "end": "2026-12-29"
+    },
+    "rank2": {
+     "start": "2026-12-30",
+     "end": "2026-12-30"
+    },
+    "general": null,
+    "winner_date": "2027-01-14",
+    "contract": {
+     "start": "2027-04-06",
+     "end": "2027-04-09"
+    },
+    "rank1_by_area": {
+     "해당지역": {
+      "start": "2026-12-28",
+      "end": "2026-12-29"
+     },
+     "경기": {
+      "start": "2026-12-28",
+      "end": "2026-12-29"
+     },
+     "기타지역": {
+      "start": "2026-12-28",
+      "end": "2026-12-29"
+     }
+    },
+    "rank2_by_area": {
+     "해당지역": {
+      "start": "2026-12-30",
+      "end": "2026-12-30"
+     },
+     "경기": {
+      "start": "2026-12-30",
+      "end": "2026-12-30"
+     },
+     "기타지역": {
+      "start": "2026-12-30",
+      "end": "2026-12-30"
+     }
+    }
+   },
+   "move_in": "2029-07",
+   "flags": {
+    "투기과열": false,
+    "조정대상": false,
+    "분양가상한제": true,
+    "공공주택지구": true,
+    "대규모택지": true
+   },
+   "builder": "주식회사 대광건영, 주식회사 무진종합건설, 주식회사 케이디",
+   "phone": "0312975229",
+   "homepage": "https://apply.lh.or.kr",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
+   "price_max_manwon": 72515,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "059.0000A",
+     "area_m2": 82.698,
+     "general_households": 37,
+     "special_households": 109,
+     "special_by_kind": {
+      "다자녀": 15,
+      "신혼부부": 15,
+      "생애최초": 22,
+      "청년": 0,
+      "신생아": 30,
+      "노부모부양": 4,
+      "기관추천": 21,
+      "이전기관": 0,
+      "기타": 2
+     },
+     "price_top_manwon": 50801
+    },
+    {
+     "model_no": "02",
+     "type": "074.0000A",
+     "area_m2": 103.3381,
+     "general_households": 38,
+     "special_households": 112,
+     "special_by_kind": {
+      "다자녀": 16,
+      "신혼부부": 16,
+      "생애최초": 22,
+      "청년": 0,
+      "신생아": 30,
+      "노부모부양": 4,
+      "기관추천": 22,
+      "이전기관": 0,
+      "기타": 2
+     },
+     "price_top_manwon": 61976
+    },
+    {
+     "model_no": "03",
+     "type": "084.0000A",
+     "area_m2": 116.8775,
+     "general_households": 24,
+     "special_households": 74,
+     "special_by_kind": {
+      "다자녀": 10,
+      "신혼부부": 10,
+      "생애최초": 15,
+      "청년": 0,
+      "신생아": 20,
+      "노부모부양": 3,
+      "기관추천": 15,
+      "이전기관": 0,
+      "기타": 1
+     },
+     "price_top_manwon": 72515
+    }
+   ]
+  },
+  {
+   "id": "apt-2026000642-2026000642",
+   "kind": "apt",
+   "kind_label": "APT",
+   "house_type": "APT",
+   "house_detail": "민영",
+   "sale_type": "분양주택",
+   "name": "지웰 엘리움 양주 덕계역(2회차)",
+   "sido": "경기",
+   "sigungu": "양주시",
+   "address": "경기도 양주시 덕계동 152번지 일원(양주 덕계공업지구 특별계획구역 복합용지2BL)",
+   "total_households": 240,
+   "announce_date": "2026-12-18",
+   "schedule": {
+    "receipt": {
+     "start": "2026-12-28",
+     "end": "2026-12-30"
+    },
+    "special": {
+     "start": "2026-12-28",
+     "end": "2026-12-28"
+    },
+    "rank1": {
+     "start": "2026-12-29",
+     "end": "2026-12-29"
+    },
+    "rank2": {
+     "start": "2026-12-30",
+     "end": "2026-12-30"
+    },
+    "general": null,
+    "winner_date": "2027-01-06",
+    "contract": {
+     "start": "2027-01-18",
+     "end": "2027-01-20"
+    },
+    "rank1_by_area": {
+     "해당지역": {
+      "start": "2026-12-29",
+      "end": "2026-12-29"
+     },
+     "기타지역": {
+      "start": "2026-12-29",
+      "end": "2026-12-29"
+     }
+    },
+    "rank2_by_area": {
+     "해당지역": {
+      "start": "2026-12-30",
+      "end": "2026-12-30"
+     },
+     "기타지역": {
+      "start": "2026-12-30",
+      "end": "2026-12-30"
+     }
+    }
+   },
+   "move_in": "2029-04",
+   "flags": {
+    "투기과열": false,
+    "조정대상": false,
+    "분양가상한제": false,
+    "공공주택지구": false,
+    "대규모택지": false
+   },
+   "builder": "대방산업개발 주식회사",
+   "phone": "15330554",
+   "homepage": "https://sales.g-well.co.kr/yjdg/",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
+   "price_max_manwon": 35100,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "049.9922",
+     "area_m2": 67.951,
+     "general_households": 108,
+     "special_households": 132,
+     "special_by_kind": {
+      "다자녀": 24,
+      "신혼부부": 36,
+      "생애최초": 17,
+      "청년": 0,
+      "신생아": 24,
+      "노부모부양": 7,
+      "기관추천": 24,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 35100
     }
    ]
   }
