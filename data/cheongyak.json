@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-12-19T09:39:11+09:00",
- "base_date": "2026-12-19",
- "window_from": "2026-10-20",
+ "collected_at": "2026-12-20T08:55:32+09:00",
+ "base_date": "2026-12-20",
+ "window_from": "2026-10-21",
  "sido": [
   "서울",
   "경기"
@@ -11,12 +11,12 @@
  "counts": {
   "apt": 44,
   "remndr": 37,
-  "opt": 29,
-  "total": 110
+  "opt": 28,
+  "total": 109
  },
  "coverage": {
-  "with_types": 110,
-  "with_price": 110
+  "with_types": 109,
+  "with_price": 109
  },
  "items": [
   {
@@ -189,62 +189,6 @@
      "special_households": null,
      "special_by_kind": null,
      "price_top_manwon": 88930
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940231-2026940231",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "의정부역 센트럴 아이파크 (5차)",
-   "sido": "경기",
-   "sigungu": "의정부시",
-   "address": "경기도 의정부시 의정부동 253-19번지 일원",
-   "total_households": 8,
-   "announce_date": "2026-10-20",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-23",
-     "end": "2026-10-23"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-28",
-    "contract": {
-     "start": "2026-10-30",
-     "end": "2026-10-30"
-    }
-   },
-   "move_in": "2029-12",
-   "flags": null,
-   "builder": "아이파크현대산업개발(주)",
-   "phone": "15660431",
-   "homepage": "https://www.i-park.com/uijeongbucentral",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940231&pblancNo=2026940231",
-   "price_max_manwon": 82600,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.8422A",
-     "area_m2": null,
-     "general_households": 3,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 82600
-    },
-    {
-     "model_no": "02",
-     "type": "084.7200B",
-     "area_m2": null,
-     "general_households": 5,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 79600
     }
    ]
   },
