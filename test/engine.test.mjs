@@ -10,19 +10,22 @@ const engine = () => {
   return new Function(code + "\nreturn { RULES, ASSUME, BASIS, loan, affordable, PMT, PV, R2, e2, priceGap, needOf, pctOf };")();
 };
 
-test("계산 기준 11-1: 버전 이력 맨 위, 금리 4.88%는 10-3 그대로, 월 상환 중간 금리도 같은 값", () => {
+test("계산 기준 12-1: 버전 이력 맨 위, 금리 4.98%, 월 상환 중간 금리도 같은 값, 신용대출 6.4%", () => {
   const E = engine();
-  assert.equal(E.ASSUME.rate, 0.0488);
-  assert.equal(E.BASIS.history[0].v, "2026.11-1");
-  assert.equal(E.BASIS.history[0].from, "2026-11-15");
-  assert.equal(E.BASIS.history[1].v, "2026.10-3");
-  assert.equal(E.BASIS.history[2].v, "2026.10-2");
+  assert.equal(E.ASSUME.rate, 0.0498);
+  assert.equal(E.BASIS.history[0].v, "2026.12-1");
+  assert.equal(E.BASIS.history[0].from, "2026-12-21");
+  assert.equal(E.BASIS.history[1].v, "2026.11-1");
+  assert.equal(E.BASIS.history[2].v, "2026.10-3");
+  assert.equal(E.BASIS.history[3].v, "2026.10-2");
   assert.match(SRC, /mort: \[\.039, ASSUME\.rate, \.0564\]/);
+  assert.match(SRC, /credit: \[\.043, \.064, \.068\]/);
+  assert.match(SRC, /const CREDIT = \{ rate: \.064,/);
 });
 
 test("대출 = min(LTV, 금액 상한, 상환능력) · 독립 계산과 같음 (가상 부부)", () => {
   const E = engine(), inc = { H: 6000, W: 4000 }, s = { price: 80000, region: "서울", type: "생애최초", incomeBasis: "합산" };
-  const r = (0.0488 + 0.03) / 12, n = 360, pay = (10000 * 0.4) / 12;
+  const r = (0.0498 + 0.03) / 12, n = 360, pay = (10000 * 0.4) / 12;
   const repay = pay * (1 - Math.pow(1 + r, -n)) / r;
   const L = E.loan(s, inc);
   assert.ok(Math.abs(L.amount - Math.min(80000 * 0.7, 60000, repay)) < 1e-6);
