@@ -1,22 +1,22 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-12-21T09:29:27+09:00",
- "base_date": "2026-12-21",
- "window_from": "2026-10-22",
+ "collected_at": "2026-12-23T01:57:55+09:00",
+ "base_date": "2026-12-23",
+ "window_from": "2026-10-24",
  "sido": [
   "서울",
   "경기"
  ],
  "counts": {
-  "apt": 43,
+  "apt": 42,
   "remndr": 34,
-  "opt": 26,
-  "total": 103
+  "opt": 25,
+  "total": 101
  },
  "coverage": {
-  "with_types": 103,
-  "with_price": 103
+  "with_types": 101,
+  "with_price": 101
  },
  "items": [
   {
@@ -574,165 +574,6 @@
       "기타": 0
      },
      "price_top_manwon": 39050
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940227-2026940227",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "화곡더리브스카이(4차)",
-   "sido": "서울",
-   "sigungu": "강서구",
-   "address": "서울특별시 강서구 가로공원로80길 40",
-   "total_households": 5,
-   "announce_date": "2026-10-22",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-26",
-     "end": "2026-10-27"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-30",
-    "contract": {
-     "start": "2026-10-31",
-     "end": "2026-10-31"
-    }
-   },
-   "move_in": "2026-11",
-   "flags": null,
-   "builder": "케이비부동산신탁(주)",
-   "phone": "18333341",
-   "homepage": null,
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940227&pblancNo=2026940227",
-   "price_max_manwon": 47449,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "033.6442",
-     "area_m2": null,
-     "general_households": 4,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 30631
-    },
-    {
-     "model_no": "02",
-     "type": "055.8501",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 47449
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940232-2026940232",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "금정역 개성로니엘(4차)",
-   "sido": "경기",
-   "sigungu": "군포시",
-   "address": "경기도 군포시 금정동 77-4번지 일원",
-   "total_households": 52,
-   "announce_date": "2026-10-23",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-27",
-     "end": "2026-10-27"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-10-30",
-    "contract": {
-     "start": "2026-11-06",
-     "end": "2026-11-06"
-    }
-   },
-   "move_in": "2026-11",
-   "flags": null,
-   "builder": "한국자산신탁(주)",
-   "phone": "15440337",
-   "homepage": "http://개성로니엘.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940232&pblancNo=2026940232",
-   "price_max_manwon": 71185,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "072.2757",
-     "area_m2": null,
-     "general_households": 25,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 71185
-    },
-    {
-     "model_no": "02",
-     "type": "081.0413",
-     "area_m2": null,
-     "general_households": 27,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 71185
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910270-2026910270",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "충정로역자이르네(2차)",
-   "sido": "서울",
-   "sigungu": "중구",
-   "address": "서울특별시 중구 중림동 157-2번지 일원",
-   "total_households": 9,
-   "announce_date": "2026-10-22",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-27",
-     "end": "2026-10-27"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-02",
-    "contract": {
-     "start": "2026-11-07",
-     "end": "2026-11-07"
-    }
-   },
-   "move_in": "2030-05",
-   "flags": null,
-   "builder": "(주)이노디앤씨",
-   "phone": "16601245",
-   "homepage": "https://충정로역자이르네.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910270&pblancNo=2026910270",
-   "price_max_manwon": 243300,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9972A",
-     "area_m2": null,
-     "general_households": 9,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 243300
     }
    ]
   },
@@ -1624,301 +1465,6 @@
      "special_households": 0,
      "special_by_kind": null,
      "price_top_manwon": 89300
-    }
-   ]
-  },
-  {
-   "id": "apt-2026000517-2026000517",
-   "kind": "apt",
-   "kind_label": "APT",
-   "house_type": "APT",
-   "house_detail": "민영",
-   "sale_type": "분양주택",
-   "name": "GTX운정중앙역 시티프라디움 3단지(후속사업)",
-   "sido": "경기",
-   "sigungu": "파주시",
-   "address": "경기도 파주시 파주운정3지구 주상복합 3블록(경기도 파주시 동패동 1673번지 일원)",
-   "total_households": 337,
-   "announce_date": "2026-10-23",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-02",
-     "end": "2026-11-04"
-    },
-    "special": {
-     "start": "2026-11-02",
-     "end": "2026-11-02"
-    },
-    "rank1": {
-     "start": "2026-11-03",
-     "end": "2026-11-03"
-    },
-    "rank2": {
-     "start": "2026-11-04",
-     "end": "2026-11-04"
-    },
-    "general": null,
-    "winner_date": "2026-11-10",
-    "contract": {
-     "start": "2026-11-25",
-     "end": "2026-11-29"
-    },
-    "rank1_by_area": {
-     "해당지역": {
-      "start": "2026-11-03",
-      "end": "2026-11-03"
-     },
-     "경기": {
-      "start": "2026-11-03",
-      "end": "2026-11-03"
-     },
-     "기타지역": {
-      "start": "2026-11-03",
-      "end": "2026-11-03"
-     }
-    },
-    "rank2_by_area": {
-     "해당지역": {
-      "start": "2026-11-04",
-      "end": "2026-11-04"
-     },
-     "경기": {
-      "start": "2026-11-04",
-      "end": "2026-11-04"
-     },
-     "기타지역": {
-      "start": "2026-11-04",
-      "end": "2026-11-04"
-     }
-    }
-   },
-   "move_in": "2030-07",
-   "flags": {
-    "투기과열": false,
-    "조정대상": false,
-    "분양가상한제": true,
-    "공공주택지구": false,
-    "대규모택지": true
-   },
-   "builder": "주식회사 시티건설, 주식회사 시티, 주식회사 시티종합건설",
-   "phone": "18996995",
-   "homepage": "https://www.gtx운정중앙역시티프라디움.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000517&pblancNo=2026000517",
-   "price_max_manwon": 99400,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "060.9995",
-     "area_m2": 83.0332,
-     "general_households": 12,
-     "special_households": 21,
-     "special_by_kind": {
-      "다자녀": 3,
-      "신혼부부": 4,
-      "생애최초": 6,
-      "청년": 0,
-      "신생아": 3,
-      "노부모부양": 2,
-      "기관추천": 3,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 58900
-    },
-    {
-     "model_no": "02",
-     "type": "084.9594",
-     "area_m2": 112.4399,
-     "general_households": 29,
-     "special_households": 48,
-     "special_by_kind": {
-      "다자녀": 8,
-      "신혼부부": 11,
-      "생애최초": 13,
-      "청년": 0,
-      "신생아": 7,
-      "노부모부양": 2,
-      "기관추천": 7,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 79800
-    },
-    {
-     "model_no": "03",
-     "type": "084.4998",
-     "area_m2": 114.2095,
-     "general_households": 31,
-     "special_households": 55,
-     "special_by_kind": {
-      "다자녀": 9,
-      "신혼부부": 12,
-      "생애최초": 15,
-      "청년": 0,
-      "신생아": 8,
-      "노부모부양": 3,
-      "기관추천": 8,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 79400
-    },
-    {
-     "model_no": "04",
-     "type": "088.5023",
-     "area_m2": 116.828,
-     "general_households": 55,
-     "special_households": 7,
-     "special_by_kind": {
-      "다자녀": 6,
-      "신혼부부": 0,
-      "생애최초": 0,
-      "청년": 0,
-      "신생아": 0,
-      "노부모부양": 1,
-      "기관추천": 0,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 84100
-    },
-    {
-     "model_no": "05",
-     "type": "115.3141",
-     "area_m2": 151.5064,
-     "general_households": 69,
-     "special_households": 10,
-     "special_by_kind": {
-      "다자녀": 8,
-      "신혼부부": 0,
-      "생애최초": 0,
-      "청년": 0,
-      "신생아": 0,
-      "노부모부양": 2,
-      "기관추천": 0,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 99400
-    }
-   ]
-  },
-  {
-   "id": "apt-2026000518-2026000518",
-   "kind": "apt",
-   "kind_label": "APT",
-   "house_type": "APT",
-   "house_detail": "민영",
-   "sale_type": "분양주택",
-   "name": "GTX운정중앙역 시티프라디움 4단지(후속사업)",
-   "sido": "경기",
-   "sigungu": "파주시",
-   "address": "경기도 파주시 파주운정3지구 주상복합 4블록(경기도 파주시 동패동 400-7번지 일원)",
-   "total_households": 358,
-   "announce_date": "2026-10-23",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-02",
-     "end": "2026-11-04"
-    },
-    "special": {
-     "start": "2026-11-02",
-     "end": "2026-11-02"
-    },
-    "rank1": {
-     "start": "2026-11-03",
-     "end": "2026-11-03"
-    },
-    "rank2": {
-     "start": "2026-11-04",
-     "end": "2026-11-04"
-    },
-    "general": null,
-    "winner_date": "2026-11-11",
-    "contract": {
-     "start": "2026-11-25",
-     "end": "2026-11-29"
-    },
-    "rank1_by_area": {
-     "해당지역": {
-      "start": "2026-11-03",
-      "end": "2026-11-03"
-     },
-     "경기": {
-      "start": "2026-11-03",
-      "end": "2026-11-03"
-     },
-     "기타지역": {
-      "start": "2026-11-03",
-      "end": "2026-11-03"
-     }
-    },
-    "rank2_by_area": {
-     "해당지역": {
-      "start": "2026-11-04",
-      "end": "2026-11-04"
-     },
-     "경기": {
-      "start": "2026-11-04",
-      "end": "2026-11-04"
-     },
-     "기타지역": {
-      "start": "2026-11-04",
-      "end": "2026-11-04"
-     }
-    }
-   },
-   "move_in": "2030-07",
-   "flags": {
-    "투기과열": false,
-    "조정대상": false,
-    "분양가상한제": true,
-    "공공주택지구": false,
-    "대규모택지": true
-   },
-   "builder": "주식회사 시티건설, 주식회사 시티, 주식회사 시티종합건설",
-   "phone": "18996995",
-   "homepage": "https://www.gtx운정중앙역시티프라디움.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000518&pblancNo=2026000518",
-   "price_max_manwon": 81400,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "060.9995",
-     "area_m2": 84.8223,
-     "general_households": 33,
-     "special_households": 59,
-     "special_by_kind": {
-      "다자녀": 9,
-      "신혼부부": 13,
-      "생애최초": 15,
-      "청년": 0,
-      "신생아": 9,
-      "노부모부양": 4,
-      "기관추천": 9,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 60100
-    },
-    {
-     "model_no": "02",
-     "type": "084.9594",
-     "area_m2": 114.9317,
-     "general_households": 95,
-     "special_households": 171,
-     "special_by_kind": {
-      "다자녀": 27,
-      "신혼부부": 39,
-      "생애최초": 45,
-      "청년": 0,
-      "신생아": 26,
-      "노부모부양": 7,
-      "기관추천": 27,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 81400
     }
    ]
   },
@@ -10215,6 +9761,71 @@
    ]
   },
   {
+   "id": "opt-2026940275-2026940275",
+   "kind": "opt",
+   "kind_label": "임의공급",
+   "house_type": "임의공급",
+   "house_detail": null,
+   "sale_type": null,
+   "name": "고촌센트럴자이(15차)",
+   "sido": "경기",
+   "sigungu": "김포시",
+   "address": "경기도 김포시 고촌읍 신곡리 김포신곡6지구 도시개발사업구역 A3BL",
+   "total_households": 9,
+   "announce_date": "2026-12-21",
+   "schedule": {
+    "receipt": {
+     "start": "2026-12-23",
+     "end": "2026-12-23"
+    },
+    "special": null,
+    "rank1": null,
+    "rank2": null,
+    "general": null,
+    "winner_date": "2026-12-29",
+    "contract": {
+     "start": "2026-12-31",
+     "end": "2026-12-31"
+    }
+   },
+   "move_in": "2027-08",
+   "flags": null,
+   "builder": "(주)일레븐건설",
+   "phone": "16443318",
+   "homepage": "https://www.xi.co.kr/kps",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940275&pblancNo=2026940275",
+   "price_max_manwon": 93780,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "084.9109A",
+     "area_m2": null,
+     "general_households": 4,
+     "special_households": null,
+     "special_by_kind": null,
+     "price_top_manwon": 75840
+    },
+    {
+     "model_no": "02",
+     "type": "084.3506B",
+     "area_m2": null,
+     "general_households": 3,
+     "special_households": null,
+     "special_by_kind": null,
+     "price_top_manwon": 74520
+    },
+    {
+     "model_no": "03",
+     "type": "105.9852",
+     "area_m2": null,
+     "general_households": 2,
+     "special_households": null,
+     "special_by_kind": null,
+     "price_top_manwon": 93780
+    }
+   ]
+  },
+  {
    "id": "remndr-2026910323-2026910323",
    "kind": "remndr",
    "kind_label": "무순위·잔여세대",
@@ -10415,6 +10026,53 @@
    ]
   },
   {
+   "id": "remndr-2026910326-2026910326",
+   "kind": "remndr",
+   "kind_label": "무순위·잔여세대",
+   "house_type": "무순위",
+   "house_detail": null,
+   "sale_type": null,
+   "name": "아르뮤제자이",
+   "sido": "경기",
+   "sigungu": "안산시",
+   "address": "경기도 안산시 상록구 성포동 586번지 일원",
+   "total_households": 156,
+   "announce_date": "2026-12-21",
+   "schedule": {
+    "receipt": {
+     "start": "2026-12-28",
+     "end": "2026-12-28"
+    },
+    "special": null,
+    "rank1": null,
+    "rank2": null,
+    "general": null,
+    "winner_date": "2027-01-04",
+    "contract": {
+     "start": "2027-01-05",
+     "end": "2027-01-05"
+    }
+   },
+   "move_in": "2031-03",
+   "flags": null,
+   "builder": "우리자산신탁 주식회사",
+   "phone": "18333367",
+   "homepage": "https://xi.co.kr/armusee",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326",
+   "price_max_manwon": 110500,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "084.8861A",
+     "area_m2": null,
+     "general_households": 156,
+     "special_households": 0,
+     "special_by_kind": null,
+     "price_top_manwon": 110500
+    }
+   ]
+  },
+  {
    "id": "apt-2026000642-2026000642",
    "kind": "apt",
    "kind_label": "APT",
@@ -10503,6 +10161,231 @@
       "기타": 0
      },
      "price_top_manwon": 35100
+    }
+   ]
+  },
+  {
+   "id": "apt-2026000613-2026000613",
+   "kind": "apt",
+   "kind_label": "APT",
+   "house_type": "APT",
+   "house_detail": "민영",
+   "sale_type": "분양주택",
+   "name": "장안 솔렌시아 아파트",
+   "sido": "서울",
+   "sigungu": "동대문구",
+   "address": "서울특별시 동대문구 장안동 330.-6,10번지",
+   "total_households": 39,
+   "announce_date": "2026-12-21",
+   "schedule": {
+    "receipt": {
+     "start": "2026-12-31",
+     "end": "2027-01-06"
+    },
+    "special": {
+     "start": "2026-12-31",
+     "end": "2026-12-31"
+    },
+    "rank1": {
+     "start": "2027-01-04",
+     "end": "2027-01-05"
+    },
+    "rank2": {
+     "start": "2027-01-06",
+     "end": "2027-01-06"
+    },
+    "general": null,
+    "winner_date": "2027-01-12",
+    "contract": {
+     "start": "2027-01-24",
+     "end": "2027-01-26"
+    },
+    "rank1_by_area": {
+     "해당지역": {
+      "start": "2027-01-04",
+      "end": "2027-01-04"
+     },
+     "기타지역": {
+      "start": "2027-01-05",
+      "end": "2027-01-05"
+     }
+    },
+    "rank2_by_area": {
+     "해당지역": {
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+     },
+     "기타지역": {
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+     }
+    }
+   },
+   "move_in": "2027-01",
+   "flags": {
+    "투기과열": true,
+    "조정대상": true,
+    "분양가상한제": false,
+    "공공주택지구": false,
+    "대규모택지": false
+   },
+   "builder": "솔렌시아종합건설 주식회사",
+   "phone": "0222455600",
+   "homepage": "https://www.장안솔렌시아아파트.com",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+   "price_max_manwon": 87200,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "054.0800",
+     "area_m2": 73.6628,
+     "general_households": 1,
+     "special_households": 0,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 80700
+    },
+    {
+     "model_no": "02",
+     "type": "055.1600",
+     "area_m2": 76.3483,
+     "general_households": 1,
+     "special_households": 0,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 78700
+    },
+    {
+     "model_no": "03",
+     "type": "058.9300A",
+     "area_m2": 79.7317,
+     "general_households": 3,
+     "special_households": 9,
+     "special_by_kind": {
+      "다자녀": 1,
+      "신혼부부": 2,
+      "생애최초": 1,
+      "청년": 0,
+      "신생아": 2,
+      "노부모부양": 1,
+      "기관추천": 2,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 86700
+    },
+    {
+     "model_no": "04",
+     "type": "058.8300B",
+     "area_m2": 79.7282,
+     "general_households": 1,
+     "special_households": 0,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 81700
+    },
+    {
+     "model_no": "05",
+     "type": "058.5000C",
+     "area_m2": 79.221,
+     "general_households": 1,
+     "special_households": 0,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 81700
+    },
+    {
+     "model_no": "06",
+     "type": "059.6300A",
+     "area_m2": 82.5001,
+     "general_households": 1,
+     "special_households": 0,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 79700
+    },
+    {
+     "model_no": "07",
+     "type": "059.6200B",
+     "area_m2": 82.4706,
+     "general_households": 4,
+     "special_households": 7,
+     "special_by_kind": {
+      "다자녀": 2,
+      "신혼부부": 2,
+      "생애최초": 1,
+      "청년": 0,
+      "신생아": 1,
+      "노부모부양": 0,
+      "기관추천": 1,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 87200
+    },
+    {
+     "model_no": "08",
+     "type": "059.1600C",
+     "area_m2": 80.1183,
+     "general_households": 6,
+     "special_households": 5,
+     "special_by_kind": {
+      "다자녀": 1,
+      "신혼부부": 1,
+      "생애최초": 1,
+      "청년": 0,
+      "신생아": 1,
+      "노부모부양": 0,
+      "기관추천": 1,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 87200
     }
    ]
   }
