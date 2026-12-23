@@ -13,6 +13,7 @@ const BASE = (process.env.CHEONGYAK_API_ENDPOINT ?? "https://api.odcloud.kr/api"
 const PER_PAGE = Number(process.env.CHEONGYAK_PER_PAGE ?? 500);
 const MAX_PAGES = Number(process.env.CHEONGYAK_MAX_PAGES ?? 100);
 const RETRY_MS = Number(process.env.CHEONGYAK_RETRY_MS ?? 5000);
+const EMPTY_RETRY_MS = Number(process.env.CHEONGYAK_EMPTY_RETRY_MS ?? 60000);
 const log = (...a) => console.log("[수집]", ...a);
 
 function apiKey() {
@@ -80,6 +81,17 @@ async function fetchAll(op, key) {
   return rows;
 }
 
+// 전국 공고가 0건일 수는 없다. 서버가 가끔 오류 대신 '0건'을 돌려주므로 잠시 뒤 다시 묻고, 끝까지 비면 실패로 멈춘다
+async function fetchFull(op, key, attempts = 5) {
+  for (let i = 1; ; i++) {
+    const rows = await fetchAll(op, key);
+    if (rows.length) return rows;
+    if (i >= attempts) throw new Error(`${op}: 서버가 계속 0건을 돌려줌(${attempts}번)`);
+    log(`${op}: 0건 응답(${i}/${attempts}), 잠시 뒤 다시 시도`);
+    await sleep(EMPTY_RETRY_MS * i);
+  }
+}
+
 async function main() {
   const key = apiKey();
   const today = kstToday();
@@ -87,8 +99,8 @@ async function main() {
   const counts = {};
 
   for (const kind of KINDS) {
-    const details = await fetchAll(kind.detail, key);
-    const models = await fetchAll(kind.model, key);
+    const details = await fetchFull(kind.detail, key);
+    const models = await fetchFull(kind.model, key);
     const byKey = new Map();
     for (const m of models) {
       const k = modelKey(m);

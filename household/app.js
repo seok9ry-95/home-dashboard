@@ -6,11 +6,14 @@
 const DATA = window.__HH;
 
 const RULES = { LTV: { 서울: { 일반: .4, 생애최초: .7, 신생아특례: .7 }, 경기: { 일반: .7, 생애최초: .7, 신생아특례: .7 } }, cap: 60000, DSR: .4, stress: .03, nbCap: 40000, nbHouse: 90000, nbIncome: 13000, nbDTI: .6 };
-const ASSUME = { rate: .0488, nbRate: .03, years: 30, cost: .04, rateAsOf: '2026-09 은행 주담대 평균(한국은행)', rateChecked: '2026-11-01', rulesChecked: '2026-11-01' };   // 11/01 계산 기준 10-3: 4.66% → 4.88% (10/11 A안: 4.2% → 4.66%)
+const ASSUME = { rate: .0498, nbRate: .03, years: 30, cost: .04, rateAsOf: '2026-10 은행 주담대 평균(한국은행)', rateChecked: '2026-12-21', rulesChecked: '2026-12-21' };   // 12/21 계산 기준 12-1: 4.88% → 4.98% (11/01 10-3: 4.66% → 4.88%, 10/11: 4.2% → 4.66%)
 // ===== 계산 기준 버전 (현황판 11 · 기준이 바뀔 때만 올림, 화면 수정과 분리) — 집값은 같은 자산(assetsAsOf)에서 다시 계산한 기록값(만원) =====
 const BASIS = {
-  zoneChecked: '2026-11-01', creditChecked: '2026-10-11', savingDecided: '2026-10-10',
+  zoneChecked: '2026-12-21', creditChecked: '2026-12-21', savingDecided: '2026-10-10',
   history: [
+    { v: '2026.12-1', from: '2026-12-21', assetsAsOf: '2026-10-09', buy: 75200,
+      changes: ['주담대 금리 가정 4.88% → 4.98% (2026-10 한국은행 평균)', '월 상환 예측 중간 금리 4.88% → 4.98%', '신용대출 금리 가정 5.3% → 6.4% (2026-10 한국은행 일반신용대출 평균 6.41%), 월 상환 예측 신용대출 중간·최대 6.4% / 6.8%(최대는 임시값)', '규제지역 점검: 토지거래허가구역 서울 25구·경기 12곳 ~2027-06-30 연장(12/18 국토부), 스트레스 금리 +3.0%p 2027 상반기 유지 · 숫자 변동 없음'],
+      why: '최신 공식 평균을 따름 (12/21 대출 금리·규제 점검). 낙관적 가정은 집값을 실제보다 높게 보이게 함' },
     { v: '2026.11-1', from: '2026-11-15', assetsAsOf: '2026-10-09', buy: 75700,
       changes: ['매수 전략 변경: 갱신청구권으로 전세 연장 → 잔금 목표 2028.1 → 2028.6', '대출 심사 소득을 2027 예상(총급여)으로 · ⟦H⟧ 2026·2027 2년 평균(보수적)', '모자랄 때 순서: 퇴직연금(IRP) 인출 → 신용대출'],
       why: '2027 원천징수영수증(2028년 2~3월 발급)으로 대출받고, 해지 통지 3개월 뒤 보증금을 받음' },
@@ -48,7 +51,8 @@ const pctOf = (buy, price) => buy >= price ? Math.floor(buy / price * 100) : Mat
 
 // ===== 파생 값 =====
 const M = v => v / 10000;                                   // 원 → 만원
-const A = DATA.assets;
+// 자산 기준일의 결산이 있으면 그 결산의 자산 스냅샷을 쓴다 — 홈·시뮬레이터·결산이 같은 값 하나를 본다(12/23)
+const A = (Object.values(DATA.settlements || {}).find(s => s && s.assets && s.asOf === DATA.asOf) || DATA).assets;
 const sumP = p => p.cash + p.invest + p.sub + p.etc;
 const finH = M(sumP(A.H)), finW = M(sumP(A.W));
 const jeonseNet = M(A.jeonse.deposit - A.jeonse.loan);
@@ -278,7 +282,7 @@ function renderF() {
   const hi = isSav ? Math.max(0, ...SER.map(r => r.base)) : Math.max(...SER.map(r => Math.max(r.inc, r.exp)));
   const lo = isSav ? Math.min(0, ...SER.map(r => r.base)) : 0;
   const span = (hi - lo) || 1, zeroY = B - (0 - lo) / span * H, py = v => B - (v - lo) / span * H;
-  const step = span > 20000 ? 10000 : span > 8000 ? 5000 : span > 2000 ? 1000 : 500; const ticks = [];
+  const step = span > 20000 ? 10000 : span > 8000 ? 5000 : span > 2000 ? 1000 : span > 1000 ? 500 : span > 500 ? 200 : 100; const ticks = [];
   for (let v = Math.ceil(lo / step) * step; v <= hi + 1; v += step) ticks.push(v);
   let h = ticks.map(v => `<div class="tick${v ? '' : ' zero'}" style="top:${py(v)}px"><span>${v === 0 ? '0' : (v < 0 ? '−' : '') + (Math.abs(v) >= 10000 ? (Math.abs(v) / 10000).toFixed(1) + '억' : (Math.abs(v) >= 1000 ? (Math.abs(v) / 1000) + '천' : Math.abs(v)))}</span></div>`).join('');
   h += `<div class="cols">` + SER.map((r, i) => {
@@ -354,7 +358,7 @@ function renderSpend() {
     list = `<div class="dlist"><div class="dh">${pick ? pick + ' 고정비' : '고정비 전체'} <span>${items.length}건 · ${man(M(items.reduce((a, x) => a + x[2], 0)))} · 큰 순서</span></div>
       ${items.length ? '' : '<div class="empty">이달 고정비 기록이 없어요 · 결산하면 채워져요</div>'}
       ${items.map(x => itemRow(x[0], x[1], x[2], `${x[4] ? `<span class="fx" style="background:var(--sub);color:var(--desc)">${x[4]}</span>` : ''}${(DATA.fixedEnds || {})[x[0]] ? `<span class="fx" style="background:var(--lime2);color:var(--ink)">${DATA.fixedEnds[x[0]]}</span>` : ''}<span class="fgrp">${x[3]}</span>`)).join('')}
-      <div class="note" style="margin-top:8px">소비 ${man(M(r.expH + r.expW))} 중 고정비 ${Math.round(total / M(r.expH + r.expW) * 100)}%. ${(() => { const ins = fl.filter(x => x[3] === '할부').reduce((a, x) => a + x[2], 0), endAmt = fl.filter(x => (DATA.fixedEnds || {})[x[0]]).reduce((a, x) => a + x[2], 0); return `할부 ${man(M(ins))}이 고정비의 ${Math.round(M(ins) / total * 100)}%예요.` + (endAmt ? ` 완납·종료되는 할부 ${man(M(endAmt))}이 빠지면 그만큼 저축 여력이 생겨요.` : ''); })()} 1년에 한 번 나가는 비용은 12로 나눠 넣었어요.</div></div>`;
+      <div class="note" style="margin-top:8px">소비 ${man(M(r.expH + r.expW))} 중 고정비 ${Math.round(total / M(r.expH + r.expW) * 100)}%. ${(() => { const ins = fl.filter(x => x[3] === '할부').reduce((a, x) => a + x[2], 0), endAmt = fl.filter(x => x[3] === '할부' && (DATA.fixedEnds || {})[x[0]]).reduce((a, x) => a + x[2], 0); return `할부 ${man(M(ins))}이 고정비의 ${Math.round(M(ins) / total * 100)}%예요.` + (endAmt ? ` 완납·종료되는 할부 ${man(M(endAmt))}이 빠지면 그만큼 저축 여력이 생겨요.` : ''); })()} 1년에 한 번 나가는 비용은 12로 나눠 넣었어요.</div></div>`;
   } else {
     segs = CATS.map(([k, label, color]) => ({ key: k, label, color, v: M(r.cat[k] || 0) })).filter(x => x.v > 0);
     total = segs.reduce((a, x) => a + x.v, 0);
@@ -411,7 +415,7 @@ function renderHRange() {
 }
 $('#hRange').addEventListener('click', e => { const b = e.target.closest('[data-hn]'); if (b) { hN = +b.dataset.hn; renderHRange(); renderHist(); } });
 function renderHist() { $('#hist').innerHTML = SET.length ? '' : '<div class="empty">아직 결산 기록이 없어요 · 첫 결산 뒤에 쌓여요</div>'; if (!SET.length) return; $('#hist').innerHTML = SET.slice(-hN).reverse().map(r => `<div class="hr"><div class="hm${r.base >= save ? ' ok' : ''}">${mon(r.m)}</div>
-  <div class="mid"><div>${mon(r.m)}월 결산</div><div>${(DATA.settlements || {})[r.m] ? DATA.settledBy : '결산 방식 도입 전 기록'}${r.memo ? ' · ' + esc(r.memo) : ''}</div></div>
+  <div class="mid"><div>${mon(r.m)}월 결산</div><div>${(DATA.settlements || {})[r.m] ? `${(DATA.settlements[r.m].at || '').slice(0, 10).replace(/-/g, '.')} · 뱅크샐러드 파일` : '결산 방식 도입 전 기록'}${r.memo ? ' · ' + esc(r.memo) : ''}</div></div>
   <div class="rt"><div>평소 ${sman(r.base)}</div><div style="color:${r.base >= save ? 'var(--good)' : 'var(--desc)'}">${r.base >= save ? '목표 달성' : `${man(save)}까지 ${man(save - r.base)}`}</div></div></div>`).join(''); }
 
 // ===== 빔글석굴 (이 화면 숫자로 답하는 규칙형 도우미) =====
@@ -419,7 +423,7 @@ const top2 = (() => { const r = last, t = M(r.expH + r.expW); return CATS.map(([
 const Lsolo = loan({ ...T, incomeBasis: '남편 단독' }, inc);
 function reply(q) {
   const t = q.replace(/\s/g, '');
-  if (/대출|DSR|한도|LTV|상환/.test(t)) return `${T.region} ${eok(T.price)} ${T.type} 기준, 두 사람 소득 합산(${incLabel} ${man(inc.H + inc.W)})이면 대출 ${e2(L8.amount)}까지 가능해요. LTV 한도(${e2(L8.ltv)})보다 소득 한도에 먼저 막혀요. 월 상환은 약 ${man(Math.round(L8.monthly))}이에요.\n⟦H⟧ 단독 소득이면 ${e2(Lsolo.amount)}으로 줄어서, 혼인신고 후 합산이 유리해요.`;
+  if (/대출|DSR|한도|LTV|상환/.test(t)) return `${T.region} ${eok(T.price)} ${T.type} 기준, 두 사람 소득 합산(${incLabel} ${man(inc.H + inc.W)})이면 대출 ${e2(L8.amount)}까지 가능해요. ${{ '소득(DSR)': `LTV 한도(${e2(L8.ltv)})보다 소득 한도에 먼저 막혀요.`, 'LTV': `집값 기준 한도(LTV)에 먼저 닿아요. 소득 한도는 ${e2(L8.repay)}이에요.`, '금액 상한': '수도권 금액 상한에 먼저 닿아요.' }[L8.reason] || '신생아특례 조건을 확인해야 해요.'} 월 상환은 약 ${man(Math.round(L8.monthly))}이에요.\n⟦H⟧ 단독 소득이면 ${e2(Lsolo.amount)}으로 줄어서, 혼인신고 후 합산이 유리해요.`;
   if (/목표|달성|언제|가능|얼마나|집값/.test(t)) return `계획대로 월 ${man(save)}씩 모으면 ${ym(T.date)}에 살 수 있는 집은 ${e2(canBuy)}, 목표의 ${pct}%예요.${TREND === null ? '' : ` 실제 추세(${mon(TREND_FROM)}월부터 평균 월 ${man(TREND)})면 ${e2(canBuyTrend)}이에요.`}\n${eok(T.price)}에 제때 닿으려면 월 ${man(needPerMonth)}이 필요하고, 계획대로면 ${yearsMonths(extraMonths) || '0개월'} 더 걸려요. 레버는 월 저축 늘리기, 잔금 2030.1로 미루기(${e2(canBuyExt)}), 목표 조정 순으로 보세요.`;
   if (/저축|모아|모으/.test(t)) return `${mon(last.m)}월 쓸 수 있는 저축은 ${sman(last.base)}이에요(축의금 ${man(last.gift)}·일회성 지출 ${man(last.one)} 제외). 축의금·일회성까지 넣은 실제 저축은 ${sman(last.sav)}이에요.\n최근 3개월 평균 쓸 수 있는 저축은 ${sman(base3)}으로 목표 ${man(save)} ${base3 >= save ? '달성' : '미달'}이에요. 고정비는 월 약 ${man(M(DATA.fixed.total) + ANN_M)}이에요.`;
   if (/소비|지출|줄이|식비|고정비|관리비/.test(t)) return `${mon(last.m)}월 소비 ${man(last.exp)} 중 ${top2}이 가장 커요.\n고정비(사라지는 돈)는 월 약 ${man(M(DATA.fixed.total))}: ${DATA.fixed.items.map(([l, v]) => `${l} ${man(M(v))}`).join(', ')}. 변동비는 부부 가계부로 관리해요.`;
@@ -567,7 +571,7 @@ let pkOpen = {}; // 용돈 카드에서 펼친 분류 (사람별: 분류 이름 
 function header(X) {
   const got = X.vm ? X.vm.files : { H: false, W: false };
   const upd = X.vm ? `${md(X.vm.at.slice(0, 10))} ${X.vm.at.slice(11)} 갱신` : X.st === 'pending' ? `마지막 갱신 ${md(DATA.asOf)} · 자산 기준` : `${mon(X.m)}월 진행 중`;
-  const chip = k => `<span class="fchip ${got[k] ? 'got' : 'wait'}"><span class="ini">${DATA.names[k][0] === '설' ? '빔' : '석'}</span>${DATA.names[k]}${got[k] ? IC.ok + '받음' : IC.wait + '대기'}</span>`;
+  const chip = k => `<span class="fchip ${got[k] ? 'got' : 'wait'}"><span class="ini">${k === 'H' ? '⟦h⟧' : '⟦w⟧'}</span>${DATA.names[k]}${got[k] ? IC.ok + '받음' : IC.wait + '대기'}</span>`;
   return `<section class="cd hdr full"><div style="min-width:0"><div class="eb">월 결산</div><h1 class="h1">${mon(X.m)}월 결산</h1>
     <div class="meta"><span style="white-space:nowrap">기준일 ${X.m.slice(5)}/${lastDay(X.m)}</span><span>·</span><span style="white-space:nowrap">${upd}</span></div></div>
     <div style="display:flex;gap:8px;flex-wrap:wrap">${chip('H')}${chip('W')}</div></section>`;
@@ -792,14 +796,14 @@ const K = {
   stress: { src: '2차 자료(블로그·언론)', date: () => ASSUME.rulesChecked, limit: 90, next: '1·7월 점검' },
   zone:   { src: '2차 자료 · 계약 직전 구청 공고로 재확인', date: () => BASIS.zoneChecked, limit: 90, next: '매주 월 자동 점검' },
   rate:   { src: () => ASSUME.rateAsOf, date: () => ASSUME.rateChecked, limit: 45, next: '매월 1일 자동 점검' },
-  credit: { src: '은행 공시 금리 사이 중간값', date: () => BASIS.creditChecked, limit: 45, next: '매월 1일 자동 점검' },
+  credit: { src: '한국은행 일반신용대출 평균', date: () => BASIS.creditChecked, limit: 45, next: '매월 1일 자동 점검' },
   ours:   { src: '부부 결정', date: () => BASIS.savingDecided, limit: 0, next: '월 결산 때 확인' },
   base:   { src: '계산 기본값 · 은행 상담 후 수정', date: () => ASSUME.rulesChecked, limit: 0, next: '은행 상담 때' },
 };
 const val = (o, k) => typeof o[k] === 'function' ? o[k]() : o[k];
 
 function rows() {
-  const R = RULES, A = ASSUME, S = window.__sim || {}, C = S.CREDIT || { rate: .053, cap: 10000, years: 10 }, P = S.PAYRATE;
+  const R = RULES, A = ASSUME, S = window.__sim || {}, C = S.CREDIT || { rate: .064, cap: 10000, years: 10 }, P = S.PAYRATE;
   return {
     loan: [
       { n: '서울(규제지역) 일반 LTV', t: 'LTV: 집값 대비 빌릴 수 있는 비율', v: p(R.LTV.서울.일반), m: '서울 25개구 전역', k: 'rules' },
@@ -808,14 +812,14 @@ function rows() {
       { n: '수도권 대출 금액 상한', v: kor(R.cap), m: '시가 15억 이하 주택', k: 'rules' },
       { n: 'DSR (은행권)', t: 'DSR: 연소득 대비 1년 원리금 상환액 비율', v: p(R.DSR), m: '지금 목표에서 대출을 막는 기준', k: 'rules' },
       { n: 'DSR 소득 산정 (2027-01~)', v: '20% 넘게 오르면 2년 평균 · 30% 넘게 오르면 3년 평균', m: '8.13 대책 · 인센티브 등으로 소득이 급하게 오르면 한도가 줄 수 있음', k: 'rules' },
-      { n: '스트레스 금리', t: '한도를 계산할 때만 금리에 더하는 값', v: '+' + (R.stress * 100).toFixed(1) + '%p', m: '수도권 주담대 · 실제 이자엔 안 붙음', k: 'stress' },
+      { n: '스트레스 금리', t: '한도를 계산할 때만 금리에 더하는 값', v: '+' + (R.stress * 100).toFixed(1) + '%p', m: '수도권 주담대 · 실제 이자엔 안 붙음 · 2027 상반기도 유지(12월 말 은행연합회 고시 확인 대기)', k: 'stress' },
       { n: '신생아특례 한도', v: kor(R.nbCap), m: '자료마다 4억/5억 달라 낮은 값 적용', k: 'rules' },
       { n: '신생아특례 주택·소득 상한', v: `${kor(R.nbHouse)} · ${kor(R.nbIncome)}`, m: (inc.H + inc.W) <= R.nbIncome ? `맞벌이 2억까지(국토부 확인) · 우리 ${e2b(inc.H + inc.W)}이라 해당 없음` : `맞벌이 2억까지(국토부 확인) · 우리 ${e2b(inc.H + inc.W)}이라 맞벌이 기준으로 확인 필요`, k: 'rules' },
       { n: '신생아특례 DTI', t: 'DTI: 연소득 대비 주담대 원리금 비율', v: p(R.nbDTI), m: 'DSR 대신 적용 · 스트레스 금리 없음', k: 'rules' },
       { n: '신용대출 한도', v: `연소득 100% · 상한 ${kor(C.cap)}`, m: '1억 넘으면 1년간 규제지역 구입 제한 · 주담대 실행 뒤에 받기', k: 'rules' },
     ],
     zone: [
-      { n: '규제지역 범위', t: '규제지역이면 일반 LTV가 40%로 낮아짐', v: '서울 25개구 + 경기 15곳', m: '토지거래허가구역 범위 · 12곳 ~2026-12-31, 동탄구·기흥구·구리시(2026-07 추가) ~2027-12-31 · 연말 연장 여부 미정', k: 'zone' },
+      { n: '규제지역 범위', t: '규제지역이면 일반 LTV가 40%로 낮아짐', v: '서울 25개구 + 경기 15곳', m: '토지거래허가구역 범위 · 12곳 ~2027-06-30로 연장(12/18 국토부), 동탄구·기흥구·구리시(2026-07 추가) ~2027-12-31 · 6월 말 이후 연장 여부 미정', k: 'zone' },
     ],
     assume: [
       { n: '주담대 금리', v: p(A.rate), m: '30년 원리금균등 · 살 수 있는 집값에 바로 영향', k: 'rate' },
@@ -825,7 +829,7 @@ function rows() {
       { n: '월 저축', v: Math.round(save).toLocaleString('ko-KR') + '만원', m: '고정비 뺀 저축 + 비상금 이체(251~271만)', k: 'ours' },
       { n: '잔금 목표', v: ym(T.date), m: '갱신청구권으로 전세 연장 뒤 매수 · 해지 통지 3개월 뒤 보증금 반환 (11/15)', k: 'ours' },
       { n: '대출 심사 소득', t: '은행이 DSR을 계산할 때 쓰는 연소득(세전 총급여)', v: `${incLabel} ${e2b(inc.H + inc.W)}`, m: ST && ST.loanIncome ? `⟦H⟧ ${man(inc.H)}(2026·2027 2년 평균, 보수적) + ⟦W⟧ ${man(inc.W)} · 20% 규칙 경계라 낮은 쪽 · 은행 확인 전(D9)` : '원천징수영수증 총급여', k: 'ours' },
-      { n: '신용대출 금리', v: `${p(C.rate)} · ${C.years}년`, m: '900점 이상 하단 4.3%와 전체 평균 6.33% 사이', k: 'credit' },
+      { n: '신용대출 금리', v: `${p(C.rate)} · ${C.years}년`, m: '2026-10 한국은행 일반신용대출 평균 6.41%', k: 'credit' },
       { n: '월 상환 예측 금리', v: P ? `주담대 ${P.mort.map(p).join(' / ')}` : '—', m: P ? `신용대출 ${P.credit.map(p).join(' / ')} · ${P.why.join(' · ')}` : '', k: 'credit' },
     ],
   };
@@ -869,7 +873,7 @@ function render() {
     <div class="eb">이 기준으로 살 수 있는 집값</div>
     <div class="big">${e2b(canBuy)}</div>
     <div class="s">${T.region === '서울' ? '규제지역' : '비규제지역'} · ${T.type} · 소득 ${T.incomeBasis} · 월 저축 ${Math.round(save)}만 · ${DATA.asOf.slice(5).replace('-', '.')} 자산</div>
-    ${prev ? `<div class="s">지난 기준(${prev.v})이라면 ${e2b(prev.buy)} · ${md(prev.assetsAsOf)} 자산 기준</div>` : ''}
+    ${prev ? `<div class="s">지난 기준(${prev.v}) 대비 ${cur.buy < prev.buy ? '−' : '+'}${e2b(Math.abs(cur.buy - prev.buy))} · 같은 자산(${md(cur.assetsAsOf)})으로 비교하면 ${e2b(prev.buy)} → ${e2b(cur.buy)}</div>` : ''}
   </div>
 </section>
 
@@ -928,11 +932,11 @@ const HORIZONS = [[T.date, hz(T.date)], ['2030-01', '2030.1 갱신 만기']];
 const hasData = finH + finW > 0;
 const BASE = () => ({ price: T.price, region: T.region, horizon: T.date, save, cut: 0, incH: inc.H, incW: inc.W, joint: T.incomeBasis === '합산', type: T.type, pension: false, credit: false, cWho: 'H', cAmt: Math.min(10000, Math.round(inc.H / 100) * 100) });
 // 신용대출(최후 카드): 연소득 100% · 은행 상한 1억 이내, 주담대 차주가 아닌 사람 명의로 주담대 실행 뒤 받는다고 가정
-const CREDIT = { rate: .053, cap: 10000, years: 10 };   // 10/11 A안: 900점 이상 하단 4.3%(2025-11)와 전체 평균 6.33%(2026-08) 사이 중간값
+const CREDIT = { rate: .064, cap: 10000, years: 10 };   // 12/21 계산 기준 12-1: 2026-10 한국은행 일반신용대출 평균 6.41% (이전 5.3%: 900점 이상 하단 4.3%와 전체 평균 6.33% 사이 중간값)
 // 월 상환 예측용 금리 시나리오 (최소 · 중간 · 최대)
-// 주담대: 900점대 최저 은행 3.86%(2026-07 신규, 은행연합회) · 은행 평균 4.88%(2026-09, 한국은행 · 계산 기준 10-3) · 최근 5년 최고 5.64%(2022-12, 스트레스 금리 기준)
-// 신용대출: 900점대 시중은행 하단 4.3%(2025-11) · 중간값 · 전체 평균 6.33%(2026-08, 한국은행)
-const PAYRATE = { mort: [.039, ASSUME.rate, .0564], credit: [.043, .053, .0633], label: ['최소', '중간', '최대'], why: ['금리 좋은 은행', '지금 평균', '최근 5년 최고'] };
+// 주담대: 900점대 최저 은행 3.86%(2026-07 신규, 은행연합회) · 은행 평균 4.98%(2026-10, 한국은행 · 계산 기준 12-1) · 최근 5년 최고 5.64%(2022-12, 스트레스 금리 기준)
+// 신용대출: 900점대 시중은행 하단 4.3%(2025-11) · 평균 6.4%(2026-10 한국은행 6.41%) · 최대 6.8%(2023-10 한국은행 평균, 보도 기준 임시값 · PRD D29 확인 대기)
+const PAYRATE = { mort: [.039, ASSUME.rate, .0564], credit: [.043, .064, .068], label: ['최소', '중간', '최대'], why: ['금리 좋은 은행', '지금 평균', '최근 5년 최고'] };
 const takeHome = (() => { const m = DATA.months.filter(x => !x.partial).slice(-1)[0]; return m ? M(m.incH + m.incW - (m.bonusH || 0)) : 0; })();
 const credMax = X => Math.min(CREDIT.cap, Math.floor((X.cWho === 'H' ? X.incH : X.incW) / 100) * 100);
 let S = BASE();
@@ -951,7 +955,7 @@ const TIPS = {
   gap: ['목표일 부족액', '필요 현금에서 목표일 예상 자산(지금 순자산 + 월 저축 × 남은 달)을 뺀 금액이에요.'],
   save: ['월 저축 필요', '지금 순자산에서 시작해 목표일에 필요 현금을 채우려면 남은 기간 동안 매달 모아야 하는 돈이에요.'],
   cost: ['부대비용', '취득세 · 중개수수료 · 등기비 등. 매매가의 약 4%로 잡았어요.'],
-  credit: ['신용대출 (최후 카드)', '연소득의 100%까지, 은행에 따라 최대 1억(국민·하나 2026-06~). 1억을 넘으면 1년간 규제지역 집을 못 사요. 주담대 차주가 아닌 사람 명의로, 주담대 실행 뒤에 받는다고 가정해요. 금리는 은행연합회 공시(900점 이상, 2025-11) 하단 4.3%와 전체 평균 6.33%(2026-08) 사이 5.3%로 잡았어요. 계약 전 은행 확인 필수.'],
+  credit: ['신용대출 (최후 카드)', '연소득의 100%까지, 은행에 따라 최대 1억(국민·하나 2026-06~). 1억을 넘으면 1년간 규제지역 집을 못 사요. 주담대 차주가 아닌 사람 명의로, 주담대 실행 뒤에 받는다고 가정해요. 금리는 한국은행 2026-10 일반신용대출 평균 6.41%를 따라 6.4%로 잡았어요. 계약 전 은행 확인 필수.'],
 };
 const ii = (id, label) => `<button type="button" class="ii" data-tip="${id}" aria-label="${label || '설명'}"><span>i</span></button>`;
 const SV = {
@@ -1038,7 +1042,7 @@ SIM.innerHTML = `
       <div style="display:flex;flex-direction:column;gap:10px">
         <div class="sub12">대출 심사 소득(세전 총급여, ${incLabel}) · 금액을 직접 넣거나 밀어서 바꿔요</div>
         ${['H', 'W'].map(k => `<div class="fld" style="gap:2px">
-          <div class="fld-h" style="flex-wrap:nowrap"><span><span class="av22" style="${k === 'H' ? 'background:var(--ink);color:var(--on-ink)' : 'background:var(--lime);color:var(--on-data)'}">${DATA.names[k][0] === '설' ? '빔' : '석'}</span>${DATA.names[k]} 연봉</span>
+          <div class="fld-h" style="flex-wrap:nowrap"><span><span class="av22" style="${k === 'H' ? 'background:var(--ink);color:var(--on-ink)' : 'background:var(--lime);color:var(--on-data)'}">${k === 'H' ? '⟦h⟧' : '⟦w⟧'}</span>${DATA.names[k]} 연봉</span>
           <label style="display:flex;align-items:center;gap:6px;flex:none"><input class="num" type="text" inputmode="numeric" autocomplete="off" id="n${k}" value="${Math.round(inc[k]).toLocaleString('ko-KR')}" aria-label="${DATA.names[k]} 연봉(만원)"><span style="font-size:14px;color:var(--ink)">만원</span></label></div>
           ${range('r' + k, 3000, 10000, 50, 'var(--lemon)', DATA.names[k] + ' 연봉')}
           <div class="ends"><span>3,000만</span><span>${incLabel} ${man(inc[k])}</span><span>1억</span></div></div>`).join('')}
@@ -1088,7 +1092,7 @@ function syncLevers() {
   $('#gWho').querySelectorAll('[data-v]').forEach(b => b.setAttribute('aria-checked', String(b.dataset.v === S.cWho)));
   $('#lCredit').textContent = mw(Math.min(S.cAmt, cm)); $('#lCreditMax').textContent = `최대 ${man(cm)} (연소득 100%${cm >= CREDIT.cap ? ' · 은행 상한 1억' : ''})`;
   const who = DATA.names[S.cWho];
-  $('#lCreditNote').innerHTML = [`금리 ${(CREDIT.rate * 100).toFixed(1)}% 가정(신용점수 900점 이상) · 주담대 실행 <b>뒤에</b> 받아야 주담대 한도가 안 줄어요`,
+  $('#lCreditNote').innerHTML = [`금리 ${(CREDIT.rate * 100).toFixed(1)}% 가정(은행 전체 평균, 신용점수가 높으면 더 낮을 수 있어요) · 주담대 실행 <b>뒤에</b> 받아야 주담대 한도가 안 줄어요`,
     !S.joint && S.cWho === 'H' ? `<b style="color:var(--warn)">주담대 차주(${who})와 같은 명의예요.</b> 신용대출이 같은 DSR에 잡혀 은행 심사에서 막힐 수 있어요` : S.joint ? `주담대에 부부 합산 소득을 쓰면, 같은 소득으로 ${who} 신용대출이 되는지는 은행마다 달라요 · 상담 때 확인` : '',
     '1억이 넘으면 1년간 규제지역 집을 못 사요(그래서 1억까지만) · 토허제 지역은 자금조달계획서에 적어야 해요'].filter(Boolean).join('<br>');
   $('#lJoint').textContent = S.joint ? `합산 연소득 ${e2(S.incH + S.incW)} · ${DATA.names.H} ${man(S.incH)} + ${DATA.names.W} ${man(S.incW)}` : `${DATA.names.H} 소득 ${man(S.incH)}만으로 계산 · 혼인신고 전`;

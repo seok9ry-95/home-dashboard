@@ -102,7 +102,8 @@ function generalOption(item, p, hh, rules, on) {
   if (sector === "private") {
     if (cfg.no_win_5y_private && p.won_5y) lacks.push("5년 내 당첨 이력");
     const m2 = Math.min(...(item.types ?? []).map(exclusiveM2).filter(Boolean));
-    const table = rules.deposit_manwon[item.sido] ?? rules.deposit_manwon["경기"];
+    // 예치금 기준은 아파트 위치가 아니라 신청자의 주민등록 거주지(주택공급에 관한 규칙 별표 2)
+    const table = rules.deposit_manwon[p.residence?.sido ?? item.sido] ?? rules.deposit_manwon["경기"];
     const need = Number.isFinite(m2) ? pickBand(table, m2) : null;
     if (need != null) {
       if (p.account?.balance_manwon == null) checks.push(`예치금 ${need}만원 이상인지`);
