@@ -1,22 +1,22 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-12-23T23:27:50+09:00",
- "base_date": "2026-12-23",
- "window_from": "2026-10-24",
+ "collected_at": "2026-12-24T01:44:02+09:00",
+ "base_date": "2026-12-24",
+ "window_from": "2026-10-25",
  "sido": [
   "서울",
   "경기"
  ],
  "counts": {
-  "apt": 42,
-  "remndr": 34,
+  "apt": 43,
+  "remndr": 36,
   "opt": 25,
-  "total": 101
+  "total": 104
  },
  "coverage": {
-  "with_types": 101,
-  "with_price": 101
+  "with_types": 104,
+  "with_price": 104
  },
  "items": [
   {
@@ -10165,6 +10165,121 @@
    ]
   },
   {
+   "id": "remndr-2026930052-2026930052",
+   "kind": "remndr",
+   "kind_label": "무순위·잔여세대",
+   "house_type": "불법행위 재공급",
+   "house_detail": null,
+   "sale_type": null,
+   "name": "평택지제역자이",
+   "sido": "경기",
+   "sigungu": "평택시",
+   "address": "경기도 평택시 지제동삭3로 11(영신지구 도시개발사업구역 A3BL)",
+   "total_households": 1,
+   "announce_date": "2026-12-23",
+   "schedule": {
+    "receipt": {
+     "start": "2026-12-28",
+     "end": "2026-12-28"
+    },
+    "special": {
+     "start": "2026-12-28",
+     "end": "2026-12-28"
+    },
+    "rank1": null,
+    "rank2": null,
+    "general": null,
+    "winner_date": "2027-01-04",
+    "contract": {
+     "start": "2027-01-12",
+     "end": "2027-01-12"
+    }
+   },
+   "move_in": "2027-03",
+   "flags": null,
+   "builder": "교보자산신탁(주)",
+   "phone": "07071328174",
+   "homepage": null,
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052",
+   "price_max_manwon": 48680,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "084.9807B",
+     "area_m2": 111.0872,
+     "general_households": 0,
+     "special_households": 1,
+     "special_by_kind": null,
+     "price_top_manwon": 48680
+    }
+   ]
+  },
+  {
+   "id": "remndr-2026910327-2026910327",
+   "kind": "remndr",
+   "kind_label": "무순위·잔여세대",
+   "house_type": "무순위",
+   "house_detail": null,
+   "sale_type": null,
+   "name": "해링턴 플레이스 문래",
+   "sido": "서울",
+   "sigungu": "영등포구",
+   "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+   "total_households": 128,
+   "announce_date": "2026-12-23",
+   "schedule": {
+    "receipt": {
+     "start": "2026-12-28",
+     "end": "2026-12-28"
+    },
+    "special": null,
+    "rank1": null,
+    "rank2": null,
+    "general": null,
+    "winner_date": "2027-01-04",
+    "contract": {
+     "start": "2027-01-09",
+     "end": "2027-01-09"
+    }
+   },
+   "move_in": "2030-03",
+   "flags": null,
+   "builder": "우리자산신탁 주식회사",
+   "phone": "0234637774",
+   "homepage": "https://www.해링턴플레이스문래.com",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327",
+   "price_max_manwon": 182700,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "084.9409A",
+     "area_m2": null,
+     "general_households": 56,
+     "special_households": 0,
+     "special_by_kind": null,
+     "price_top_manwon": 182700
+    },
+    {
+     "model_no": "02",
+     "type": "084.9708B",
+     "area_m2": null,
+     "general_households": 33,
+     "special_households": 0,
+     "special_by_kind": null,
+     "price_top_manwon": 178500
+    },
+    {
+     "model_no": "03",
+     "type": "084.9894C",
+     "area_m2": null,
+     "general_households": 39,
+     "special_households": 0,
+     "special_by_kind": null,
+     "price_top_manwon": 177500
+    }
+   ]
+  },
+  {
    "id": "apt-2026000613-2026000613",
    "kind": "apt",
    "kind_label": "APT",
@@ -10386,6 +10501,152 @@
       "기타": 0
      },
      "price_top_manwon": 87200
+    }
+   ]
+  },
+  {
+   "id": "apt-2026000651-2026000651",
+   "kind": "apt",
+   "kind_label": "APT",
+   "house_type": "APT",
+   "house_detail": "민영",
+   "sale_type": "분양주택",
+   "name": "영등포자이 디그니티(조합원 취소분)",
+   "sido": "서울",
+   "sigungu": "영등포구",
+   "address": "서울특별시 영등포구 양평동1가 265-1 일원",
+   "total_households": 4,
+   "announce_date": "2026-12-23",
+   "schedule": {
+    "receipt": {
+     "start": "2027-01-04",
+     "end": "2027-01-06"
+    },
+    "special": null,
+    "rank1": {
+     "start": "2027-01-04",
+     "end": "2027-01-05"
+    },
+    "rank2": {
+     "start": "2027-01-06",
+     "end": "2027-01-06"
+    },
+    "general": null,
+    "winner_date": "2027-01-12",
+    "contract": {
+     "start": "2027-01-25",
+     "end": "2027-01-27"
+    },
+    "rank1_by_area": {
+     "해당지역": {
+      "start": "2027-01-04",
+      "end": "2027-01-04"
+     },
+     "기타지역": {
+      "start": "2027-01-05",
+      "end": "2027-01-05"
+     }
+    },
+    "rank2_by_area": {
+     "해당지역": {
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+     },
+     "기타지역": {
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+     }
+    }
+   },
+   "move_in": "2027-01",
+   "flags": {
+    "투기과열": true,
+    "조정대상": true,
+    "분양가상한제": false,
+    "공공주택지구": false,
+    "대규모택지": false
+   },
+   "builder": "지에스건설 주식회사",
+   "phone": "0220520180",
+   "homepage": "https://xi.co.kr/ydp",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
+   "price_max_manwon": 239400,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "059.9921A",
+     "area_m2": 80.5214,
+     "general_households": 1,
+     "special_households": 0,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 183400
+    },
+    {
+     "model_no": "02",
+     "type": "059.9318C",
+     "area_m2": 80.6452,
+     "general_households": 1,
+     "special_households": 0,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 183400
+    },
+    {
+     "model_no": "03",
+     "type": "084.9087A",
+     "area_m2": 112.9362,
+     "general_households": 1,
+     "special_households": 0,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 239400
+    },
+    {
+     "model_no": "04",
+     "type": "084.8353B",
+     "area_m2": 113.2574,
+     "general_households": 1,
+     "special_households": 0,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 234600
     }
    ]
   }
