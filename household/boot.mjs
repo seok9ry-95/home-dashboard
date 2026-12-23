@@ -46,17 +46,22 @@ async function start(priv) {
       throw new Error("화면 코드가 아직 새 버전이 아니에요. 1~2분 뒤 새로고침해 주세요");
     }
   }
+  if (!LOG) throw new Error("기록 파일을 불러오지 못했어요. 인터넷 연결을 확인하고 새로고침해 주세요");
+  if (!D && broken) { const e = new Error("기억한 열쇠가 맞지 않아요. 비밀번호로 다시 열어 주세요"); e.badKey = true; throw e; }
   if (!D) throw new Error("가계 기록이 아직 없습니다. Claude에게 이전 작업을 요청해 주세요");
   window.__HH = D;
   window.__HH_BROKEN = broken;
   window.__HH_PRIV = priv;   // 청약 화면이 같은 열쇠로 부부 기록을 연다(따로 비밀번호 없음)
+  // 화면 코드를 먼저 받아 둔다: 못 받으면 화면을 건드리기 전에 멈춘다
+  const res = await fetch(`household/app.js?v=${Date.now()}`, { cache: "no-store" });
+  if (!res.ok) throw new Error("화면 코드를 불러오지 못했어요. 1~2분 뒤 새로고침해 주세요");
+  const code = await res.text();
   // 이름 자리 채우기: 본문 → 코드 순서
   const names = D.names;
   for (const el of [...document.body.children]) {
     if (el.id === "hh-lock" || el.tagName === "SCRIPT" || el.tagName === "STYLE") continue;
     if (el.outerHTML.includes("⟦")) el.outerHTML = fillNames(el.outerHTML, names);
   }
-  const code = await (await fetch(`household/app.js?v=${Date.now()}`, { cache: "no-store" })).text();
   started = true;
   document.body.classList.remove("hh-locked");
   const s = document.createElement("script");
@@ -70,7 +75,7 @@ async function boot() {
   const saved = await remembered();
   if (saved) {
     $("hh-intro").textContent = "이 기기에서 기억한 열쇠로 여는 중…";
-    try { await start(saved); return; } catch (e) { await forget(); msg(e.message); }
+    try { await start(saved); return; } catch (e) { if (e.badKey) await forget(); msg(e.message); }   // 잠깐 끊긴 것뿐이면 열쇠를 지우지 않는다(새로고침하면 다시 열림)
     $("hh-intro").textContent = "우리 가계 숫자와 청약 전략은 잠겨 있어요. 부부 비밀번호로 열어 주세요.";
   }
   $("hh-form").addEventListener("submit", async (e) => {

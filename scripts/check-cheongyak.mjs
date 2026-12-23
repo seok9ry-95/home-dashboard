@@ -47,6 +47,11 @@ export function checkPayload(next, prev = null, now = new Date()) {
     errors.push(`건수가 급감: 지난번 ${prevTotal}건 → 이번 ${items.length}건`);
   }
 
+  // 한 종류만 통째로 사라진 경우도 막는다(12/18·12/19 무순위 36건이 0건으로 저장된 일)
+  for (const [kind, before] of Object.entries(prev?.counts ?? {})) {
+    if (kind !== "total" && before >= 5 && !(next.counts?.[kind] > 0)) errors.push(`${kind} 공고가 갑자기 0건: 지난번 ${before}건`);
+  }
+
   // 아래는 저장은 하되 확인이 필요한 신호
   const apt = items.filter((i) => i.kind === "apt");
   const noTypes = apt.filter((i) => i.types.length === 0).length;
