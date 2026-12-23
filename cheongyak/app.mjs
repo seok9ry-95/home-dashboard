@@ -65,7 +65,7 @@ function renderLock() {
   const subs = [...V.subs].sort((a, b) => (b.date || "").localeCompare(a.date || ""));
   $("subs").innerHTML = subs.length ? subs.map((s) => `<div class="sub-row num">
       <span class="muted">${s.date ? md(s.date) : "-"}</span><span><b>${esc(s.name)}</b> · ${esc(s.who)} · ${esc(s.supply)}${s.type ? ` · ${esc(s.type)}` : ""}</span>
-      <span class="muted">결과</span><span>${esc(s.result || "발표 전")}${s.winner_date ? ` <span class="muted">(발표 ${md(s.winner_date)})</span>` : ""}</span>
+      <span class="muted">결과</span><span>${esc(s.result || (s.winner_date && s.winner_date < kst() ? "발표됨 · 결과를 채팅에 알려 주세요" : "발표 전"))}${s.winner_date ? ` <span class="muted">(발표 ${md(s.winner_date)})</span>` : ""}</span>
     </div>`).join("") : `<p class="empty">아직 넣은 청약이 없습니다.</p>`;
 }
 
@@ -198,8 +198,11 @@ function prepare() {
     const j = judgeNotice(it, PEOPLE, hh, RULES);
     const price = priceRange(it);
     const dim = price.min != null && price.min > RULES.dim_price_manwon;
-    const ours = !dim && it.kind === "apt" && j.people.some((p) => p.options.some((o) => o.ok === true));
-    return { it, j, price, dim, ours, sched: displaySchedule(it), gap: moveGap(it.move_in) };
+    // 접수가 모두 끝난 단지는 '넣을 만함'에서 빼고 목록 뒤로 보낸다
+    const sched = displaySchedule(it), ends = sched.filter((s) => s.key !== "winner" && s.end).map((s) => s.end).sort();
+    const closed = ends.length > 0 && ends.at(-1) < kst();
+    const ours = !dim && !closed && it.kind === "apt" && j.people.some((p) => p.options.some((o) => o.ok === true));
+    return { it, j, price, dim, ours, closed, sched, gap: moveGap(it.move_in) };
   }).filter((x) => (state.all || x.it.kind === "apt") && (!state.near || (x.gap && Math.abs(x.gap.g) <= 12)));
 }
 
@@ -236,7 +239,7 @@ function renderCalendar(rows) {
     if (dow === 0 || dow === 6) continue;
     const ev = (map.get(iso) || []).sort((a, b) => (b.r.ours - a.r.ours) || (a.r.dim - b.r.dim));
     const out = d.getUTCMonth() !== m - 1;
-    const shown = ev.slice(0, 6).map((e) => `<button class="cy-ev ${e.cls}${e.r.ours ? " ours" : ""}${e.r.dim ? " dim" : ""}" data-id="${e.r.it.id}" title="${e.r.it.name}">${e.r.ours ? '<span class="pick">★ </span>' : ""}${e.label} · ${e.short}</button>`).join("");
+    const shown = ev.slice(0, 6).map((e) => `<button class="cy-ev ${e.cls}${e.r.ours ? " ours" : ""}${e.r.dim ? " dim" : ""}" data-id="${e.r.it.id}" title="${esc(e.r.it.name)}">${e.r.ours ? '<span class="pick">★ </span>' : ""}${e.label} · ${esc(e.short)}</button>`).join("");
     const more = ev.length > 6 ? `<span class="more">외 ${ev.length - 6}건</span>` : "";
     parts.push(`<div class="day${out ? " out" : ""}${iso === today ? " today" : ""}${ev.length ? "" : " empty-day"}"><span class="dnum">${+iso.slice(8)}${window.innerWidth <= 640 ? ` (${"일월화수목금토"[dow]})` : ""}</span>${shown}${more}</div>`);
   }
@@ -252,8 +255,8 @@ function nextDate(r) {
 function renderCards(rows, total) {
   const [, m] = state.month;
   const inMonth = monthRows(rows);
-  // 우리 적합도순: 관심 없음은 맨 뒤 → 관심 있음 → ★ 넣을 만함 → 9억 이하 → 입주월이 전세 만기에 가까운 순 → 접수 임박순
-  const rank = (r) => { const m = state.interest[r.it.id]; return m === "no" ? 2 : m === "yes" ? 0 : 1; };
+  // 우리 적합도순: 관심 없음은 맨 뒤, 접수 끝난 곳은 그 앞 → 관심 있음 → ★ 넣을 만함 → 9억 이하 → 입주월이 전세 만기에 가까운 순 → 접수 임박순
+  const rank = (r) => { const m = state.interest[r.it.id]; return m === "no" ? 3 : r.closed ? 2 : m === "yes" ? 0 : 1; };
   const gapOf = (r) => (r.gap ? Math.abs(r.gap.g) : 999);
   inMonth.sort((a, b) => (rank(a) - rank(b)) || (b.ours - a.ours) || (a.dim - b.dim) || (gapOf(a) - gapOf(b)) || String(nextDate(a) || "9").localeCompare(String(nextDate(b) || "9")));
   $("list-title").textContent = inMonth.length === total ? `${m}월 일정이 있는 단지 ${total}곳` : `${m}월 일정이 있는 단지 ${inMonth.length}곳 (전체 ${total}곳)`;
@@ -292,11 +295,11 @@ function card(r) {
         <button class="mark yes" data-mark="yes" data-id="${it.id}" aria-pressed="${mark === "yes"}">관심 있음</button>
         <button class="mark no" data-mark="no" data-id="${it.id}" aria-pressed="${mark === "no"}">관심 없음</button>
       </div>` : "<span></span>"}
-      <span class="tags">${subsOf(it.id).length ? `<span class="tag done">넣음 ${subsOf(it.id).length}건</span>` : ""}${r.ours ? '<span class="tag ours">★ 넣을 만함</span>' : ""}</span>
+      <span class="tags">${subsOf(it.id).length ? `<span class="tag done">넣음 ${subsOf(it.id).length}건</span>` : ""}${r.closed ? '<span class="tag">접수 끝</span>' : r.ours ? '<span class="tag ours">★ 넣을 만함</span>' : ""}</span>
     </div>
     <div class="top">
-      <div class="tags"><span class="tag">${sector}</span><span class="tag">${kind}</span><span class="tag">${it.sido} ${it.sigungu || ""}</span>${regs.map((x) => `<span class="tag">${x}</span>`).join("")}${r.dim ? '<span class="tag warn">9억 초과</span>' : ""}${it.schedule_override ? '<span class="tag">날짜 공고문 보정</span>' : ""}</div>
-      <div class="name">${it.name}</div>
+      <div class="tags"><span class="tag">${sector}</span><span class="tag">${kind}</span><span class="tag">${it.sido} ${esc(it.sigungu)}</span>${regs.map((x) => `<span class="tag">${x}</span>`).join("")}${r.dim ? '<span class="tag warn">9억 초과</span>' : ""}${it.schedule_override ? '<span class="tag">날짜 공고문 보정</span>' : ""}</div>
+      <div class="name">${esc(it.name)}</div>
     </div>
     <dl class="facts num">
       <dt>분양가</dt><dd>${r.price.text} <span class="muted small">(주택형별 최고가)</span></dd>
@@ -308,7 +311,7 @@ function card(r) {
     <div class="detail"${open ? "" : " hidden"}>
       ${V.priv ? who : '<div class="cy-who small muted">잠금을 풀면 우리 청약 전략이 보여요</div>'}
       ${V.priv ? j.notes.map((n) => `<div class="cy-note">${n}</div>`).join("") : ""}
-      <a href="${it.notice_url}" target="_blank" rel="noopener">공고문 보기(청약홈) ↗</a>
+      <a href="${/^https?:\/\//.test(it.notice_url || "") ? esc(it.notice_url) : "https://www.applyhome.co.kr"}" target="_blank" rel="noopener">공고문 보기(청약홈) ↗</a>
       ${V.priv ? manualBlock(r) : ""}
     </div>
   </article>`;
@@ -369,7 +372,7 @@ function draftManual(r) {
     "※ 자동으로 만든 초안입니다. 공고문과 다르면 공고문을 따르세요.",
   ].join("\n");
 }
-const esc = (t) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const esc = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 function manualBlock(r) {
   const fixed = MANUALS?.[r.it.id];
   const text = fixed || draftManual(r);

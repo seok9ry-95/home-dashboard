@@ -91,7 +91,7 @@ test("경기 비규제 민영: 세대원도 1순위, 예치금은 확인 필요�
   const b1 = r.people.find((p) => p.key === "b").options.find((o) => o.key === "rank1");
   assert.equal(b1.label, "일반 1순위(기타지역)");
   assert.equal(b1.ok, "check");
-  assert.match(b1.why, /예치금 200만원/);
+  assert.match(b1.why, /예치금 300만원/); // 서울 거주자는 경기 단지에 넣어도 서울 기준
   assert.ok(r.people[0].score, "민영은 가점을 계산");
 });
 

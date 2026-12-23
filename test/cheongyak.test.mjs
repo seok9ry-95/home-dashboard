@@ -126,8 +126,26 @@ test("검사: 0건·서울경기 밖·날짜 오류·급감은 막는다", () =>
   assert.ok(checkPayload(validPayload([goodItem("a")]), prev).errors.some((e) => e.includes("급감")));
 });
 
+test("검사: 한 종류만 통째로 0건이 되면 막는다 (12/18·12/19 무순위 유실)", () => {
+  const next = validPayload(Array.from({ length: 73 }, (_, i) => goodItem(`x${i}`)));
+  next.counts.remndr = 0;
+  assert.ok(checkPayload(next, { counts: { apt: 42, remndr: 36, total: 108 } }).errors.some((e) => e.includes("remndr")));
+  assert.deepEqual(checkPayload(next, { counts: { apt: 42, remndr: 2, total: 74 } }).errors, []);
+});
+
+test("가짜 서버: 계속 0건이면 파일을 쓰지 않고 실패한다", async () => {
+  const { server, port } = await fakeApplyhome({});
+  const out = path.join(await mkdtemp(path.join(tmpdir(), "cy-")), "out.json");
+  try {
+    await assert.rejects(run(process.execPath, [SCRIPT, out], {
+      env: { ...process.env, CHEONGYAK_API_KEY: "test-key", CHEONGYAK_API_ENDPOINT: `http://127.0.0.1:${port}`, CHEONGYAK_EMPTY_RETRY_MS: "1" },
+    }), (e) => e.stderr.includes("0건"));
+    await assert.rejects(readFile(out, "utf8"));
+  } finally { server.close(); }
+});
+
 // ---- 가짜 청약홈 서버로 수집 스크립트 전체 실행 ----
-function fakeApplyhome(tables) {
+function fakeApplyhome(tables, { emptyFirst = null } = {}) { // emptyFirst: 처음 한 번 0건을 돌려주는 불안정한 서버 흉내
   const calls = [];
   const server = http.createServer((req, res) => {
     const url = new URL(req.url, "http://x");
@@ -137,7 +155,7 @@ function fakeApplyhome(tables) {
       res.writeHead(401).end("SERVICE_KEY_IS_NOT_REGISTERED_ERROR");
       return;
     }
-    const rows = tables[op] ?? [];
+    const rows = op === emptyFirst && calls.filter((c) => c.op === op).length === 1 ? [] : tables[op] ?? [];
     const page = Number(url.searchParams.get("page"));
     const per = Number(url.searchParams.get("perPage"));
     const data = rows.slice((page - 1) * per, page * per);
@@ -170,12 +188,14 @@ test("가짜 서버: 여러 쪽을 끝까지 받고 서울·경기만 저장한�
         RCRIT_PBLANC_DE: compact(d(-1)), SUBSCRPT_RCEPT_BGNDE: d(1), SUBSCRPT_RCEPT_ENDDE: d(1) },
     ],
   };
-  const { server, calls, port } = await fakeApplyhome(tables);
+  const busan = [{ HOUSE_MANAGE_NO: "8", PBLANC_NO: "8", HOUSE_NM: "부산단지", HSSPLY_ADRES: "부산광역시 1", RCRIT_PBLANC_DE: d(-1), GNRL_RCEPT_BGNDE: d(1), GNRL_RCEPT_ENDDE: d(1) }];
+  Object.assign(tables, { getRemndrLttotPblancMdl: busan, getOptLttotPblancDetail: busan, getOptLttotPblancMdl: busan });
+  const { server, calls, port } = await fakeApplyhome(tables, { emptyFirst: "getRemndrLttotPblancDetail" });
   const dir = await mkdtemp(path.join(tmpdir(), "cy-"));
   const out = path.join(dir, "out.json");
   try {
     await run(process.execPath, [SCRIPT, out], {
-      env: { ...process.env, CHEONGYAK_API_KEY: "test-key", CHEONGYAK_API_ENDPOINT: `http://127.0.0.1:${port}`, CHEONGYAK_PER_PAGE: "2" },
+      env: { ...process.env, CHEONGYAK_API_KEY: "test-key", CHEONGYAK_API_ENDPOINT: `http://127.0.0.1:${port}`, CHEONGYAK_PER_PAGE: "2", CHEONGYAK_EMPTY_RETRY_MS: "1" },
     });
     const data = JSON.parse(await readFile(out, "utf8"));
     assert.deepEqual(data.items.map((i) => i.name).sort(), ["단지1", "단지2", "무순위단지"]);

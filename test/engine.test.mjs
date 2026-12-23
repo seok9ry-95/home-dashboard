@@ -70,3 +70,12 @@ test("잔금 시점 버튼은 목표일 · 2030.1 갱신 만기, 모자랄 때 �
   assert.ok(SRC.indexOf("① 퇴직연금(IRP) 인출") > 0 && SRC.indexOf("① 퇴직연금(IRP) 인출") < SRC.indexOf("② 신용대출"));
   assert.doesNotMatch(SRC, /전세 연장은 지금 계약이 첫 계약일 때만/);
 });
+
+test("홈 자산은 같은 기준일 결산의 스냅샷을 쓴다 (12/23, 가상 숫자)", () => {
+  const line = SRC.match(/^const A = .*$/m)[0];
+  const pick = (DATA) => new Function("DATA", line + "\nreturn A;")(DATA);
+  const own = { v: "따로 저장된 값" }, snap = { v: "결산 스냅샷" };
+  assert.equal(pick({ asOf: "2026-10-31", assets: own, settlements: { "2026-10": { asOf: "2026-10-31", assets: snap } } }), snap);
+  assert.equal(pick({ asOf: "2026-11-30", assets: own, settlements: { "2026-10": { asOf: "2026-10-31", assets: snap } } }), own);
+  assert.equal(pick({ asOf: "2026-10-31", assets: own }), own);
+});
