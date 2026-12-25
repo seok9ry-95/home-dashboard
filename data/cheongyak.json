@@ -1,22 +1,22 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-12-25T10:26:30+09:00",
- "base_date": "2026-12-25",
- "window_from": "2026-10-26",
+ "collected_at": "2026-12-26T01:41:22+09:00",
+ "base_date": "2026-12-26",
+ "window_from": "2026-10-27",
  "sido": [
   "서울",
   "경기"
  ],
  "counts": {
   "apt": 45,
-  "remndr": 37,
-  "opt": 25,
-  "total": 107
+  "remndr": 34,
+  "opt": 23,
+  "total": 102
  },
  "coverage": {
-  "with_types": 107,
-  "with_price": 107
+  "with_types": 102,
+  "with_price": 102
  },
  "items": [
   {
@@ -574,118 +574,6 @@
       "기타": 0
      },
      "price_top_manwon": 39050
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940236-2026940236",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "부천역 에피트 어바닉(5차)",
-   "sido": "경기",
-   "sigungu": "부천시",
-   "address": "경기도 부천시 원미구 원미동 150-1외 2필지",
-   "total_households": 5,
-   "announce_date": "2026-10-26",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-28",
-     "end": "2026-10-28"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-02",
-    "contract": {
-     "start": "2026-11-03",
-     "end": "2026-11-03"
-    }
-   },
-   "move_in": "2028-07",
-   "flags": null,
-   "builder": "장미연립가로주택정비사업조합",
-   "phone": "0326110105",
-   "homepage": "https://brand.hldni.com/bucheon-urbanic/",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940236&pblancNo=2026940236",
-   "price_max_manwon": 55332,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "052.1088",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 43669
-    },
-    {
-     "model_no": "02",
-     "type": "064.5397A",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 53136
-    },
-    {
-     "model_no": "03",
-     "type": "064.2641B",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 55332
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940238-2026940238",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "안성 아양지구 B-2블록 금성백조 예미지(2차)",
-   "sido": "경기",
-   "sigungu": "안성시",
-   "address": "경기도 안성시 아양지구 B-2블록 (옥산동 659번지)",
-   "total_households": 73,
-   "announce_date": "2026-10-26",
-   "schedule": {
-    "receipt": {
-     "start": "2026-10-28",
-     "end": "2026-10-28"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-02",
-    "contract": {
-     "start": "2026-11-07",
-     "end": "2026-11-07"
-    }
-   },
-   "move_in": "2028-06",
-   "flags": null,
-   "builder": "(주)금성백조주택",
-   "phone": "18991482",
-   "homepage": "https://ay-yemizi.com/",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940238&pblancNo=2026940238",
-   "price_max_manwon": 44330,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9900",
-     "area_m2": null,
-     "general_households": 73,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 44330
     }
    ]
   },
@@ -1294,177 +1182,6 @@
      "special_households": null,
      "special_by_kind": null,
      "price_top_manwon": 79500
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026930042-2026930042",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "불법행위 재공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "파주 운정신도시 우미 린 더 센텀",
-   "sido": "경기",
-   "sigungu": "파주시",
-   "address": "경기도 파주시 물향기1로 45(동패동) 운정중앙역 우미 린 더 센텀",
-   "total_households": 1,
-   "announce_date": "2026-10-26",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-02",
-     "end": "2026-11-02"
-    },
-    "special": {
-     "start": "2026-11-02",
-     "end": "2026-11-02"
-    },
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-05",
-    "contract": {
-     "start": "2026-11-13",
-     "end": "2026-11-13"
-    }
-   },
-   "move_in": "2027-01",
-   "flags": null,
-   "builder": "(주)명일건설",
-   "phone": "0319434400",
-   "homepage": "https://www.lynn.co.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930042&pblancNo=2026930042",
-   "price_max_manwon": 54250,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9891A",
-     "area_m2": 113.6235,
-     "general_households": 0,
-     "special_households": 1,
-     "special_by_kind": null,
-     "price_top_manwon": 54250
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910257-2026910257",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "파주 운정신도시 우미 린 더 센텀",
-   "sido": "경기",
-   "sigungu": "파주시",
-   "address": "경기도 파주시 물향기1로 45(동패동) 운정중앙역 우미 린 더 센텀",
-   "total_households": 2,
-   "announce_date": "2026-10-26",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-02",
-     "end": "2026-11-02"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-05",
-    "contract": {
-     "start": "2026-11-13",
-     "end": "2026-11-13"
-    }
-   },
-   "move_in": "2027-01",
-   "flags": null,
-   "builder": "(주)명일건설",
-   "phone": "0319434400",
-   "homepage": "https://www.lynn.co.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910257&pblancNo=2026910257",
-   "price_max_manwon": 54250,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9891A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 54250
-    },
-    {
-     "model_no": "02",
-     "type": "084.9867B",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 53450
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910269-2026910269",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "화서역 호수공원 아너스빌",
-   "sido": "경기",
-   "sigungu": "수원시",
-   "address": "경기도 수원시 권선구 서둔동 212-1번지 일원",
-   "total_households": 169,
-   "announce_date": "2026-10-26",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-02",
-     "end": "2026-11-02"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-06",
-    "contract": {
-     "start": "2026-11-13",
-     "end": "2026-11-13"
-    }
-   },
-   "move_in": "2029-10",
-   "flags": null,
-   "builder": "삼환기업(주)",
-   "phone": "15511480",
-   "homepage": "https://www.화서역아너스빌.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910269&pblancNo=2026910269",
-   "price_max_manwon": 89800,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.7459A",
-     "area_m2": null,
-     "general_households": 26,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 89800
-    },
-    {
-     "model_no": "02",
-     "type": "084.8508B",
-     "area_m2": null,
-     "general_households": 76,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 89300
-    },
-    {
-     "model_no": "03",
-     "type": "084.9663D",
-     "area_m2": null,
-     "general_households": 67,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 89300
     }
    ]
   },
