@@ -1,22 +1,22 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-12-28T10:19:30+09:00",
- "base_date": "2026-12-28",
- "window_from": "2026-10-29",
+ "collected_at": "2026-12-29T05:10:33+09:00",
+ "base_date": "2026-12-29",
+ "window_from": "2026-10-30",
  "sido": [
   "서울",
   "경기"
  ],
  "counts": {
-  "apt": 45,
-  "remndr": 32,
-  "opt": 21,
-  "total": 98
+  "apt": 43,
+  "remndr": 33,
+  "opt": 20,
+  "total": 96
  },
  "coverage": {
-  "with_types": 98,
-  "with_price": 98
+  "with_types": 96,
+  "with_price": 96
  },
  "items": [
   {
@@ -836,80 +836,6 @@
       "기타": 0
      },
      "price_top_manwon": 42298
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940237-2026940237",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "엘리프 한신더휴 수원 C3블록(2차)",
-   "sido": "경기",
-   "sigungu": "수원시",
-   "address": "경기도 수원시 권선구 금곡동 당수1지구 공공주택지구 내 C3블록",
-   "total_households": 21,
-   "announce_date": "2026-10-29",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-02",
-     "end": "2026-11-03"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-06",
-    "contract": {
-     "start": "2026-11-07",
-     "end": "2026-11-07"
-    }
-   },
-   "move_in": "2027-12",
-   "flags": null,
-   "builder": "수원당수피에프브이 주식회사,계룡건설산업(주)",
-   "phone": "0312987001",
-   "homepage": "http://www.엘리프한신더휴수원.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940237&pblancNo=2026940237",
-   "price_max_manwon": 79500,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9900A",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 73200
-    },
-    {
-     "model_no": "02",
-     "type": "084.9900B",
-     "area_m2": null,
-     "general_households": 3,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 73000
-    },
-    {
-     "model_no": "03",
-     "type": "084.9900C",
-     "area_m2": null,
-     "general_households": 5,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 75800
-    },
-    {
-     "model_no": "04",
-     "type": "084.9900D",
-     "area_m2": null,
-     "general_households": 12,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 79500
     }
    ]
   },
@@ -1753,312 +1679,6 @@
    ]
   },
   {
-   "id": "apt-2026000525-2026000525",
-   "kind": "apt",
-   "kind_label": "APT",
-   "house_type": "APT",
-   "house_detail": "민영",
-   "sale_type": "분양주택",
-   "name": "엘리프 시흥 더프라임",
-   "sido": "경기",
-   "sigungu": "시흥시",
-   "address": "경기도 시흥시 거모동 시흥거모지구 B-5블록",
-   "total_households": 304,
-   "announce_date": "2026-10-29",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-09",
-     "end": "2026-11-11"
-    },
-    "special": {
-     "start": "2026-11-09",
-     "end": "2026-11-09"
-    },
-    "rank1": {
-     "start": "2026-11-10",
-     "end": "2026-11-10"
-    },
-    "rank2": {
-     "start": "2026-11-11",
-     "end": "2026-11-11"
-    },
-    "general": null,
-    "winner_date": "2026-11-17",
-    "contract": {
-     "start": "2026-11-28",
-     "end": "2026-11-30"
-    },
-    "rank1_by_area": {
-     "해당지역": {
-      "start": "2026-11-10",
-      "end": "2026-11-10"
-     },
-     "경기": {
-      "start": "2026-11-10",
-      "end": "2026-11-10"
-     },
-     "기타지역": {
-      "start": "2026-11-10",
-      "end": "2026-11-10"
-     }
-    },
-    "rank2_by_area": {
-     "해당지역": {
-      "start": "2026-11-11",
-      "end": "2026-11-11"
-     },
-     "경기": {
-      "start": "2026-11-11",
-      "end": "2026-11-11"
-     },
-     "기타지역": {
-      "start": "2026-11-11",
-      "end": "2026-11-11"
-     }
-    }
-   },
-   "move_in": "2029-08",
-   "flags": {
-    "투기과열": false,
-    "조정대상": false,
-    "분양가상한제": true,
-    "공공주택지구": true,
-    "대규모택지": true
-   },
-   "builder": "계룡건설산업(주)",
-   "phone": "16441966",
-   "homepage": "https://www.엘리프시흥더프라임.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000525&pblancNo=2026000525",
-   "price_max_manwon": 59930,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9607A",
-     "area_m2": 109.1983,
-     "general_households": 95,
-     "special_households": 164,
-     "special_by_kind": {
-      "다자녀": 25,
-      "신혼부부": 38,
-      "생애최초": 44,
-      "청년": 0,
-      "신생아": 25,
-      "노부모부양": 7,
-      "기관추천": 25,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 59930
-    },
-    {
-     "model_no": "02",
-     "type": "084.9236B",
-     "area_m2": 109.154,
-     "general_households": 19,
-     "special_households": 26,
-     "special_by_kind": {
-      "다자녀": 4,
-      "신혼부부": 6,
-      "생애최초": 7,
-      "청년": 0,
-      "신생아": 4,
-      "노부모부양": 1,
-      "기관추천": 4,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 59910
-    }
-   ]
-  },
-  {
-   "id": "apt-2026000535-2026000535",
-   "kind": "apt",
-   "kind_label": "APT",
-   "house_type": "APT",
-   "house_detail": "민영",
-   "sale_type": "분양주택",
-   "name": "중앙하이츠 구성 플랫폼시티",
-   "sido": "경기",
-   "sigungu": "용인시",
-   "address": "경기도 용인시 기흥구 마북동 298-1번지 일원",
-   "total_households": 76,
-   "announce_date": "2026-10-29",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-09",
-     "end": "2026-11-12"
-    },
-    "special": {
-     "start": "2026-11-09",
-     "end": "2026-11-09"
-    },
-    "rank1": {
-     "start": "2026-11-10",
-     "end": "2026-11-11"
-    },
-    "rank2": {
-     "start": "2026-11-12",
-     "end": "2026-11-12"
-    },
-    "general": null,
-    "winner_date": "2026-11-18",
-    "contract": {
-     "start": "2026-11-30",
-     "end": "2026-12-02"
-    },
-    "rank1_by_area": {
-     "해당지역": {
-      "start": "2026-11-10",
-      "end": "2026-11-10"
-     },
-     "기타지역": {
-      "start": "2026-11-11",
-      "end": "2026-11-11"
-     }
-    },
-    "rank2_by_area": {
-     "해당지역": {
-      "start": "2026-11-12",
-      "end": "2026-11-12"
-     },
-     "기타지역": {
-      "start": "2026-11-12",
-      "end": "2026-11-12"
-     }
-    }
-   },
-   "move_in": "2028-06",
-   "flags": {
-    "투기과열": true,
-    "조정대상": true,
-    "분양가상한제": false,
-    "공공주택지구": false,
-    "대규모택지": false
-   },
-   "builder": "씨에이이앤씨 주식회사",
-   "phone": "18991008",
-   "homepage": "https://www.중앙하이츠구성플랫폼시티.com",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000535&pblancNo=2026000535",
-   "price_max_manwon": 85210,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "059.9670A",
-     "area_m2": 77.9443,
-     "general_households": 7,
-     "special_households": 11,
-     "special_by_kind": {
-      "다자녀": 2,
-      "신혼부부": 3,
-      "생애최초": 2,
-      "청년": 0,
-      "신생아": 2,
-      "노부모부양": 1,
-      "기관추천": 1,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 62500
-    },
-    {
-     "model_no": "02",
-     "type": "059.9898B",
-     "area_m2": 77.9093,
-     "general_households": 7,
-     "special_households": 6,
-     "special_by_kind": {
-      "다자녀": 1,
-      "신혼부부": 2,
-      "생애최초": 1,
-      "청년": 0,
-      "신생아": 1,
-      "노부모부양": 0,
-      "기관추천": 1,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 62530
-    },
-    {
-     "model_no": "03",
-     "type": "068.9683",
-     "area_m2": 90.223,
-     "general_households": 4,
-     "special_households": 1,
-     "special_by_kind": {
-      "다자녀": 0,
-      "신혼부부": 0,
-      "생애최초": 0,
-      "청년": 0,
-      "신생아": 1,
-      "노부모부양": 0,
-      "기관추천": 0,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 71680
-    },
-    {
-     "model_no": "04",
-     "type": "074.9857",
-     "area_m2": 98.0971,
-     "general_households": 12,
-     "special_households": 11,
-     "special_by_kind": {
-      "다자녀": 2,
-      "신혼부부": 3,
-      "생애최초": 2,
-      "청년": 0,
-      "신생아": 1,
-      "노부모부양": 1,
-      "기관추천": 2,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 77110
-    },
-    {
-     "model_no": "05",
-     "type": "079.9780",
-     "area_m2": 105.6823,
-     "general_households": 7,
-     "special_households": 5,
-     "special_by_kind": {
-      "다자녀": 1,
-      "신혼부부": 1,
-      "생애최초": 1,
-      "청년": 0,
-      "신생아": 1,
-      "노부모부양": 0,
-      "기관추천": 1,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 82270
-    },
-    {
-     "model_no": "06",
-     "type": "084.9932",
-     "area_m2": 110.44,
-     "general_households": 4,
-     "special_households": 1,
-     "special_by_kind": {
-      "다자녀": 0,
-      "신혼부부": 1,
-      "생애최초": 0,
-      "청년": 0,
-      "신생아": 0,
-      "노부모부양": 0,
-      "기관추천": 0,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 85210
-    }
-   ]
-  },
-  {
    "id": "apt-2026000515-2026000515",
    "kind": "apt",
    "kind_label": "APT",
@@ -2326,174 +1946,6 @@
       "기타": 0
      },
      "price_top_manwon": 68100
-    }
-   ]
-  },
-  {
-   "id": "apt-2026000499-2026000499",
-   "kind": "apt",
-   "kind_label": "APT",
-   "house_type": "APT",
-   "house_detail": "민영",
-   "sale_type": "분양주택",
-   "name": "한화포레나 지제역",
-   "sido": "경기",
-   "sigungu": "평택시",
-   "address": "경기도 평택시 세교동 725번지 일원",
-   "total_households": 1098,
-   "announce_date": "2026-10-29",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-09",
-     "end": "2026-11-11"
-    },
-    "special": {
-     "start": "2026-11-09",
-     "end": "2026-11-09"
-    },
-    "rank1": {
-     "start": "2026-11-10",
-     "end": "2026-11-10"
-    },
-    "rank2": {
-     "start": "2026-11-11",
-     "end": "2026-11-11"
-    },
-    "general": null,
-    "winner_date": "2026-11-18",
-    "contract": {
-     "start": "2026-11-29",
-     "end": "2026-12-01"
-    },
-    "rank1_by_area": {
-     "해당지역": {
-      "start": "2026-11-10",
-      "end": "2026-11-10"
-     },
-     "기타지역": {
-      "start": "2026-11-10",
-      "end": "2026-11-10"
-     }
-    },
-    "rank2_by_area": {
-     "해당지역": {
-      "start": "2026-11-11",
-      "end": "2026-11-11"
-     },
-     "기타지역": {
-      "start": "2026-11-11",
-      "end": "2026-11-11"
-     }
-    }
-   },
-   "move_in": "2029-11",
-   "flags": {
-    "투기과열": false,
-    "조정대상": false,
-    "분양가상한제": false,
-    "공공주택지구": false,
-    "대규모택지": false
-   },
-   "builder": "(주)한화",
-   "phone": "16611098",
-   "homepage": "https://jije.forena.co.kr/",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000499&pblancNo=2026000499",
-   "price_max_manwon": 96845,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9424A",
-     "area_m2": 109.3948,
-     "general_households": 207,
-     "special_households": 245,
-     "special_by_kind": {
-      "다자녀": 44,
-      "신혼부부": 67,
-      "생애최초": 31,
-      "청년": 0,
-      "신생아": 45,
-      "노부모부양": 13,
-      "기관추천": 45,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 70875
-    },
-    {
-     "model_no": "02",
-     "type": "084.9927B",
-     "area_m2": 109.8412,
-     "general_households": 97,
-     "special_households": 111,
-     "special_by_kind": {
-      "다자녀": 20,
-      "신혼부부": 31,
-      "생애최초": 14,
-      "청년": 0,
-      "신생아": 20,
-      "노부모부양": 6,
-      "기관추천": 20,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 70095
-    },
-    {
-     "model_no": "03",
-     "type": "084.9839C",
-     "area_m2": 110.6976,
-     "general_households": 79,
-     "special_households": 89,
-     "special_by_kind": {
-      "다자녀": 16,
-      "신혼부부": 25,
-      "생애최초": 11,
-      "청년": 0,
-      "신생아": 16,
-      "노부모부양": 5,
-      "기관추천": 16,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 72450
-    },
-    {
-     "model_no": "04",
-     "type": "084.9199D",
-     "area_m2": 109.5072,
-     "general_households": 57,
-     "special_households": 65,
-     "special_by_kind": {
-      "다자녀": 12,
-      "신혼부부": 18,
-      "생애최초": 8,
-      "청년": 0,
-      "신생아": 12,
-      "노부모부양": 3,
-      "기관추천": 12,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 72350
-    },
-    {
-     "model_no": "05",
-     "type": "116.9134",
-     "area_m2": 148.8094,
-     "general_households": 130,
-     "special_households": 18,
-     "special_by_kind": {
-      "다자녀": 14,
-      "신혼부부": 0,
-      "생애최초": 0,
-      "청년": 0,
-      "신생아": 0,
-      "노부모부양": 4,
-      "기관추천": 0,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 96845
     }
    ]
   },
@@ -10756,6 +10208,297 @@
       "기타": 0
      },
      "price_top_manwon": 234600
+    }
+   ]
+  },
+  {
+   "id": "remndr-2026910322-2026910322",
+   "kind": "remndr",
+   "kind_label": "무순위·잔여세대",
+   "house_type": "무순위",
+   "house_detail": null,
+   "sale_type": null,
+   "name": "청계 노르웨이숲(15차)",
+   "sido": "서울",
+   "sigungu": "중구",
+   "address": "서울특별시 중구 황학동 1756번지 일원",
+   "total_households": 10,
+   "announce_date": "2026-12-28",
+   "schedule": {
+    "receipt": {
+     "start": "2027-01-04",
+     "end": "2027-01-05"
+    },
+    "special": null,
+    "rank1": null,
+    "rank2": null,
+    "general": null,
+    "winner_date": "2027-01-08",
+    "contract": {
+     "start": "2027-01-14",
+     "end": "2027-01-17"
+    }
+   },
+   "move_in": "2028-07",
+   "flags": null,
+   "builder": "황학동청계지역주택조합",
+   "phone": "15550807",
+   "homepage": "https://청계노르웨이숲.com",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
+   "price_max_manwon": 74826,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "039.6950",
+     "area_m2": null,
+     "general_households": 10,
+     "special_households": 0,
+     "special_by_kind": null,
+     "price_top_manwon": 74826
+    }
+   ]
+  },
+  {
+   "id": "apt-2026000636-2026000636",
+   "kind": "apt",
+   "kind_label": "APT",
+   "house_type": "APT",
+   "house_detail": "민영",
+   "sale_type": "분양주택",
+   "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+   "sido": "경기",
+   "sigungu": "평택시",
+   "address": "경기도 평택시 진위면 갈곶리 239-60번지 일원",
+   "total_households": 52,
+   "announce_date": "2026-12-28",
+   "schedule": {
+    "receipt": {
+     "start": "2027-01-07",
+     "end": "2027-01-11"
+    },
+    "special": {
+     "start": "2027-01-07",
+     "end": "2027-01-07"
+    },
+    "rank1": {
+     "start": "2027-01-08",
+     "end": "2027-01-08"
+    },
+    "rank2": {
+     "start": "2027-01-11",
+     "end": "2027-01-11"
+    },
+    "general": null,
+    "winner_date": "2027-01-18",
+    "contract": {
+     "start": "2027-02-04",
+     "end": "2027-02-06"
+    },
+    "rank1_by_area": {
+     "해당지역": {
+      "start": "2027-01-08",
+      "end": "2027-01-08"
+     },
+     "기타지역": {
+      "start": "2027-01-08",
+      "end": "2027-01-08"
+     }
+    },
+    "rank2_by_area": {
+     "해당지역": {
+      "start": "2027-01-11",
+      "end": "2027-01-11"
+     },
+     "기타지역": {
+      "start": "2027-01-11",
+      "end": "2027-01-11"
+     }
+    }
+   },
+   "move_in": "2027-02",
+   "flags": {
+    "투기과열": false,
+    "조정대상": false,
+    "분양가상한제": false,
+    "공공주택지구": false,
+    "대규모택지": false
+   },
+   "builder": "(주)서희건설",
+   "phone": "18006366",
+   "homepage": "https://starhills-jinwi.com",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+   "price_max_manwon": 66000,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "059.7537A",
+     "area_m2": 79.3049,
+     "general_households": 4,
+     "special_households": 5,
+     "special_by_kind": {
+      "다자녀": 1,
+      "신혼부부": 1,
+      "생애최초": 1,
+      "청년": 0,
+      "신생아": 1,
+      "노부모부양": 0,
+      "기관추천": 1,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 49400
+    },
+    {
+     "model_no": "02",
+     "type": "059.7718B",
+     "area_m2": 79.1417,
+     "general_households": 4,
+     "special_households": 6,
+     "special_by_kind": {
+      "다자녀": 1,
+      "신혼부부": 2,
+      "생애최초": 1,
+      "청년": 0,
+      "신생아": 1,
+      "노부모부양": 0,
+      "기관추천": 1,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 49300
+    },
+    {
+     "model_no": "03",
+     "type": "071.7849A",
+     "area_m2": 94.142,
+     "general_households": 1,
+     "special_households": 0,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 53100
+    },
+    {
+     "model_no": "04",
+     "type": "071.7007B",
+     "area_m2": 93.8458,
+     "general_households": 6,
+     "special_households": 8,
+     "special_by_kind": {
+      "다자녀": 1,
+      "신혼부부": 2,
+      "생애최초": 1,
+      "청년": 0,
+      "신생아": 1,
+      "노부모부양": 1,
+      "기관추천": 2,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 58500
+    },
+    {
+     "model_no": "05",
+     "type": "071.8200C",
+     "area_m2": 94.1507,
+     "general_households": 2,
+     "special_households": 0,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 58600
+    },
+    {
+     "model_no": "06",
+     "type": "071.4998D",
+     "area_m2": 94.6473,
+     "general_households": 3,
+     "special_households": 0,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 57800
+    },
+    {
+     "model_no": "07",
+     "type": "084.8277A",
+     "area_m2": 110.3695,
+     "general_households": 3,
+     "special_households": 1,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 1,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 64100
+    },
+    {
+     "model_no": "08",
+     "type": "084.7233B",
+     "area_m2": 110.2712,
+     "general_households": 3,
+     "special_households": 5,
+     "special_by_kind": {
+      "다자녀": 1,
+      "신혼부부": 1,
+      "생애최초": 1,
+      "청년": 0,
+      "신생아": 1,
+      "노부모부양": 0,
+      "기관추천": 1,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 66000
+    },
+    {
+     "model_no": "09",
+     "type": "084.7927C",
+     "area_m2": 111.2038,
+     "general_households": 1,
+     "special_households": 0,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 62700
     }
    ]
   }
