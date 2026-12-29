@@ -48,3 +48,9 @@ test("청약 화면은 Pretendard와 DESIGN.md 색 이름만 쓴다", async () =
   for (const [, name] of css.matchAll(/var\(--([\w-]+)\)/g)) assert.ok(DESIGN_COLORS.includes(name) || /^(dur|ease)-/.test(name), `DESIGN.md에 없는 색 이름: --${name}`);
   assert.ok(!/IBM Plex/.test(page + (await read("cheongyak/index.html"))), "IBM Plex가 남아 있음");
 });
+
+test("월 결산 화면: 이번 달을 미리 결산했으면 지난달보다 먼저 보여준다", async () => {
+  const app = await read("household/app.js");
+  const fn = app.slice(app.indexOf("function stateFor("), app.indexOf("// ----- 화면 상태"));
+  assert.ok(fn.indexOf("if (SS[cur])") > 0 && fn.indexOf("if (SS[cur])") < fn.indexOf("if (SS[prevM])"));
+});

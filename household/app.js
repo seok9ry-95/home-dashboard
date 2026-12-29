@@ -559,6 +559,7 @@ function stateFor(hash) {
   if (demo === 'pre') return { st: 'pre', m: '2026-10', demo };
   if (demo === 'pending') return { st: 'pending', m: '2026-10', day: 1, demo };
   if (demo === 'short' || demo === 'ok') return { st: demo, m: '2026-10', vm: vmDemo(demo), demo };
+  if (SS[cur]) { const vm = vmReal(cur); return { st: vm.base >= save ? 'ok' : 'short', m: cur, vm }; }   // 이번 달을 미리 결산했으면 먼저 보여줌(12/29)
   if (SS[prevM]) { const vm = vmReal(prevM); return { st: vm.base >= save ? 'ok' : 'short', m: prevM, vm }; }
   if (prevM >= START) return { st: 'pending', m: prevM, day: now.getDate() };
   return { st: 'pre', m: cur < START ? START : cur };
