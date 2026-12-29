@@ -50,6 +50,7 @@ npm test                       # 가짜 서버로 수집·검사 로직 테스�
   - `hh:installments|annual|fixedEnds:<이름>` — 할부·연간 비용·끝나는 달은 **한 건 = 한 줄**. 새 건은 새 줄, 끝난 건은 `data: null` 한 줄. 다른 건은 건드리지 않는다
   - `hh:months:<YYYY-MM>` — 월별 수입·소비 한 줄
   - `hh:detail|fixedList|oneOff|settlements:<YYYY-MM>` — 그달 가맹점 상세·고정비 목록·일회성·결산 기록
+  - `hh:adjust:<YYYY-MM>` — 지난달 결산 보정: `{ items: [{ name, who, add, cat, group, spend }] }`. 옛 줄은 두고 **차액만** 더한다. 같은 달을 또 고칠 때는 그 달 보정 전체를 새 줄로 쓴다(앞선 보정 포함)
   - `hh:pocket:<YYYY-MM>` — 그달 용돈(현황판 20): `{ plan:{H,W}, H:[[날짜, 가게, 원, 분류, 메모]], W:[...] }`. 분류는 외식·카페 / 쇼핑 / 꾸미기 / 생활 / 기타. 개인 카드·계좌로 혼자 쓴 돈만(생활비·교통비·건강·고정비·일회성은 빠짐), 돌려받은 돈은 뺀 금액. 월 결산 화면 '용돈' 카드가 읽는다
 - 테스트: `test/household.test.mjs` — 잠갔다 풀어 합치기, 새 달 추가, 공개 파일에 데이터·실명이 없는지
 

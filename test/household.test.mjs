@@ -93,3 +93,34 @@ test("공개 파일에 가계 데이터가 들어 있지 않다", async () => {
   }
   assert.ok(page.includes('class="hh-locked"'), "잠금 전에는 본문이 숨겨져야 함");
 });
+
+test("지난달 보정: 차액만 더하고 원래 기록·다른 달은 그대로", () => {
+  const st = {
+    "hh:months:2026-09": { data: { m: "2026-09", expH: 50, expW: 5, cat: { shop: 7 } } },
+    "hh:months:2026-10": { data: { m: "2026-10", expH: 100, expW: 10, cat: { shop: 40, food: 70 } } },
+    "hh:fixedList:2026-10": { data: [["가게A", "H", 16, "할부"], ["가게B", "W", 5, "통신"]] },
+    "hh:detail:2026-10": { data: { shop: [["가게A", "H", 16, 1, 1]] } },
+    "hh:settlements:2026-10": { data: { asOf: "2026-10-31", spend: [["고정비", 21, "", "fixed"], ["생활비", 30]] } },
+    "hh:adjust:2026-10": { data: { items: [{ name: "가게A", who: "H", add: 180, cat: "shop", group: "할부", spend: "고정비" }] } },
+  };
+  const before = JSON.stringify(st), D = assemble(st), oct = D.months[1];
+  assert.equal(oct.expH, 280); assert.equal(oct.expW, 10);
+  assert.deepEqual(oct.cat, { shop: 220, food: 70 });
+  assert.deepEqual(D.fixedList["2026-10"], [["가게A", "H", 196, "할부"], ["가게B", "W", 5, "통신"]]);
+  assert.deepEqual(D.detail["2026-10"].shop, [["가게A", "H", 196, 1, 1]]);
+  assert.deepEqual(D.settlements["2026-10"].spend[0], ["고정비", 201, "", "fixed"]);
+  assert.equal(D.months[0].expH, 50);
+  assert.equal(JSON.stringify(st), before);          // 원본 기록은 바뀌지 않음
+  assert.deepEqual(assemble(st).months[1].expH, 280); // 다시 합쳐도 두 번 더해지지 않음
+});
+
+test("지난달 보정: 목록에 없는 이름은 새 줄로, 기록이 없는 달은 건너뜀", () => {
+  const D = assemble({
+    "hh:months:2026-10": { data: { m: "2026-10", expH: 1, expW: 1, cat: {} } },
+    "hh:fixedList:2026-10": { data: [] },
+    "hh:adjust:2026-10": { data: { items: [{ name: "새 가게", who: "W", add: 9, cat: "etc", group: "보험" }] } },
+    "hh:adjust:2026-01": { data: { items: [{ name: "없는 달", who: "H", add: 9, cat: "etc" }] } },
+  });
+  assert.equal(D.months.length, 1); assert.equal(D.months[0].expW, 10);
+  assert.deepEqual(D.fixedList["2026-10"], [["새 가게", "W", 9, "보험"]]);
+});
