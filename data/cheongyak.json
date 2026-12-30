@@ -1,132 +1,24 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2026-12-30T10:55:19+09:00",
- "base_date": "2026-12-30",
- "window_from": "2026-10-31",
+ "collected_at": "2026-12-31T02:08:57+09:00",
+ "base_date": "2026-12-31",
+ "window_from": "2026-11-01",
  "sido": [
   "서울",
   "경기"
  ],
  "counts": {
-  "apt": 40,
+  "apt": 43,
   "remndr": 33,
   "opt": 20,
-  "total": 93
+  "total": 96
  },
  "coverage": {
-  "with_types": 93,
-  "with_price": 93
+  "with_types": 96,
+  "with_price": 96
  },
  "items": [
-  {
-   "id": "apt-2026820011-2026820011",
-   "kind": "apt",
-   "kind_label": "APT",
-   "house_type": "신혼희망타운",
-   "house_detail": "국민",
-   "sale_type": "분양주택",
-   "name": "시흥하중지구 A-4블록 신혼희망타운(공공분양) 추가입주자모집",
-   "sido": "경기",
-   "sigungu": "시흥시",
-   "address": "경기도 시흥시 하중동 일원 (시흥하중 공공주택지구 내 A-4블록)",
-   "total_households": 61,
-   "announce_date": "2026-09-18",
-   "schedule": {
-    "receipt": {
-     "start": "2026-09-28",
-     "end": "2026-09-29"
-    },
-    "special": null,
-    "rank1": {
-     "start": "2026-09-28",
-     "end": "2026-09-28"
-    },
-    "rank2": {
-     "start": "2026-09-29",
-     "end": "2026-09-29"
-    },
-    "general": null,
-    "winner_date": "2026-10-08",
-    "contract": {
-     "start": "2026-12-29",
-     "end": "2026-12-30"
-    },
-    "rank1_by_area": {
-     "해당지역": {
-      "start": "2026-09-28",
-      "end": "2026-09-28"
-     },
-     "기타지역": {
-      "start": "2026-09-28",
-      "end": "2026-09-28"
-     }
-    },
-    "rank2_by_area": {
-     "해당지역": {
-      "start": "2026-09-29",
-      "end": "2026-09-29"
-     },
-     "기타지역": {
-      "start": "2026-09-29",
-      "end": "2026-09-29"
-     }
-    }
-   },
-   "move_in": "2028-07",
-   "flags": {
-    "투기과열": false,
-    "조정대상": false,
-    "분양가상한제": true,
-    "공공주택지구": true,
-    "대규모택지": false
-   },
-   "builder": "한신공영(주)",
-   "phone": "16001004",
-   "homepage": "https://www.apply.lh.or.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820011&pblancNo=2026820011",
-   "price_max_manwon": 39358,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "055.0000O",
-     "area_m2": 84.0121,
-     "general_households": 0,
-     "special_households": 1,
-     "special_by_kind": {
-      "다자녀": 0,
-      "신혼부부": 0,
-      "생애최초": 0,
-      "청년": 0,
-      "신생아": 0,
-      "노부모부양": 0,
-      "기관추천": 0,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 36707
-    },
-    {
-     "model_no": "02",
-     "type": "056.0000O",
-     "area_m2": 85.5745,
-     "general_households": 0,
-     "special_households": 60,
-     "special_by_kind": {
-      "다자녀": 0,
-      "신혼부부": 0,
-      "생애최초": 0,
-      "청년": 0,
-      "신생아": 0,
-      "노부모부양": 0,
-      "기관추천": 0,
-      "이전기관": 0,
-      "기타": 0
-     },
-     "price_top_manwon": 39358
-    }
-   ]
-  },
   {
    "id": "apt-2026000373-2026000373",
    "kind": "apt",
@@ -9971,6 +9863,644 @@
       "기타": 0
      },
      "price_top_manwon": 62700
+    }
+   ]
+  },
+  {
+   "id": "apt-2026000647-2026000647",
+   "kind": "apt",
+   "kind_label": "APT",
+   "house_type": "APT",
+   "house_detail": "민영",
+   "sale_type": "분양주택",
+   "name": "구리갈매역세권 S-1블록 우미 린 더 시그니처",
+   "sido": "경기",
+   "sigungu": "구리시",
+   "address": "경기도 구리시 구리갈매역세권 공공주택지구 S1BL",
+   "total_households": 734,
+   "announce_date": "2026-12-30",
+   "schedule": {
+    "receipt": {
+     "start": "2027-01-11",
+     "end": "2027-01-13"
+    },
+    "special": {
+     "start": "2027-01-11",
+     "end": "2027-01-11"
+    },
+    "rank1": {
+     "start": "2027-01-12",
+     "end": "2027-01-12"
+    },
+    "rank2": {
+     "start": "2027-01-13",
+     "end": "2027-01-13"
+    },
+    "general": null,
+    "winner_date": "2027-01-19",
+    "contract": {
+     "start": "2027-02-01",
+     "end": "2027-02-04"
+    },
+    "rank1_by_area": {
+     "해당지역": {
+      "start": "2027-01-12",
+      "end": "2027-01-12"
+     },
+     "경기": {
+      "start": "2027-01-12",
+      "end": "2027-01-12"
+     },
+     "기타지역": {
+      "start": "2027-01-12",
+      "end": "2027-01-12"
+     }
+    },
+    "rank2_by_area": {
+     "해당지역": {
+      "start": "2027-01-13",
+      "end": "2027-01-13"
+     },
+     "경기": {
+      "start": "2027-01-13",
+      "end": "2027-01-13"
+     },
+     "기타지역": {
+      "start": "2027-01-13",
+      "end": "2027-01-13"
+     }
+    }
+   },
+   "move_in": "2029-11",
+   "flags": {
+    "투기과열": true,
+    "조정대상": true,
+    "분양가상한제": true,
+    "공공주택지구": true,
+    "대규모택지": true
+   },
+   "builder": "우미건설(주)",
+   "phone": "0315281007",
+   "homepage": "https://gg1.lynn.co.kr/",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+   "price_max_manwon": 91300,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "084.9902A",
+     "area_m2": 109.4078,
+     "general_households": 44,
+     "special_households": 123,
+     "special_by_kind": {
+      "다자녀": 16,
+      "신혼부부": 25,
+      "생애최초": 28,
+      "청년": 0,
+      "신생아": 16,
+      "노부모부양": 5,
+      "기관추천": 16,
+      "이전기관": 0,
+      "기타": 17
+     },
+     "price_top_manwon": 80400
+    },
+    {
+     "model_no": "02",
+     "type": "084.9940B",
+     "area_m2": 110.601,
+     "general_households": 37,
+     "special_households": 108,
+     "special_by_kind": {
+      "다자녀": 14,
+      "신혼부부": 22,
+      "생애최초": 25,
+      "청년": 0,
+      "신생아": 14,
+      "노부모부양": 4,
+      "기관추천": 14,
+      "이전기관": 0,
+      "기타": 15
+     },
+     "price_top_manwon": 80400
+    },
+    {
+     "model_no": "03",
+     "type": "084.9949C",
+     "area_m2": 111.4005,
+     "general_households": 13,
+     "special_households": 42,
+     "special_by_kind": {
+      "다자녀": 6,
+      "신혼부부": 8,
+      "생애최초": 9,
+      "청년": 0,
+      "신생아": 6,
+      "노부모부양": 1,
+      "기관추천": 6,
+      "이전기관": 0,
+      "기타": 6
+     },
+     "price_top_manwon": 79500
+    },
+    {
+     "model_no": "04",
+     "type": "101.9912A",
+     "area_m2": 131.5666,
+     "general_households": 172,
+     "special_households": 26,
+     "special_by_kind": {
+      "다자녀": 20,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 6,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 90500
+    },
+    {
+     "model_no": "05",
+     "type": "101.9930B",
+     "area_m2": 131.7563,
+     "general_households": 132,
+     "special_households": 20,
+     "special_by_kind": {
+      "다자녀": 15,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 5,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 89500
+    },
+    {
+     "model_no": "06",
+     "type": "111.8262B",
+     "area_m2": 143.5646,
+     "general_households": 14,
+     "special_households": 3,
+     "special_by_kind": {
+      "다자녀": 2,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 1,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 91300
+    }
+   ]
+  },
+  {
+   "id": "apt-2026820016-2026820016",
+   "kind": "apt",
+   "kind_label": "APT",
+   "house_type": "신혼희망타운",
+   "house_detail": "국민",
+   "sale_type": "분양주택",
+   "name": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약)",
+   "sido": "경기",
+   "sigungu": "안산시",
+   "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 A-1블록",
+   "total_households": 357,
+   "announce_date": "2026-12-30",
+   "schedule": {
+    "receipt": {
+     "start": "2027-01-11",
+     "end": "2027-01-19"
+    },
+    "special": null,
+    "rank1": {
+     "start": "2027-01-11",
+     "end": "2027-01-18"
+    },
+    "rank2": {
+     "start": "2027-01-19",
+     "end": "2027-01-19"
+    },
+    "general": null,
+    "winner_date": "2027-01-29",
+    "contract": {
+     "start": "2027-05-19",
+     "end": "2027-05-21"
+    },
+    "rank1_by_area": {
+     "해당지역": {
+      "start": "2027-01-11",
+      "end": "2027-01-18"
+     },
+     "경기": {
+      "start": "2027-01-11",
+      "end": "2027-01-18"
+     },
+     "기타지역": {
+      "start": "2027-01-11",
+      "end": "2027-01-18"
+     }
+    },
+    "rank2_by_area": {
+     "해당지역": {
+      "start": "2027-01-19",
+      "end": "2027-01-19"
+     },
+     "경기": {
+      "start": "2027-01-19",
+      "end": "2027-01-19"
+     },
+     "기타지역": {
+      "start": "2027-01-19",
+      "end": "2027-01-19"
+     }
+    }
+   },
+   "move_in": "2030-04",
+   "flags": {
+    "투기과열": false,
+    "조정대상": false,
+    "분양가상한제": true,
+    "공공주택지구": true,
+    "대규모택지": true
+   },
+   "builder": "지평토건(주), 주식회사 동원개발, 한일이앤씨(주), 티디 주식회사, 토양종합건설 주식회사",
+   "phone": "0312975229",
+   "homepage": "https://apply.lh.or.kr/",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016",
+   "price_max_manwon": 45914,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "055.0000A",
+     "area_m2": 82.6704,
+     "general_households": 0,
+     "special_households": 215,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 45914
+    },
+    {
+     "model_no": "02",
+     "type": "055.0000B",
+     "area_m2": 82.4193,
+     "general_households": 0,
+     "special_households": 65,
+     "special_by_kind": {
+      "다자녀": 0,
+      "신혼부부": 0,
+      "생애최초": 0,
+      "청년": 0,
+      "신생아": 0,
+      "노부모부양": 0,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 45906
+    }
+   ]
+  },
+  {
+   "id": "apt-2026000656-2026000656",
+   "kind": "apt",
+   "kind_label": "APT",
+   "house_type": "APT",
+   "house_detail": "국민",
+   "sale_type": "분양주택",
+   "name": "고양창릉지구 S-2블록 공공분양주택",
+   "sido": "경기",
+   "sigungu": "고양시",
+   "address": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록",
+   "total_households": 773,
+   "announce_date": "2026-12-30",
+   "schedule": {
+    "receipt": {
+     "start": "2027-01-25",
+     "end": "2027-01-27"
+    },
+    "special": null,
+    "rank1": {
+     "start": "2027-01-25",
+     "end": "2027-01-25"
+    },
+    "rank2": {
+     "start": "2027-01-26",
+     "end": "2027-01-27"
+    },
+    "general": null,
+    "winner_date": "2027-02-17",
+    "contract": {
+     "start": "2027-05-17",
+     "end": "2027-05-22"
+    },
+    "rank1_by_area": {
+     "해당지역": {
+      "start": "2027-01-25",
+      "end": "2027-01-25"
+     },
+     "경기": {
+      "start": "2027-01-25",
+      "end": "2027-01-25"
+     },
+     "기타지역": {
+      "start": "2027-01-25",
+      "end": "2027-01-25"
+     }
+    },
+    "rank2_by_area": {
+     "해당지역": {
+      "start": "2027-01-26",
+      "end": "2027-01-27"
+     },
+     "경기": {
+      "start": "2027-01-26",
+      "end": "2027-01-27"
+     },
+     "기타지역": {
+      "start": "2027-01-26",
+      "end": "2027-01-27"
+     }
+    }
+   },
+   "move_in": "2030-01",
+   "flags": {
+    "투기과열": false,
+    "조정대상": false,
+    "분양가상한제": true,
+    "공공주택지구": true,
+    "대규모택지": true
+   },
+   "builder": "(주)라인건설, (주)동양건설사업, 남해종합건설(주)",
+   "phone": "0319432230",
+   "homepage": "https://apply.lh.or.kr",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656",
+   "price_max_manwon": 86703,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "059.9300D",
+     "area_m2": 84.3541,
+     "general_households": 98,
+     "special_households": 326,
+     "special_by_kind": {
+      "다자녀": 42,
+      "신혼부부": 42,
+      "생애최초": 63,
+      "청년": 0,
+      "신생아": 84,
+      "노부모부양": 12,
+      "기관추천": 66,
+      "이전기관": 0,
+      "기타": 17
+     },
+     "price_top_manwon": 60787
+    },
+    {
+     "model_no": "02",
+     "type": "059.4400E",
+     "area_m2": 83.6644,
+     "general_households": 25,
+     "special_households": 77,
+     "special_by_kind": {
+      "다자녀": 10,
+      "신혼부부": 10,
+      "생애최초": 15,
+      "청년": 0,
+      "신생아": 20,
+      "노부모부양": 3,
+      "기관추천": 15,
+      "이전기관": 0,
+      "기타": 4
+     },
+     "price_top_manwon": 60290
+    },
+    {
+     "model_no": "03",
+     "type": "084.5100B",
+     "area_m2": 118.9516,
+     "general_households": 27,
+     "special_households": 68,
+     "special_by_kind": {
+      "다자녀": 9,
+      "신혼부부": 9,
+      "생애최초": 14,
+      "청년": 0,
+      "신생아": 19,
+      "노부모부양": 2,
+      "기관추천": 11,
+      "이전기관": 0,
+      "기타": 4
+     },
+     "price_top_manwon": 84571
+    },
+    {
+     "model_no": "04",
+     "type": "084.9500C",
+     "area_m2": 119.5709,
+     "general_households": 13,
+     "special_households": 22,
+     "special_by_kind": {
+      "다자녀": 3,
+      "신혼부부": 3,
+      "생애최초": 5,
+      "청년": 0,
+      "신생아": 7,
+      "노부모부양": 1,
+      "기관추천": 2,
+      "이전기관": 0,
+      "기타": 1
+     },
+     "price_top_manwon": 86703
+    },
+    {
+     "model_no": "05",
+     "type": "084.9600D",
+     "area_m2": 119.585,
+     "general_households": 30,
+     "special_households": 87,
+     "special_by_kind": {
+      "다자녀": 11,
+      "신혼부부": 11,
+      "생애최초": 17,
+      "청년": 0,
+      "신생아": 23,
+      "노부모부양": 3,
+      "기관추천": 16,
+      "이전기관": 0,
+      "기타": 6
+     },
+     "price_top_manwon": 85022
+    }
+   ]
+  },
+  {
+   "id": "apt-2026000655-2026000655",
+   "kind": "apt",
+   "kind_label": "APT",
+   "house_type": "APT",
+   "house_detail": "국민",
+   "sale_type": "분양주택",
+   "name": "고양창릉지구 S-2블록 지분적립형 분양주택",
+   "sido": "경기",
+   "sigungu": "고양시",
+   "address": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록",
+   "total_households": 284,
+   "announce_date": "2026-12-30",
+   "schedule": {
+    "receipt": {
+     "start": "2027-01-25",
+     "end": "2027-01-27"
+    },
+    "special": null,
+    "rank1": {
+     "start": "2027-01-25",
+     "end": "2027-01-26"
+    },
+    "rank2": {
+     "start": "2027-01-27",
+     "end": "2027-01-27"
+    },
+    "general": null,
+    "winner_date": "2027-02-18",
+    "contract": {
+     "start": "2027-06-16",
+     "end": "2027-06-18"
+    },
+    "rank1_by_area": {
+     "해당지역": {
+      "start": "2027-01-25",
+      "end": "2027-01-26"
+     },
+     "경기": {
+      "start": "2027-01-25",
+      "end": "2027-01-26"
+     },
+     "기타지역": {
+      "start": "2027-01-25",
+      "end": "2027-01-26"
+     }
+    },
+    "rank2_by_area": {
+     "해당지역": {
+      "start": "2027-01-27",
+      "end": "2027-01-27"
+     },
+     "경기": {
+      "start": "2027-01-27",
+      "end": "2027-01-27"
+     },
+     "기타지역": {
+      "start": "2027-01-27",
+      "end": "2027-01-27"
+     }
+    }
+   },
+   "move_in": "2030-01",
+   "flags": {
+    "투기과열": false,
+    "조정대상": false,
+    "분양가상한제": true,
+    "공공주택지구": true,
+    "대규모택지": true
+   },
+   "builder": "(주)라인건설, (주)동양건설산업, 남해종합건설(주)",
+   "phone": "0319432230",
+   "homepage": "https://apply.lh.or.kr",
+   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000655&pblancNo=2026000655",
+   "price_max_manwon": 84208,
+   "types": [
+    {
+     "model_no": "01",
+     "type": "059.9300A",
+     "area_m2": 84.3541,
+     "general_households": 35,
+     "special_households": 96,
+     "special_by_kind": {
+      "다자녀": 13,
+      "신혼부부": 20,
+      "생애최초": 9,
+      "청년": 24,
+      "신생아": 26,
+      "노부모부양": 4,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 60191
+    },
+    {
+     "model_no": "02",
+     "type": "059.4100B",
+     "area_m2": 83.6222,
+     "general_households": 9,
+     "special_households": 15,
+     "special_by_kind": {
+      "다자녀": 2,
+      "신혼부부": 3,
+      "생애최초": 1,
+      "청년": 4,
+      "신생아": 4,
+      "노부모부양": 1,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 59668
+    },
+    {
+     "model_no": "03",
+     "type": "059.9200C",
+     "area_m2": 84.34,
+     "general_households": 21,
+     "special_households": 54,
+     "special_by_kind": {
+      "다자녀": 7,
+      "신혼부부": 11,
+      "생애최초": 5,
+      "청년": 14,
+      "신생아": 15,
+      "노부모부양": 2,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 60181
+    },
+    {
+     "model_no": "04",
+     "type": "084.9800A",
+     "area_m2": 119.6131,
+     "general_households": 25,
+     "special_households": 29,
+     "special_by_kind": {
+      "다자녀": 5,
+      "신혼부부": 8,
+      "생애최초": 4,
+      "청년": 0,
+      "신생아": 11,
+      "노부모부양": 1,
+      "기관추천": 0,
+      "이전기관": 0,
+      "기타": 0
+     },
+     "price_top_manwon": 84208
     }
    ]
   }
