@@ -1,22 +1,22 @@
 {
  "schema": 1,
  "source": "청약홈 분양정보 조회 서비스(한국부동산원, 공공데이터포털)",
- "collected_at": "2027-01-01T10:56:41+09:00",
- "base_date": "2027-01-01",
- "window_from": "2026-11-02",
+ "collected_at": "2027-01-02T02:36:03+09:00",
+ "base_date": "2027-01-02",
+ "window_from": "2026-11-03",
  "sido": [
   "서울",
   "경기"
  ],
  "counts": {
   "apt": 43,
-  "remndr": 33,
-  "opt": 20,
-  "total": 96
+  "remndr": 32,
+  "opt": 18,
+  "total": 93
  },
  "coverage": {
-  "with_types": 96,
-  "with_price": 96
+  "with_types": 93,
+  "with_price": 93
  },
  "items": [
   {
@@ -732,145 +732,6 @@
    ]
   },
   {
-   "id": "opt-2026940245-2026940245",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "고강휴먼빌",
-   "sido": "경기",
-   "sigungu": "부천시",
-   "address": "경기도 부천시 오정구 고강동 293-2번지 외 7필지",
-   "total_households": 26,
-   "announce_date": "2026-11-02",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-04",
-     "end": "2026-11-05"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-10",
-    "contract": {
-     "start": "2026-11-16",
-     "end": "2026-11-18"
-    }
-   },
-   "move_in": "2026-11",
-   "flags": null,
-   "builder": "삼하동호진주가로주택정비사업조합",
-   "phone": "0326849868",
-   "homepage": "http://www.고강휴먼빌아파트.shop",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940245&pblancNo=2026940245",
-   "price_max_manwon": 67600,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "046.9340",
-     "area_m2": null,
-     "general_households": 17,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 38548
-    },
-    {
-     "model_no": "02",
-     "type": "048.9071",
-     "area_m2": null,
-     "general_households": 4,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 40934
-    },
-    {
-     "model_no": "03",
-     "type": "059.9788C",
-     "area_m2": null,
-     "general_households": 3,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 51543
-    },
-    {
-     "model_no": "04",
-     "type": "078.8866",
-     "area_m2": null,
-     "general_households": 2,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 67600
-    }
-   ]
-  },
-  {
-   "id": "opt-2026940246-2026940246",
-   "kind": "opt",
-   "kind_label": "임의공급",
-   "house_type": "임의공급",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "고촌센트럴자이(14차)",
-   "sido": "경기",
-   "sigungu": "김포시",
-   "address": "경기도 김포시 고촌읍 신곡리 김포신곡6지구 도시개발사업구역 A3BL",
-   "total_households": 10,
-   "announce_date": "2026-11-02",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-04",
-     "end": "2026-11-05"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-10",
-    "contract": {
-     "start": "2026-11-12",
-     "end": "2026-11-12"
-    }
-   },
-   "move_in": "2027-05",
-   "flags": null,
-   "builder": "(주)일레븐건설",
-   "phone": "16443318",
-   "homepage": "https://www.xi.co.kr/kps",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940246&pblancNo=2026940246",
-   "price_max_manwon": 93780,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9109A",
-     "area_m2": null,
-     "general_households": 5,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 75840
-    },
-    {
-     "model_no": "02",
-     "type": "084.3506B",
-     "area_m2": null,
-     "general_households": 4,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 74520
-    },
-    {
-     "model_no": "03",
-     "type": "105.9852",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": null,
-     "special_by_kind": null,
-     "price_top_manwon": 93780
-    }
-   ]
-  },
-  {
    "id": "apt-2026000527-2026000527",
    "kind": "apt",
    "kind_label": "APT",
@@ -1024,62 +885,6 @@
       "기타": 0
      },
      "price_top_manwon": 67850
-    }
-   ]
-  },
-  {
-   "id": "remndr-2026910281-2026910281",
-   "kind": "remndr",
-   "kind_label": "무순위·잔여세대",
-   "house_type": "무순위",
-   "house_detail": null,
-   "sale_type": null,
-   "name": "빌리브센트하이(2차)",
-   "sido": "경기",
-   "sigungu": "남양주시",
-   "address": "경기도 남양주시 화도읍 마석우리 295-32번지 일원",
-   "total_households": 5,
-   "announce_date": "2026-11-02",
-   "schedule": {
-    "receipt": {
-     "start": "2026-11-09",
-     "end": "2026-11-09"
-    },
-    "special": null,
-    "rank1": null,
-    "rank2": null,
-    "general": null,
-    "winner_date": "2026-11-12",
-    "contract": {
-     "start": "2026-11-14",
-     "end": "2026-11-14"
-    }
-   },
-   "move_in": "2026-12",
-   "flags": null,
-   "builder": "(주)에코월드이엔씨",
-   "phone": "15884940",
-   "homepage": "https://cent.villiv.co.kr",
-   "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910281&pblancNo=2026910281",
-   "price_max_manwon": 78200,
-   "types": [
-    {
-     "model_no": "01",
-     "type": "084.9760B",
-     "area_m2": null,
-     "general_households": 4,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 67700
-    },
-    {
-     "model_no": "02",
-     "type": "098.9850B",
-     "area_m2": null,
-     "general_households": 1,
-     "special_households": 0,
-     "special_by_kind": null,
-     "price_top_manwon": 78200
     }
    ]
   },
